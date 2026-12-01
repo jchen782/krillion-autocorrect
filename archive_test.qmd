@@ -18,6 +18,7 @@ normalize_str <- function(x) {
         stri_trans_nfc() |>
         stri_trans_general("Latin-ASCII") |>
         str_to_lower() |>
+        str_replace_all("['’]", "") |>
         str_replace_all("[^a-z0-9\\s]", " ") |>
         str_squish()
 
@@ -54,7 +55,7 @@ dist_matrix <- dist_matrix * 0.4
 ```
 
 ```{r}
-kb_edit_distance <- function(a, b, key_cost, indel = 1, sub_cap = 1, transpose = 0.5) {
+kb_edit_distance <- function(a, b, key_cost, indel = 1, sub_cap = 1.2, transpose = 0.5) {
     x <- strsplit(a, "")[[1]]
     y <- strsplit(b, "")[[1]]
 
@@ -80,8 +81,8 @@ kb_edit_distance <- function(a, b, key_cost, indel = 1, sub_cap = 1, transpose =
 ```
 
 ```{r}
-set.seed(12345)
-sampled_groups <- sample(unique(krillion_data$prompt_id), size = 10)
+set.seed(123)
+sampled_groups <- sample(unique(krillion_data$prompt_id), size = 20)
 
 test_set <- krillion_data |>
     filter(prompt_id %in% sampled_groups) |>
