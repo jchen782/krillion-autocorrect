@@ -1,0 +1,490 @@
+typo,correction,n,matched_answer,confidence,distance,prompt_id
+swallowing,swallow,2,swallowing,reject (dif meaning),0,2026-08-16 3
+kudo,kudu,4,kudu,corrected,0.8,2026-09-04 2
+came,camel,3,came,reject (dif meaning),0,2026-09-04 2
+opkapi,okapi,3,okapi,corrected,1,2026-09-04 2
+huamn,human,2,human,corrected,0.5,2026-09-04 2
+humand,human,2,human,corrected,1,2026-09-04 2
+moneky,monkey,2,monkey,corrected,0.5,2026-09-04 2
+moused,mouse,2,mouse,corrected,1,2026-09-04 2
+muose,mouse,2,mouse,corrected,0.5,2026-09-04 2
+pangolim,pangolin,2,pangolin,corrected,0.4,2026-09-04 2
+rabit,rabbit,2,rabbit,corrected,1,2026-09-04 2
+bar,bat,1,bar,reject (dif meaning),0,2026-09-04 2
+camle,camel,1,camel,corrected,0.5,2026-09-04 2
+cammel,camel,1,camel,corrected,1,2026-09-04 2
+dolpin,dolphin,1,dolphin,corrected,1,2026-09-04 2
+hman,human,1,human,corrected,1,2026-09-04 2
+huma,human,1,human,corrected,1,2026-09-04 2
+leoaprd,leopard,1,leopard,corrected,0.5,2026-09-04 2
+mogoose,mongoose,1,mongoose,corrected,1,2026-09-04 2
+moogose,mongoose,1,NA,rejected,1.5,2026-09-04 2
+mous,mouse,1,mouse,corrected,1,2026-09-04 2
+rabbitt,rabbit,1,rabbit,corrected,1,2026-09-04 2
+squirrell,squirrel,1,squirrel,corrected,1,2026-09-04 2
+touch,mouse,1,touch,reject (dif meaning),0,2026-09-04 2
+wmouse,mouse,1,mouse,corrected,1,2026-09-04 2
+mine,mime,6,mine,reject (dif meaning),0,2026-10-07 6
+tserenata,serenata,2,serenata,corrected,1,2026-10-07 6
+cicus,circus,1,circus,corrected,1,2026-10-07 6
+for,play,1,for,reject (dif meaning),0,2026-10-07 6
+gradle,play,1,NA,rejected,2.3,2026-10-07 6
+happenging,happening,1,happening,corrected,1,2026-10-07 6
+mim,mime,1,mime,corrected,1,2026-10-07 6
+operat,opera,1,opera,corrected,1,2026-10-07 6
+paly,play,1,play,corrected,0.5,2026-10-07 6
+pla,play,1,play,corrected,1,2026-10-07 6
+place,play,1,place,reject (dif meaning),0,2026-10-07 6
+plasy,play,1,play,corrected,1,2026-10-07 6
+player,play,1,player,reject (dif meaning),0,2026-10-07 6
+plus,play,1,plus,reject (dif meaning),0,2026-10-07 6
+pplay,play,1,play,corrected,1,2026-10-07 6
+say,play,1,say,reject (dif meaning),0,2026-10-07 6
+hand''s,hands,5,hands,corrected,1,2026-10-10 3
+thumbnail,thumbnails,2,thumbnails,corrected,1,2026-10-10 3
+thumbnaills,thumbnails,2,thumbnails,corrected,1,2026-10-10 3
+thumnails,thumbnails,2,thumbnails,corrected,1,2026-10-10 3
+alcs,acls,1,acls,corrected,0.5,2026-10-10 3
+amrs,arms,1,arms,corrected,0.5,2026-10-10 3
+eys,eyes,1,eyes,corrected,1,2026-10-10 3
+infographics,thumbnails,1,NA,rejected,4.765685424949238,2026-10-10 3
+thumb,thumbs,1,thumb,reject (dif meaning),0,2026-10-10 3
+thumbnais,thumbnails,1,thumbnails,corrected,1,2026-10-10 3
+trapezio,trapezium,1,NA,rejected,1.5,2026-10-10 3
+change,chance,34,change,reject (dif meaning),0,2026-10-18 6
+byes,bytes,26,bytes,corrected,1,2026-10-18 6
+bandwith,bandwidth,17,bandwidth,corrected,1,2026-10-18 6
+bunldes,bundles,17,bundles,corrected,0.5,2026-10-18 6
+crypric,cryptic,16,cryptic,corrected,0.4,2026-10-18 6
+cluser,cluster,15,cluster,corrected,1,2026-10-18 6
+nul,null,14,null,corrected,1,2026-10-18 6
+path,patch,14,path,reject (dif meaning),0,2026-10-18 6
+controll,control,12,control,corrected,1,2026-10-18 6
+uplaod,upload,12,upload,corrected,0.5,2026-10-18 6
+vise,vice,10,vise,reject (dif meaning),0,2026-10-18 6
+singal,signal,8,signal,corrected,0.5,2026-10-18 6
+venctor,vector,8,vector,corrected,1,2026-10-18 6
+sentinal,sentinel,7,sentinel,corrected,0.894427190999916,2026-10-18 6
+clutser,cluster,6,cluster,corrected,0.5,2026-10-18 6
+controller,control,6,controller,reject (dif meaning),0,2026-10-18 6
+sh,bash,6,sh,reject (dif meaning),0,2026-10-18 6
+aslias,alias,5,alias,corrected,1,2026-10-18 6
+clusterm,cluster,5,cluster,corrected,1,2026-10-18 6
+swfit,swift,5,swift,corrected,0.5,2026-10-18 6
+bits,bytes,4,bits,reject (dif meaning),0,2026-10-18 6
+contorl,control,4,control,corrected,0.5,2026-10-18 6
+controle,control,4,control,corrected,1,2026-10-18 6
+controls,control,4,controls,reject (dif meaning),0,2026-10-18 6
+custer,cluster,4,cluster,corrected,1,2026-10-18 6
+ehco,echo,4,echo,corrected,0.5,2026-10-18 6
+one,zero,4,one,reject (dif meaning),0,2026-10-18 6
+polary,polarity,4,NA,rejected,2,2026-10-18 6
+react,redux,4,react,reject (dif meaning),0,2026-10-18 6
+sentienl,sentinel,4,sentinel,corrected,0.5,2026-10-18 6
+sugur,sugar,4,sugar,corrected,1,2026-10-18 6
+tuple,bytes,4,NA,rejected,1.2000000000000002,2026-10-18 6
+vectors,vector,4,vectors,reject (dif meaning),0,2026-10-18 6
+visa,vice,4,visa,reject (dif meaning),0,2026-10-18 6
+breapoint,breakpoint,3,breakpoint,corrected,1,2026-10-18 6
+bundle,bundles,3,bundle,reject (dif meaning),0,2026-10-18 6
+byte,bytes,3,byte,reject (dif meaning),0,2026-10-18 6
+circut,circuit,3,circuit,corrected,1,2026-10-18 6
+class,clash,3,class,reject (dif meaning),0,2026-10-18 6
+clusters,cluster,3,clusters,reject (dif meaning),0,2026-10-18 6
+contol,control,3,control,corrected,1,2026-10-18 6
+contral,control,3,control,corrected,1,2026-10-18 6
+controlling,control,3,controlling,reject (dif meaning),0,2026-10-18 6
+criteria,criterion,3,criteria,reject (dif meaning),0,2026-10-18 6
+crsytal,crystal,3,crystal,corrected,0.5,2026-10-18 6
+domiantor,dominator,3,dominator,corrected,0.5,2026-10-18 6
+dommy,dummy,3,dummy,corrected,0.8,2026-10-18 6
+eclispe,eclipse,3,eclipse,corrected,0.5,2026-10-18 6
+fecth,fetch,3,fetch,corrected,0.5,2026-10-18 6
+intercepter,interceptor,3,interceptor,corrected,1,2026-10-18 6
+mull,null,3,null,corrected,0.4,2026-10-18 6
+networkproxy,firewall,3,NA,rejected,6.8999999999999995,2026-10-18 6
+prima,prisma,3,prima,reject (dif meaning),0,2026-10-18 6
+prisam,prisma,3,prisma,corrected,0.5,2026-10-18 6
+rouge,rogue,3,rouge,reject (dif meaning),0,2026-10-18 6
+singualrity,singularity,3,singularity,corrected,0.5,2026-10-18 6
+spolier,spoiler,3,spoiler,corrected,0.5,2026-10-18 6
+vecctor,vector,3,vector,corrected,1,2026-10-18 6
+vg,vega,3,v,corrected,1,2026-10-18 6
+ak,ark,2,ak,reject (dif meaning),0,2026-10-18 6
+aliase,alias,2,alias,corrected,1,2026-10-18 6
+ampltude,amplitude,2,amplitude,corrected,1,2026-10-18 6
+archtype,archetype,2,archetype,corrected,1,2026-10-18 6
+ash,bash,2,ash,reject (dif meaning),0,2026-10-18 6
+backone,backbone,2,backbone,corrected,1,2026-10-18 6
+bas,bash,2,bas,reject (dif meaning),0,2026-10-18 6
+bassh,bash,2,bash,corrected,1,2026-10-18 6
+batch,patch,2,batch,reject (dif meaning),0,2026-10-18 6
+buffer,vector,2,buffer,reject (dif meaning),0,2026-10-18 6
+bythes,bytes,2,bytes,corrected,1,2026-10-18 6
+call,cell,2,call,reject (dif meaning),0,2026-10-18 6
+cel,cell,2,cel,exact,0,2026-10-18 6
+cictuit,circuit,2,NA,rejected,1.894427190999916,2026-10-18 6
+ciper,cipher,2,caper,corrected,1,2026-10-18 6
+clarify,clarity,2,clarify,reject (dif meaning),0,2026-10-18 6
+clearity,clarity,2,clarity,corrected,1,2026-10-18 6
+clsuter,cluster,2,cluster,corrected,0.5,2026-10-18 6
+cluset,cluster,2,NA,rejected,1.4,2026-10-18 6
+cluseter,cluster,2,cluster,corrected,1,2026-10-18 6
+comment,comet,2,comment,reject (dif meaning),0,2026-10-18 6
+consumer,cable,2,consumer,reject (dif meaning),0,2026-10-18 6
+contrl,control,2,control,corrected,1,2026-10-18 6
+contro,control,2,control,corrected,1,2026-10-18 6
+curcuit,circuit,2,circuit,corrected,0.4,2026-10-18 6
+custor,castor,2,castor,corrected,1,2026-10-18 6
+detch,dutch,2,fetch,corrected,0.4,2026-10-18 6
+domiator,dominator,2,dominator,corrected,1,2026-10-18 6
+eclipe,eclipse,2,eclipse,corrected,1,2026-10-18 6
+edge,vertex,2,edge,reject (dif meaning),0,2026-10-18 6
+eta,era,2,eta,reject (dif meaning),0,2026-10-18 6
+flows,flow,2,flows,reject (dif meaning),0,2026-10-18 6
+forcus,focus,2,corvus,corrected,0.9656854249492381,2026-10-18 6
+forewall,firewall,2,firewall,corrected,0.4,2026-10-18 6
+froxy,proxy,2,proxy,corrected,1,2026-10-18 6
+gulid,guild,2,guild,corrected,0.5,2026-10-18 6
+havigator,navigator,2,navigator,corrected,0.4,2026-10-18 6
+inja,ninja,2,ninja,corrected,1,2026-10-18 6
+inteceptor,interceptor,2,interceptor,corrected,1,2026-10-18 6
+jo,io,2,jo,reject (dif meaning),0,2026-10-18 6
+leonard,leonardo,2,leonard,reject (dif meaning),0,2026-10-18 6
+mashal,marshal,2,marshal,corrected,1,2026-10-18 6
+match,patch,2,match,reject (dif meaning),0,2026-10-18 6
+minor,patch,2,minor,reject (dif meaning),0,2026-10-18 6
+nil,null,2,nil,reject (dif meaning),0,2026-10-18 6
+null,zero,2,null,exact,0,2026-10-18 6
+observer,interceptor,2,observer,reject (dif meaning),0,2026-10-18 6
+ontrol,control,2,control,corrected,1,2026-10-18 6
+opla,opal,2,opal,corrected,0.5,2026-10-18 6
+pach,patch,2,patch,corrected,1,2026-10-18 6
+package,packet,2,package,reject (dif meaning),0,2026-10-18 6
+paket,packet,2,packet,corrected,1,2026-10-18 6
+piller,pillar,2,pillar,corrected,0.894427190999916,2026-10-18 6
+porxy,proxy,2,proxy,corrected,0.5,2026-10-18 6
+procy,proxy,2,proxy,corrected,0.4,2026-10-18 6
+progx,proxy,2,NA,rejected,2,2026-10-18 6
+proxie,proxy,2,NA,rejected,1.4,2026-10-18 6
+proxies,proxy,2,NA,rejected,2.2601126159491542,2026-10-18 6
+proxy',proxy,2,proxy,exact,0,2026-10-18 6
+proxys,proxy,2,proxy,corrected,1,2026-10-18 6
+replay,relay,2,replay,reject (dif meaning),0,2026-10-18 6
+robing,robin,2,robin,corrected,1,2026-10-18 6
+rougue,rogue,2,rogue,corrected,1,2026-10-18 6
+ruit,riot,2,ruin,corrected,0.894427190999916,2026-10-18 6
+ruy,ruby,2,ryu,corrected,0.5,2026-10-18 6
+safair,safari,2,safari,corrected,0.5,2026-10-18 6
+shake,shade,2,shake,reject (dif meaning),0,2026-10-18 6
+signals,signal,2,signals,reject (dif meaning),0,2026-10-18 6
+signel,signal,2,signal,corrected,0.894427190999916,2026-10-18 6
+singluarity,singularity,2,singularity,corrected,0.5,2026-10-18 6
+slwuth,sleuth,2,sleuth,corrected,0.4,2026-10-18 6
+stx,styx,2,stix,corrected,1,2026-10-18 6
+text,soul,2,text,reject (dif meaning),0,2026-10-18 6
+tracae,trace,2,trace,corrected,1,2026-10-18 6
+trackier,tracker,2,tracker,corrected,1,2026-10-18 6
+valkerie,valkyrie,2,valkyrie,corrected,1,2026-10-18 6
+verse,versa,2,verse,reject (dif meaning),0,2026-10-18 6
+wwift,swift,2,swift,corrected,0.4,2026-10-18 6
+zeor,zero,2,zero,corrected,0.5,2026-10-18 6
+alaias,alias,1,alias,corrected,1,2026-10-18 6
+alais,alias,1,alias,corrected,0.5,2026-10-18 6
+aliae,alias,1,alias,corrected,0.5656854249492381,2026-10-18 6
+alis,alias,1,alias,corrected,1,2026-10-18 6
+alisa,alias,1,alias,corrected,0.5,2026-10-18 6
+alta,alto,1,alto,corrected,1,2026-10-18 6
+amber,crystal,1,amber,reject (dif meaning),0,2026-10-18 6
+amplitue,amplitude,1,amplitude,corrected,1,2026-10-18 6
+annotation,alias,1,NA,rejected,4.1,2026-10-18 6
+apollol,apollo,1,apollo,corrected,1,2026-10-18 6
+app,cluster,1,app,reject (dif meaning),0,2026-10-18 6
+aprhodite,aphrodite,1,aphrodite,corrected,0.5,2026-10-18 6
+aven,maven,1,haven,corrected,1,2026-10-18 6
+axim,axiom,1,axiom,corrected,1,2026-10-18 6
+aypoint,waypoint,1,waypoint,corrected,1,2026-10-18 6
+azero,zero,1,zero,corrected,1,2026-10-18 6
+baash,bash,1,bash,corrected,1,2026-10-18 6
+bacbone,backbone,1,backbone,corrected,1,2026-10-18 6
+bach,bash,1,bach,reject (dif meaning),0,2026-10-18 6
+backbones,backbone,1,backbone,corrected,1,2026-10-18 6
+backboune,backbone,1,backbone,corrected,1,2026-10-18 6
+bady,bay,1,bay,corrected,1,2026-10-18 6
+bandwdith,bandwidth,1,bandwidth,corrected,0.5,2026-10-18 6
+bandwidht,bandwidth,1,bandwidth,corrected,0.5,2026-10-18 6
+bandwitdh,bandwidth,1,bandwidth,corrected,0.5,2026-10-18 6
+banwdith,bandwidth,1,NA,rejected,1.5,2026-10-18 6
+basj,bash,1,bash,corrected,0.4,2026-10-18 6
+bit,bytes,1,bit,reject (dif meaning),0,2026-10-18 6
+bitsteam,bitstream,1,bitstream,corrected,1,2026-10-18 6
+booleans,bytes,1,NA,rejected,3.1601126159491537,2026-10-18 6
+breakpoints,breakpoint,1,breakpoint,corrected,1,2026-10-18 6
+bsah,bash,1,bash,corrected,0.5,2026-10-18 6
+bulima,bulma,1,bulma,corrected,1,2026-10-18 6
+bullma,bulma,1,bulma,corrected,1,2026-10-18 6
+bundled,bundles,1,bundled,reject (dif meaning),0,2026-10-18 6
+bundlemanager,bundles,1,NA,rejected,4.199999999999999,2026-10-18 6
+butes,bytes,1,bytes,corrected,0.4,2026-10-18 6
+byutes,bytes,1,bytes,corrected,1,2026-10-18 6
+carence,cadence,1,cadence,corrected,0.5656854249492381,2026-10-18 6
+cat,echo,1,cat,reject (dif meaning),0,2026-10-18 6
+cation,caution,1,caution,corrected,1,2026-10-18 6
+cats,fetch,1,cats,reject (dif meaning),0,2026-10-18 6
+ccontrol,control,1,control,corrected,1,2026-10-18 6
+celll,cell,1,cell,corrected,1,2026-10-18 6
+cero,zero,1,zero,corrected,0.8,2026-10-18 6
+cheff,chef,1,chef,corrected,1,2026-10-18 6
+chipher,cipher,1,cipher,corrected,1,2026-10-18 6
+chromeium,chromium,1,chromium,corrected,1,2026-10-18 6
+chromim,chromium,1,chromium,corrected,1,2026-10-18 6
+chromiumg,chromium,1,chromium,corrected,1,2026-10-18 6
+ciner,cinder,1,cinder,corrected,1,2026-10-18 6
+ciphers,cipher,1,cipher,corrected,1,2026-10-18 6
+ciphter,cipher,1,cipher,corrected,1,2026-10-18 6
+ciruit,circuit,1,circuit,corrected,1,2026-10-18 6
+clu,cluster,1,NA,rejected,1.4,2026-10-18 6
+cluter,cluster,1,cluster,corrected,1,2026-10-18 6
+commanline,commandline,1,commandline,corrected,1,2026-10-18 6
+comtrol,control,1,control,corrected,0.4,2026-10-18 6
+conrtol,control,1,control,corrected,0.5,2026-10-18 6
+console,horizon,1,console,reject (dif meaning),0,2026-10-18 6
+controla,control,1,control,corrected,1,2026-10-18 6
+controler,control,1,NA,rejected,3.865685424949238,2026-10-18 6
+controlw,control,1,control,corrected,1,2026-10-18 6
+cotrol,control,1,control,corrected,1,2026-10-18 6
+crierion,criterion,1,criterion,corrected,1,2026-10-18 6
+criptic,cryptic,1,cryptic,corrected,0.8,2026-10-18 6
+criterias,criterion,1,NA,rejected,2,2026-10-18 6
+criteron,criterion,1,criterion,corrected,1,2026-10-18 6
+ctrl,control,1,NA,rejected,1.4,2026-10-18 6
+curios,curious,1,curious,corrected,1,2026-10-18 6
+datapat,datapath,1,datapath,corrected,1,2026-10-18 6
+depth,velocity,1,depth,reject (dif meaning),0,2026-10-18 6
+digest,cipher,1,digest,reject (dif meaning),0,2026-10-18 6
+docus,focus,1,focus,corrected,0.4,2026-10-18 6
+domominator,dominator,1,NA,rejected,3.8944271909999157,2026-10-18 6
+dummyt,dummy,1,dummy,corrected,1,2026-10-18 6
+dumy,dummy,1,dummy,corrected,1,2026-10-18 6
+durch,dutch,1,dutch,corrected,0.4,2026-10-18 6
+ecipse,eclipse,1,eclipse,corrected,1,2026-10-18 6
+element,eleven,1,element,reject (dif meaning),0,2026-10-18 6
+embrer,ember,1,ember,corrected,1,2026-10-18 6
+envory,envoy,1,envoy,corrected,1,2026-10-18 6
+envoyproxy,envoy,1,NA,rejected,5.094427190999916,2026-10-18 6
+et,ed,1,et,reject (dif meaning),0,2026-10-18 6
+excalbur,excalibur,1,excalibur,corrected,1,2026-10-18 6
+exho,echo,1,echo,corrected,0.4,2026-10-18 6
+fabel,fable,1,fable,corrected,0.5,2026-10-18 6
+fables,fable,1,fable,corrected,1,2026-10-18 6
+faith,fate,1,faith,reject (dif meaning),0,2026-10-18 6
+fase,fade,1,fade,corrected,0.4,2026-10-18 6
+fd,io,1,ed,corrected,0.5656854249492381,2026-10-18 6
+featch,fetch,1,fetch,corrected,1,2026-10-18 6
+fecthc,fetch,1,NA,rejected,1.5,2026-10-18 6
+fetches,fetch,1,NA,rejected,2.7656854249492384,2026-10-18 6
+fetxh,fetch,1,fetch,corrected,0.4,2026-10-18 6
+firewalld,firewall,1,firewall,corrected,1,2026-10-18 6
+firmware,firewall,1,NA,rejected,2.765685424949238,2026-10-18 6
+firwall,firewall,1,firewall,corrected,1,2026-10-18 6
+floew,flow,1,flow,corrected,1,2026-10-18 6
+flos,flow,1,flow,corrected,0.4,2026-10-18 6
+focused,focus,1,focused,reject (dif meaning),0,2026-10-18 6
+foucs,focus,1,focus,corrected,0.5,2026-10-18 6
+frace,trace,1,trace,corrected,0.5656854249492381,2026-10-18 6
+fucus,focus,1,focus,corrected,0.8,2026-10-18 6
+full,hybrid,1,full,reject (dif meaning),0,2026-10-18 6
+fustion,fusion,1,fusion,corrected,1,2026-10-18 6
+gin,echo,1,gin,reject (dif meaning),0,2026-10-18 6
+glip,clip,1,clip,corrected,0.894427190999916,2026-10-18 6
+golang,ruby,1,NA,rejected,2.4,2026-10-18 6
+havok,havoc,1,havoc,corrected,1,2026-10-18 6
+heaven,haven,1,heaven,reject (dif meaning),0,2026-10-18 6
+hesit,heist,1,heist,corrected,0.5,2026-10-18 6
+hoirzon,horizon,1,horizon,corrected,0.5,2026-10-18 6
+home,hope,1,home,reject (dif meaning),0,2026-10-18 6
+horizion,horizon,1,horizon,corrected,1,2026-10-18 6
+hugo's,hugo,1,NA,rejected,2.694427190999916,2026-10-18 6
+hugp,hugo,1,hugo,corrected,0.4,2026-10-18 6
+import,impact,1,import,reject (dif meaning),0,2026-10-18 6
+infinitity,infinity,1,NA,rejected,4.2,2026-10-18 6
+infinty,infinity,1,infinity,corrected,1,2026-10-18 6
+infninity,infinity,1,infinity,corrected,1,2026-10-18 6
+ininity,infinity,1,infinity,corrected,1,2026-10-18 6
+inside,insight,1,inside,reject (dif meaning),0,2026-10-18 6
+installer,fixer,1,NA,rejected,3.7656854249492384,2026-10-18 6
+is,iso,1,is,reject (dif meaning),0,2026-10-18 6
+ivy,maven,1,ivy,reject (dif meaning),0,2026-10-18 6
+jade',jade,1,jade,exact,0,2026-10-18 6
+java,ruby,1,java,reject (dif meaning),0,2026-10-18 6
+juby,ruby,1,ruby,corrected,1,2026-10-18 6
+kotlin,swift,1,kotlin,reject (dif meaning),0,2026-10-18 6
+lade,blade,1,lace,corrected,0.4,2026-10-18 6
+long,kong,1,long,reject (dif meaning),0,2026-10-18 6
+manve,maven,1,mave,corrected,1,2026-10-18 6
+marhsal,marshal,1,marshal,corrected,0.5,2026-10-18 6
+marshall,marshal,1,marshall,reject (dif meaning),0,2026-10-18 6
+mavebn,maven,1,maven,corrected,1,2026-10-18 6
+mavem,maven,1,maven,corrected,0.4,2026-10-18 6
+mavin,maven,1,maven,corrected,1,2026-10-18 6
+navigatory,navigator,1,navigator,corrected,1,2026-10-18 6
+net,io,1,net,reject (dif meaning),0,2026-10-18 6
+none,null,1,none,reject (dif meaning),0,2026-10-18 6
+nova,cinder,1,nova,reject (dif meaning),0,2026-10-18 6
+nuby,ruby,1,ruby,corrected,1,2026-10-18 6
+numm,null,1,NA,rejected,1.788854381999832,2026-10-18 6
+oapl,opal,1,opal,corrected,0.5,2026-10-18 6
+octets,bytes,1,NA,rejected,2.5,2026-10-18 6
+ops,control,1,ops,reject (dif meaning),0,2026-10-18 6
+opscode,chef,1,NA,rejected,2.5,2026-10-18 6
+oscan,oscar,1,oscar,corrected,1,2026-10-18 6
+packets,packet,1,packets,reject (dif meaning),0,2026-10-18 6
+padadox,paradox,1,paradox,corrected,0.5656854249492381,2026-10-18 6
+pakcet,packet,1,packet,corrected,0.5,2026-10-18 6
+patche,patch,1,patch,corrected,1,2026-10-18 6
+phatom,phantom,1,phantom,corrected,1,2026-10-18 6
+pilar,pillar,1,pillar,corrected,1,2026-10-18 6
+pixies,pixie,1,pixies,reject (dif meaning),0,2026-10-18 6
+pops,pop,1,pops,reject (dif meaning),0,2026-10-18 6
+poseidonn,poseidon,1,poseidon,corrected,1,2026-10-18 6
+post,patch,1,post,reject (dif meaning),0,2026-10-18 6
+prefetch,fetch,1,NA,rejected,3.188854381999832,2026-10-18 6
+preta,petra,1,NA,rejected,1.6,2026-10-18 6
+prism,prisma,1,prism,reject (dif meaning),0,2026-10-18 6
+prosy,proxy,1,proxy,corrected,0.4,2026-10-18 6
+prox,proxy,1,proxy,corrected,1,2026-10-18 6
+proxe,proxy,1,proxy,corrected,1,2026-10-18 6
+proxied,proxy,1,NA,rejected,1.9313708498984763,2026-10-18 6
+proxr,proxy,1,proxy,corrected,0.8,2026-10-18 6
+pt,trace,1,pt,reject (dif meaning),0,2026-10-18 6
+push,pop,1,push,reject (dif meaning),0,2026-10-18 6
+put,upload,1,put,reject (dif meaning),0,2026-10-18 6
+race,trace,1,race,reject (dif meaning),0,2026-10-18 6
+radien,raiden,1,raiden,corrected,0.5,2026-10-18 6
+rck,pop,1,ruck,corrected,1,2026-10-18 6
+redx,redux,1,redux,corrected,1,2026-10-18 6
+relaty,relay,1,relay,corrected,1,2026-10-18 6
+rely,relay,1,rely,reject (dif meaning),0,2026-10-18 6
+robbin,robin,1,robin,corrected,1,2026-10-18 6
+robine,robin,1,robin,corrected,1,2026-10-18 6
+roblin,robin,1,robin,corrected,1,2026-10-18 6
+rroxy,proxy,1,proxy,corrected,1,2026-10-18 6
+rubin,robin,1,rubin,reject (dif meaning),0,2026-10-18 6
+rubu,ruby,1,ruby,corrected,0.4,2026-10-18 6
+rusts,rust,1,rusts,reject (dif meaning),0,2026-10-18 6
+rustycode,rust,1,NA,rejected,2.965685424949238,2026-10-18 6
+safarri,safari,1,safari,corrected,1,2026-10-18 6
+sandstrom,sandstorm,1,sandstorm,corrected,0.5,2026-10-18 6
+scaleway,packet,1,NA,rejected,3.5656854249492382,2026-10-18 6
+seirra,sierra,1,sierra,corrected,0.5,2026-10-18 6
+sential,sentinel,1,NA,rejected,1.894427190999916,2026-10-18 6
+set,fetch,1,set,reject (dif meaning),0,2026-10-18 6
+set,zero,1,set,reject (dif meaning),0,2026-10-18 6
+shance,chance,1,chance,corrected,0.5656854249492381,2026-10-18 6
+sid,sig,1,sid,reject (dif meaning),0,2026-10-18 6
+siera,sierra,1,sierra,corrected,1,2026-10-18 6
+sierrra,sierra,1,sierra,corrected,1,2026-10-18 6
+sierry,sierra,1,sierra,corrected,1,2026-10-18 6
+sift,swift,1,swift,corrected,1,2026-10-18 6
+sig,signal,1,sig,exact,0,2026-10-18 6
+siganl,signal,1,signal,corrected,0.5,2026-10-18 6
+signa,signal,1,signal,corrected,1,2026-10-18 6
+singaulrity,singularity,1,NA,rejected,2,2026-10-18 6
+singulrity,singularity,1,singularity,corrected,1,2026-10-18 6
+sizze,sizzle,1,sizzle,corrected,1,2026-10-18 6
+sldeghammer,sledgehammer,1,sledgehammer,corrected,1.5,2026-10-18 6
+snthesis,synthesis,1,synthesis,corrected,1,2026-10-18 6
+snyapse,synapse,1,synapse,corrected,0.5,2026-10-18 6
+sole,soul,1,sole,reject (dif meaning),0,2026-10-18 6
+spark,storm,1,spark,reject (dif meaning),0,2026-10-18 6
+spoler,spoiler,1,spoiler,corrected,1,2026-10-18 6
+sproket,sprocket,1,sprocket,corrected,1,2026-10-18 6
+starter,kit,1,starter,reject (dif meaning),0,2026-10-18 6
+state,control,1,state,reject (dif meaning),0,2026-10-18 6
+static,vi,1,static,reject (dif meaning),0,2026-10-18 6
+stop,pop,1,stop,reject (dif meaning),0,2026-10-18 6
+sugarizer,sugar,1,NA,rejected,3.294427190999916,2026-10-18 6
+suger,sugar,1,sugar,corrected,0.894427190999916,2026-10-18 6
+swif,swift,1,swift,corrected,1,2026-10-18 6
+switch,swift,1,switch,reject (dif meaning),0,2026-10-18 6
+syanpse,synapse,1,synapse,corrected,0.5,2026-10-18 6
+sygnal,signal,1,signal,corrected,0.8,2026-10-18 6
+synaspe,synapse,1,synapse,corrected,0.5,2026-10-18 6
+syntesis,synthesis,1,synthesis,corrected,1,2026-10-18 6
+tace,trace,1,lace,corrected,1,2026-10-18 6
+tacker,tracker,1,tracker,corrected,1,2026-10-18 6
+tando,tango,1,tango,corrected,0.8,2026-10-18 6
+taylor,tailor,1,taylor,reject (dif meaning),0,2026-10-18 6
+tcppacket,packet,1,NA,rejected,3.5656854249492382,2026-10-18 6
+td,ed,1,td,reject (dif meaning),0,2026-10-18 6
+temepst,tempest,1,tempest,corrected,0.5,2026-10-18 6
+termiantor,terminator,1,terminator,corrected,0.5,2026-10-18 6
+toggle,focus,1,NA,rejected,2.294427190999916,2026-10-18 6
+tom,sarah,1,tom,reject (dif meaning),0,2026-10-18 6
+tracemanager,tracer,1,NA,rejected,4.4,2026-10-18 6
+tracer,trace,1,tracer,exact,0,2026-10-18 6
+tracket,tracker,1,tracker,corrected,0.4,2026-10-18 6
+trakcer,tracker,1,tracker,corrected,0.5,2026-10-18 6
+trce,trace,1,trace,corrected,1,2026-10-18 6
+triolgy,trilogy,1,trilogy,corrected,0.5,2026-10-18 6
+ttitan,titan,1,titan,corrected,1,2026-10-18 6
+ui,io,1,ui,reject (dif meaning),0,2026-10-18 6
+uild,guild,1,guild,corrected,1,2026-10-18 6
+unmarshal,marshal,1,NA,rejected,3.7656854249492384,2026-10-18 6
+upaload,upload,1,upload,corrected,1,2026-10-18 6
+update,upload,1,update,reject (dif meaning),0,2026-10-18 6
+uploads,upload,1,upload,corrected,1,2026-10-18 6
+upoload,upload,1,upload,corrected,1,2026-10-18 6
+user,cluster,1,user,reject (dif meaning),0,2026-10-18 6
+uso,iso,1,iso,corrected,0.4,2026-10-18 6
+vectork,vector,1,vector,corrected,1,2026-10-18 6
+vectorr,vector,1,vector,corrected,1,2026-10-18 6
+vectorsource,vector,1,NA,rejected,4.765685424949238,2026-10-18 6
+vectos,vector,1,vector,corrected,0.894427190999916,2026-10-18 6
+velosity,velocity,1,velocity,corrected,0.5656854249492381,2026-10-18 6
+veolicty,velocity,1,velocity,corrected,1,2026-10-18 6
+version,versa,1,version,reject (dif meaning),0,2026-10-18 6
+vica,vice,1,sica,corrected,0.894427190999916,2026-10-18 6
+vlocity,velocity,1,velocity,corrected,1,2026-10-18 6
+wander,wonder,1,wander,reject (dif meaning),0,2026-10-18 6
+waypint,waypoint,1,waypoint,corrected,1,2026-10-18 6
+whipser,whisper,1,whisper,corrected,0.5,2026-10-18 6
+wise,vice,1,wise,reject (dif meaning),0,2026-10-18 6
+ynthesis,synthesis,1,synthesis,corrected,1,2026-10-18 6
+zci,spice,1,NA,rejected,1.2000000000000002,2026-10-18 6
+zer,zero,1,zero,corrected,1,2026-10-18 6
+zerio,zero,1,zero,corrected,1,2026-10-18 6
+zro,zero,1,oro,corrected,1,2026-10-18 6
+data,date,42,data,reject (dif meaning),0,2026-10-26 6
+poek,poke,3,poke,corrected,0.5,2026-10-26 6
+dated,date,2,dated,reject (dif meaning),0,2026-10-26 6
+el,bean,2,el,reject (dif meaning),0,2026-10-26 6
+daate,date,1,date,corrected,1,2026-10-26 6
+dae,date,1,date,corrected,1,2026-10-26 6
+datae,date,1,date,corrected,1,2026-10-26 6
+datel,date,1,date,corrected,1,2026-10-26 6
+doc,dock,1,doc,reject (dif meaning),0,2026-10-26 6
+figure,fig,1,figure,reject (dif meaning),0,2026-10-26 6
+rmap,ramp,1,ramp,corrected,0.5,2026-10-26 6
+sqash,squash,1,squash,corrected,1,2026-10-26 6
+squah,squash,1,squash,corrected,1,2026-10-26 6
+string,date,1,string,reject (dif meaning),0,2026-10-26 6
+time,date,1,time,reject (dif meaning),0,2026-10-26 6
+lamdba,lambda,9,lambda,corrected,0.5,2026-10-28 2
+lamba,lambda,8,lambda,corrected,1,2026-10-28 2
+lamda,lambda,7,lamda,reject (dif meaning),0,2026-10-28 2
+lambca,lambda,2,lambda,corrected,0.4,2026-10-28 2
+scscones,cones,2,NA,rejected,2.8,2026-10-28 2
+ehe,eye,1,eye,corrected,0.4,2026-10-28 2
+faces,face,1,faces,reject (dif meaning),0,2026-10-28 2
+fase,face,1,face,corrected,0.5656854249492381,2026-10-28 2
+labmda,lambda,1,lambda,corrected,0.5,2026-10-28 2
+lambada,lambda,1,lambda,corrected,1,2026-10-28 2
+lanbda,lambda,1,lambda,corrected,0.4,2026-10-28 2
+lense,lens,1,lens,corrected,1,2026-10-28 2
+sking,skin,1,skin,corrected,1,2026-10-28 2
+snyapse,synapse,1,synapse,corrected,0.5,2026-10-28 2
+syanpse,synapse,1,synapse,corrected,0.5,2026-10-28 2
+synaspe,synapse,1,synapse,corrected,0.5,2026-10-28 2
+tmeple,temple,1,temple,corrected,0.5,2026-10-28 2
+waterlin,waterline,1,waterline,corrected,1,2026-10-28 2

@@ -1,0 +1,52 @@
+---
+engine: knitr
+---
+
+```{r}
+library(tidyverse)
+library(reticulate)
+use_virtualenv("/Users/joshuachen/krillion-autocorrect/.venv", required = TRUE)
+```
+
+```{python}
+import clavier_lib as clavier
+import numpy as np
+import pandas as pd
+
+
+keyboard = clavier.load_dvorak()
+
+rows, cols = len(keyboard), len(keyboard)
+
+matrix_empty = np.empty((rows, cols))
+
+keys = list(keyboard)
+
+dist_df = pd.DataFrame(
+    matrix_empty,
+    index = [keys],
+    columns = [keys]
+)
+
+for i in keys:
+    for j in keys:
+        if i == j:
+            dist_df.at[i, j] = 0
+        else:
+            dist_df.at[i, j] = keyboard.char_distance(i, j)
+
+dist_df.index = dist_df.index.get_level_values(0)
+dist_df.columns = dist_df.columns.get_level_values(0)
+
+dist_df = dist_df.reset_index()
+```
+
+```{r}
+dist_matrix <- py$dist_df |>
+    column_to_rownames(var = "index") |>
+    as.matrix()
+```
+
+```{r}
+saveRDS(dist_matrix, file = "keyboards/dvorak_matrix.rds")
+```

@@ -1,0 +1,671 @@
+typo,fix,matched_answer,confidence,distance,prompt_id
+seallow,swallow,swallow,corrected,0.4,2026-08-16 3
+ti,tit,ti,reject (dif meaning),0,2026-08-16 3
+aox,fox,fox,corrected,1,2026-09-04 2
+at,bat,at,reject (dif meaning),0,2026-09-04 2
+biffallo,buffalo,NA,rejected,1.4,2026-09-04 2
+bubbit,rabbit,NA,rejected,1.894427190999916,2026-09-04 2
+buffafo,buffalo,buffalo,corrected,1,2026-09-04 2
+buffalw,buffalo,buffalo,corrected,1,2026-09-04 2
+came,camel,came,reject (dif meaning),0,2026-09-04 2
+camer,camel,camel,corrected,1,2026-09-04 2
+camml,camel,camel,corrected,1,2026-09-04 2
+canel,camel,camel,corrected,0.4,2026-09-04 2
+cmamel,camel,camel,corrected,1,2026-09-04 2
+cmel,camel,camel,corrected,1,2026-09-04 2
+dear,deer,dear,reject (dif meaning),0,2026-09-04 2
+deeri,deer,deer,corrected,1,2026-09-04 2
+deetr,deer,deer,corrected,1,2026-09-04 2
+dolphil,dolphin,dolphin,corrected,1,2026-09-04 2
+dolphon,dolphin,dolphin,corrected,0.4,2026-09-04 2
+dophin,dolphin,dolphin,corrected,1,2026-09-04 2
+foc,fox,fox,corrected,0.4,2026-09-04 2
+fow,fox,fox,corrected,0.8,2026-09-04 2
+goer,deer,NA,rejected,1.294427190999916,2026-09-04 2
+himan,human,human,corrected,0.4,2026-09-04 2
+himan,human,human,corrected,0.4,2026-09-04 2
+himan,human,human,corrected,0.4,2026-09-04 2
+hmuman,human,human,corrected,1,2026-09-04 2
+huma,human,human,corrected,1,2026-09-04 2
+hyman,human,human,corrected,0.4,2026-09-04 2
+man,human,man,reject (dif meaning),0,2026-09-04 2
+mkouse,mouse,mouse,corrected,1,2026-09-04 2
+mondey,monkey,monkey,corrected,1,2026-09-04 2
+monket,monkey,monkey,corrected,0.4,2026-09-04 2
+monky,monkey,monkey,corrected,1,2026-09-04 2
+moush,mouse,mouse,corrected,1,2026-09-04 2
+moush,mouse,mouse,corrected,1,2026-09-04 2
+muan,human,NA,rejected,1.5,2026-09-04 2
+muman,human,human,corrected,0.5656854249492381,2026-09-04 2
+muman,human,human,corrected,0.5656854249492381,2026-09-04 2
+ofox,fox,fox,corrected,1,2026-09-04 2
+pamel,camel,camel,corrected,1,2026-09-04 2
+pid,pig,pig,corrected,0.8,2026-09-04 2
+pif,pig,pig,corrected,0.4,2026-09-04 2
+rabbot,rabbit,rabbit,corrected,0.4,2026-09-04 2
+rabit,rabbit,rabbit,corrected,1,2026-09-04 2
+rabit,rabbit,rabbit,corrected,1,2026-09-04 2
+rabit,rabbit,rabbit,corrected,1,2026-09-04 2
+squirel,squirrel,squirrel,corrected,1,2026-09-04 2
+squirell,squirrel,squirrel,corrected,1.4,2026-09-04 2
+squirre,squirrel,squirrel,corrected,1,2026-09-04 2
+sqyirrel,squirrel,squirrel,corrected,0.4,2026-09-04 2
+wale,whale,wale,reject (dif meaning),0,2026-09-04 2
+wale,whale,wale,reject (dif meaning),0,2026-09-04 2
+whate,whale,whale,corrected,1,2026-09-04 2
+wol,fox,wolf,corrected,1,2026-09-04 2
+wolfd,wolf,wolf,corrected,1,2026-09-04 2
+wolfe,wolf,wolfe,reject (dif meaning),0,2026-09-04 2
+balelet,ballet,ballet,corrected,1,2026-10-07 6
+balet,ballet,ballet,corrected,1,2026-10-07 6
+balet,ballet,ballet,corrected,1,2026-10-07 6
+ciecus,circus,circus,corrected,0.4,2026-10-07 6
+ciecus,circus,circus,corrected,0.4,2026-10-07 6
+ciecus,circus,circus,corrected,0.4,2026-10-07 6
+ciecus,circus,circus,corrected,0.4,2026-10-07 6
+ciecys,circus,circus,corrected,0.8,2026-10-07 6
+circuss,circus,circus,corrected,1,2026-10-07 6
+cirsus,circus,circus,corrected,0.5656854249492381,2026-10-07 6
+conert,concert,concert,corrected,1,2026-10-07 6
+conxert,concert,concert,corrected,0.4,2026-10-07 6
+corcus,circus,circus,corrected,0.4,2026-10-07 6
+covnert,concert,NA,rejected,1.8,2026-10-07 6
+dramw,drama,drama,corrected,0.5656854249492381,2026-10-07 6
+drana,drama,drama,corrected,0.4,2026-10-07 6
+glay,play,play,corrected,1,2026-10-07 6
+halpening,happening,happening,corrected,0.5656854249492381,2026-10-07 6
+hapening,happening,happening,corrected,1,2026-10-07 6
+happending,happening,happening,corrected,1,2026-10-07 6
+hlay,play,play,corrected,1,2026-10-07 6
+honcert,concert,concert,corrected,1,2026-10-07 6
+ilay,play,play,corrected,0.8,2026-10-07 6
+lay,play,lay,reject (dif meaning),0,2026-10-07 6
+miusical,musical,musical,corrected,1,2026-10-07 6
+muscical,musical,musical,corrected,1,2026-10-07 6
+musicl,musical,musical,corrected,1,2026-10-07 6
+musicl,musical,musical,corrected,1,2026-10-07 6
+musival,musical,musical,corrected,0.4,2026-10-07 6
+musival,musical,musical,corrected,0.4,2026-10-07 6
+p ay,play,play,corrected,1,2026-10-07 6
+palay,play,play,corrected,1,2026-10-07 6
+palay,play,play,corrected,1,2026-10-07 6
+paly,play,play,corrected,0.5,2026-10-07 6
+paly,play,play,corrected,0.5,2026-10-07 6
+paly,play,play,corrected,0.5,2026-10-07 6
+paly,play,play,corrected,0.5,2026-10-07 6
+pay,play,pay,reject (dif meaning),0,2026-10-07 6
+pay,play,pay,reject (dif meaning),0,2026-10-07 6
+pay,play,pay,reject (dif meaning),0,2026-10-07 6
+pay,play,pay,reject (dif meaning),0,2026-10-07 6
+pay,play,pay,reject (dif meaning),0,2026-10-07 6
+pay,play,pay,reject (dif meaning),0,2026-10-07 6
+piny,play,NA,rejected,1.5656854249492382,2026-10-07 6
+pklay,play,play,corrected,1,2026-10-07 6
+plas,play,play,corrected,1,2026-10-07 6
+plat,play,play,corrected,0.4,2026-10-07 6
+plat,play,play,corrected,0.4,2026-10-07 6
+plat,play,play,corrected,0.4,2026-10-07 6
+playe,play,play,corrected,1,2026-10-07 6
+playu,play,play,corrected,1,2026-10-07 6
+playy,play,play,corrected,1,2026-10-07 6
+pley,play,play,corrected,0.894427190999916,2026-10-07 6
+ploy,play,play,corrected,1,2026-10-07 6
+plpy,play,play,corrected,1,2026-10-07 6
+ply,play,play,corrected,1,2026-10-07 6
+ply,play,play,corrected,1,2026-10-07 6
+ply,play,play,corrected,1,2026-10-07 6
+ply,play,play,corrected,1,2026-10-07 6
+sircus,circus,circus,corrected,0.5656854249492381,2026-10-07 6
+soncert,concert,concert,corrected,0.5656854249492381,2026-10-07 6
+surcus,circus,circus,corrected,0.9656854249492381,2026-10-07 6
+thjiller,thriller,thriller,corrected,1,2026-10-07 6
+tircus,circus,circus,corrected,1,2026-10-07 6
+tnrcus,circus,NA,rejected,2,2026-10-07 6
+wlay,play,play,corrected,1,2026-10-07 6
+ahands,hands,hands,corrected,1,2026-10-10 3
+ams,arms,hams,corrected,1,2026-10-10 3
+ands,hands,hands,corrected,1,2026-10-10 3
+ands,hands,hands,corrected,1,2026-10-10 3
+ands,hands,hands,corrected,1,2026-10-10 3
+ands,hands,hands,corrected,1,2026-10-10 3
+angs,legs,NA,rejected,1.8,2026-10-10 3
+archer,arches,archer,reject (dif meaning),0,2026-10-10 3
+archws,arches,arches,corrected,0.4,2026-10-10 3
+arems,arms,arms,corrected,1,2026-10-10 3
+arems,arms,arms,corrected,1,2026-10-10 3
+arhes,arches,arches,corrected,1,2026-10-10 3
+arme,arms,arms,corrected,0.5656854249492381,2026-10-10 3
+armsa,arms,arms,corrected,1,2026-10-10 3
+arthes,arches,arches,corrected,1,2026-10-10 3
+ayes,eyes,eyes,corrected,0.894427190999916,2026-10-10 3
+ayes,eyes,eyes,corrected,0.894427190999916,2026-10-10 3
+boes,eyes,NA,rejected,2,2026-10-10 3
+eaes,eyes,ears,corrected,0.4,2026-10-10 3
+ees,eyes,eyes,corrected,1,2026-10-10 3
+ees,eyes,eyes,corrected,1,2026-10-10 3
+efes,eyes,eyes,corrected,0.894427190999916,2026-10-10 3
+ers,ears,ears,corrected,1,2026-10-10 3
+ers,ears,ears,corrected,1,2026-10-10 3
+eues,eyes,eyes,corrected,0.4,2026-10-10 3
+eues,eyes,eyes,corrected,0.4,2026-10-10 3
+eues,eyes,eyes,corrected,0.4,2026-10-10 3
+eye,eyes,eye,reject (dif meaning),0,2026-10-10 3
+eyed,eyes,eyed,reject (dif meaning),0,2026-10-10 3
+eyee,eyes,eyes,corrected,0.5656854249492381,2026-10-10 3
+eyez,eyes,eyes,corrected,0.5656854249492381,2026-10-10 3
+eys,eyes,eyes,corrected,1,2026-10-10 3
+eys,eyes,eyes,corrected,1,2026-10-10 3
+eys,eyes,eyes,corrected,1,2026-10-10 3
+eys,eyes,eyes,corrected,1,2026-10-10 3
+eyses,eyes,eyes,corrected,1,2026-10-10 3
+feel,feet,feel,reject (dif meaning),0,2026-10-10 3
+fet,feet,feet,corrected,1,2026-10-10 3
+fett,feet,feet,corrected,0.8,2026-10-10 3
+ffet,feet,feet,corrected,0.5656854249492381,2026-10-10 3
+foet,feet,feet,corrected,1,2026-10-10 3
+foot,feet,foot,reject (dif meaning),0,2026-10-10 3
+gands,hands,hands,corrected,0.4,2026-10-10 3
+geet,feet,feet,corrected,0.4,2026-10-10 3
+habds,hands,hands,corrected,0.4,2026-10-10 3
+habds,hands,hands,corrected,0.4,2026-10-10 3
+hads,hands,hams,corrected,1,2026-10-10 3
+hand,hands,hand,reject (dif meaning),0,2026-10-10 3
+handa,hands,hands,corrected,0.4,2026-10-10 3
+handa,hands,hands,corrected,0.4,2026-10-10 3
+handsbe,hands,NA,rejected,2.5999999999999996,2026-10-10 3
+hangds,hands,hands,corrected,1,2026-10-10 3
+hangs,hands,hangs,reject (dif meaning),0,2026-10-10 3
+hangs,hands,hangs,reject (dif meaning),0,2026-10-10 3
+hanhs,hands,hands,corrected,1,2026-10-10 3
+hankds,hands,hands,corrected,1,2026-10-10 3
+hans,hands,hans,reject (dif meaning),0,2026-10-10 3
+hans,hands,hans,reject (dif meaning),0,2026-10-10 3
+harms,arms,harms,reject (dif meaning),0,2026-10-10 3
+heands,hands,hands,corrected,1,2026-10-10 3
+hegs,legs,legs,corrected,1,2026-10-10 3
+hnds,hands,hands,corrected,1,2026-10-10 3
+hnds,hands,hands,corrected,1,2026-10-10 3
+honds,hands,hands,corrected,1,2026-10-10 3
+kands,hands,hands,corrected,0.8,2026-10-10 3
+kips,lips,lips,corrected,0.4,2026-10-10 3
+leds,legs,legs,corrected,0.8,2026-10-10 3
+lefs,legs,legs,corrected,0.4,2026-10-10 3
+legh,legs,legs,corrected,1,2026-10-10 3
+legsa,legs,legs,corrected,1,2026-10-10 3
+lehs,legs,legs,corrected,0.4,2026-10-10 3
+lemses,lenses,lenses,corrected,0.4,2026-10-10 3
+letgs,legs,legs,corrected,1,2026-10-10 3
+mands,hands,hands,corrected,0.5656854249492381,2026-10-10 3
+mugs,legs,NA,rejected,1.788854381999832,2026-10-10 3
+peet,feet,feet,corrected,1,2026-10-10 3
+seyes,eyes,eyes,corrected,1,2026-10-10 3
+shonds,hands,NA,rejected,1.4,2026-10-10 3
+shouldsrs,shoulders,shoulders,corrected,0.5656854249492381,2026-10-10 3
+tegs,legs,legs,corrected,1,2026-10-10 3
+thishs,thighs,thighs,corrected,1,2026-10-10 3
+tight,thighs,tight,reject (dif meaning),0,2026-10-10 3
+weyes,eyes,eyes,corrected,1,2026-10-10 3
+writs,wrists,writs,reject (dif meaning),0,2026-10-10 3
+wyes,eyes,eyes,corrected,0.4,2026-10-10 3
+ovely,lovely,lovely,corrected,1,2026-10-18 6
+ope,hope,hope,corrected,1,2026-10-18 6
+able,cable,able,reject (dif meaning),0,2026-10-18 6
+acean,ocean,ocean,corrected,1,2026-10-18 6
+acean,ocean,ocean,corrected,1,2026-10-18 6
+agiony,agony,agony,corrected,1,2026-10-18 6
+ahaven,haven,haven,corrected,1,2026-10-18 6
+ain,rain,ain,reject (dif meaning),0,2026-10-18 6
+alde,dude,NA,rejected,0.9,2026-10-18 6
+ally,sally,ally,reject (dif meaning),0,2026-10-18 6
+an,bay,an,reject (dif meaning),0,2026-10-18 6
+atch,patch,patch,corrected,1,2026-10-18 6
+atumn,autumn,autumn,corrected,1,2026-10-18 6
+auro,aura,aura,corrected,1,2026-10-18 6
+ausk,dusk,dusk,corrected,0.8,2026-10-18 6
+autmn,autumn,autumn,corrected,1,2026-10-18 6
+automn,autumn,autumn,corrected,0.8,2026-10-18 6
+autuamn,autumn,autumn,corrected,1,2026-10-18 6
+bade,blade,fade,corrected,0.5656854249492381,2026-10-18 6
+bade,blade,fade,corrected,0.5656854249492381,2026-10-18 6
+barricad4,barricade,barricade,corrected,0.5656854249492381,2026-10-18 6
+barridade,barricade,barricade,corrected,0.4,2026-10-18 6
+bevely,lovely,NA,rejected,1.865685424949238,2026-10-18 6
+blean,ocean,NA,rejected,2,2026-10-18 6
+bloow,bloom,bloom,corrected,1,2026-10-18 6
+bnap,snap,snap,corrected,1,2026-10-18 6
+bost,rust,bolt,corrected,1,2026-10-18 6
+brdie,birdie,birdie,corrected,1,2026-10-18 6
+bublebee,bumblebee,bumblebee,corrected,1,2026-10-18 6
+cabler,cable,cable,corrected,1,2026-10-18 6
+cagle,cable,cable,corrected,0.4,2026-10-18 6
+cale,cable,gale,corrected,0.894427190999916,2026-10-18 6
+ceell,cell,cell,corrected,1,2026-10-18 6
+chanhe,chase,chance,corrected,1,2026-10-18 6
+chanse,chance,chance,corrected,0.5656854249492381,2026-10-18 6
+chiily,chilly,chilly,corrected,0.5656854249492381,2026-10-18 6
+cintrol,control,control,corrected,0.4,2026-10-18 6
+cirious,curious,curious,corrected,0.4,2026-10-18 6
+ckip,clip,clip,corrected,0.4,2026-10-18 6
+cocus,focus,focus,corrected,0.5656854249492381,2026-10-18 6
+cocus,focus,focus,corrected,0.5656854249492381,2026-10-18 6
+coilly,chilly,chilly,corrected,1,2026-10-18 6
+colalt,cobalt,cobalt,corrected,1,2026-10-18 6
+conrtrol,control,control,corrected,1,2026-10-18 6
+controle,control,control,corrected,1,2026-10-18 6
+crave,grave,crave,reject (dif meaning),0,2026-10-18 6
+crysal,crystal,crystal,corrected,1,2026-10-18 6
+crystel,crystal,crystal,corrected,0.894427190999916,2026-10-18 6
+crytal,crystal,crystal,corrected,1,2026-10-18 6
+curous,curious,curious,corrected,1,2026-10-18 6
+cystal,crystal,crystal,corrected,1,2026-10-18 6
+cystal,crystal,crystal,corrected,1,2026-10-18 6
+daen,dawn,dawn,corrected,0.4,2026-10-18 6
+dazz e,dazzle,dazzle,corrected,1,2026-10-18 6
+ddtch,dutch,dutch,corrected,1,2026-10-18 6
+ddude,dude,dude,corrected,1,2026-10-18 6
+deam,dream,dream,corrected,1,2026-10-18 6
+dhilly,chilly,chilly,corrected,0.4,2026-10-18 6
+dide,dude,dude,corrected,0.4,2026-10-18 6
+dieam,dream,dream,corrected,1,2026-10-18 6
+dirty,dusty,dirty,reject (dif meaning),0,2026-10-18 6
+dist,rust,NA,rejected,0.9656854249492381,2026-10-18 6
+disty,dusty,dusty,corrected,0.4,2026-10-18 6
+ditch,dutch,ditch,reject (dif meaning),0,2026-10-18 6
+domimo,domino,domino,corrected,0.4,2026-10-18 6
+domno,domino,domino,corrected,1,2026-10-18 6
+dones,bones,bones,corrected,0.894427190999916,2026-10-18 6
+dooe,dude,doom,corrected,1,2026-10-18 6
+dre,dare,dre,reject (dif meaning),0,2026-10-18 6
+dreamis,dream,NA,rejected,1.894427190999916,2026-10-18 6
+dreem,dream,dream,corrected,0.894427190999916,2026-10-18 6
+drewm,dream,dream,corrected,0.5656854249492381,2026-10-18 6
+dsty,dusty,dusty,corrected,1,2026-10-18 6
+ducsk,dusk,dusk,corrected,1,2026-10-18 6
+dude y,dude,NA,rejected,2.2,2026-10-18 6
+dude1,dude,dude,corrected,1,2026-10-18 6
+dudge,dude,budge,corrected,0.894427190999916,2026-10-18 6
+due,dude,due,reject (dif meaning),0,2026-10-18 6
+duede,dude,dude,corrected,1,2026-10-18 6
+duk,dusk,duke,corrected,1,2026-10-18 6
+duke,dude,duke,exact,0,2026-10-18 6
+dummi,dummy,dummy,corrected,0.8,2026-10-18 6
+dunny,sunny,sunny,corrected,0.4,2026-10-18 6
+eain,rain,rain,corrected,0.4,2026-10-18 6
+ebfinity,infinity,infinity,corrected,1.4,2026-10-18 6
+elecen,eleven,eleven,corrected,0.4,2026-10-18 6
+falare,flare,flare,corrected,1,2026-10-18 6
+fdare,dare,dare,corrected,1,2026-10-18 6
+feth,fetch,seth,corrected,0.8,2026-10-18 6
+fiolet,violet,violet,corrected,0.4,2026-10-18 6
+floom,bloom,bloom,corrected,0.5656854249492381,2026-10-18 6
+foces,focus,focus,corrected,1,2026-10-18 6
+focs,focus,focus,corrected,1,2026-10-18 6
+folow,flow,flow,corrected,1,2026-10-18 6
+forus,focus,focus,corrected,0.894427190999916,2026-10-18 6
+fosus,focus,focus,corrected,0.5656854249492381,2026-10-18 6
+foucus,focus,focus,corrected,1,2026-10-18 6
+fous,focus,focus,corrected,1,2026-10-18 6
+frave,grave,grave,corrected,0.4,2026-10-18 6
+futumn,autumn,autumn,corrected,1,2026-10-18 6
+fuvely,lovely,NA,rejected,1.8,2026-10-18 6
+gave,grave,gave,reject (dif meaning),0,2026-10-18 6
+geave,grave,grave,corrected,0.4,2026-10-18 6
+ghope,hope,hope,corrected,1,2026-10-18 6
+gliw,glow,glow,corrected,0.4,2026-10-18 6
+goperman,superman,NA,rejected,1.8,2026-10-18 6
+gorizon,horizon,horizon,corrected,0.4,2026-10-18 6
+graave,grave,grave,corrected,1,2026-10-18 6
+graavr,grave,NA,rejected,1.4,2026-10-18 6
+graves,grave,graves,reject (dif meaning),0,2026-10-18 6
+graves,grave,graves,reject (dif meaning),0,2026-10-18 6
+gream,dream,dream,corrected,0.8,2026-10-18 6
+grve,grave,grave,corrected,1,2026-10-18 6
+grve,grave,grave,corrected,1,2026-10-18 6
+hailstrom,hailstorm,hailstorm,corrected,0.5,2026-10-18 6
+hape,hope,haze,corrected,1,2026-10-18 6
+have,hope,have,reject (dif meaning),0,2026-10-18 6
+havev,haven,haven,corrected,0.8,2026-10-18 6
+havn,haven,haven,corrected,1,2026-10-18 6
+hipe,hope,hope,corrected,0.4,2026-10-18 6
+hipe,hope,hope,corrected,0.4,2026-10-18 6
+hipe,hope,hope,corrected,0.4,2026-10-18 6
+hoe,hope,hoe,reject (dif meaning),0,2026-10-18 6
+hoeizon,horizon,horizon,corrected,0.4,2026-10-18 6
+home,hope,home,reject (dif meaning),0,2026-10-18 6
+hooper,hopper,hooper,reject (dif meaning),0,2026-10-18 6
+hoper,hopper,hopper,corrected,1,2026-10-18 6
+hopr,hope,hope,corrected,0.4,2026-10-18 6
+hopw,hope,hope,corrected,0.4,2026-10-18 6
+horizopn,horizon,horizon,corrected,1,2026-10-18 6
+hoy,joy,joy,corrected,0.4,2026-10-18 6
+hoy,joy,joy,corrected,0.4,2026-10-18 6
+hpe,hope,hope,corrected,1,2026-10-18 6
+hunger,hunter,hunger,reject (dif meaning),0,2026-10-18 6
+iseam,dream,NA,rejected,1.365685424949238,2026-10-18 6
+jewlel,jewel,jewel,corrected,1,2026-10-18 6
+jhope,hope,hope,corrected,1,2026-10-18 6
+jope,hope,hope,corrected,0.4,2026-10-18 6
+jope,hope,hope,corrected,0.4,2026-10-18 6
+jpy,joy,joy,corrected,0.4,2026-10-18 6
+lally,sally,sally,corrected,1,2026-10-18 6
+lays,lace,lays,reject (dif meaning),0,2026-10-18 6
+leven,eleven,eleven,corrected,1,2026-10-18 6
+lia,lisa,gia,corrected,1,2026-10-18 6
+lire,flare,dire,corrected,1,2026-10-18 6
+locely,lovely,lovely,corrected,0.4,2026-10-18 6
+locus,focus,locus,reject (dif meaning),0,2026-10-18 6
+lones,bones,bones,corrected,1,2026-10-18 6
+loom,bloom,loom,reject (dif meaning),0,2026-10-18 6
+menny,penny,penny,corrected,1,2026-10-18 6
+monacrch,monarch,monarch,corrected,1,2026-10-18 6
+monts,monks,monks,corrected,1,2026-10-18 6
+nap,snap,nap,reject (dif meaning),0,2026-10-18 6
+nay,bay,nay,reject (dif meaning),0,2026-10-18 6
+oacket,packet,packet,corrected,0.4,2026-10-18 6
+ocea,ocean,ocean,corrected,1,2026-10-18 6
+oceam,ocean,ocean,corrected,0.4,2026-10-18 6
+oceen,ocean,ocean,corrected,0.894427190999916,2026-10-18 6
+ocen,ocean,ocean,corrected,1,2026-10-18 6
+ocenan,ocean,ocean,corrected,1,2026-10-18 6
+ocenan,ocean,ocean,corrected,1,2026-10-18 6
+ocern,ocean,ocean,corrected,1,2026-10-18 6
+ocesn,ocean,ocean,corrected,0.4,2026-10-18 6
+ocian,ocean,ocean,corrected,1,2026-10-18 6
+ocian,ocean,ocean,corrected,1,2026-10-18 6
+ociean,ocean,ocean,corrected,1,2026-10-18 6
+ociean,ocean,ocean,corrected,1,2026-10-18 6
+ocrean,ocean,ocean,corrected,1,2026-10-18 6
+odean,ocean,ocean,corrected,0.4,2026-10-18 6
+ofean,ocean,ocean,corrected,0.5656854249492381,2026-10-18 6
+oicedn,ocean,NA,rejected,1.8,2026-10-18 6
+onean,ocean,ocean,corrected,1,2026-10-18 6
+ones,bones,ones,reject (dif meaning),0,2026-10-18 6
+ontrol,control,control,corrected,1,2026-10-18 6
+oocea,ocean,NA,rejected,2,2026-10-18 6
+oovan,ocean,NA,rejected,1.894427190999916,2026-10-18 6
+op,pop,op,reject (dif meaning),0,2026-10-18 6
+orizon,horizon,horizon,corrected,1,2026-10-18 6
+osean,ocean,ocean,corrected,0.5656854249492381,2026-10-18 6
+ovean,ocean,ocean,corrected,0.4,2026-10-18 6
+ovean,ocean,ocean,corrected,0.4,2026-10-18 6
+ovean,ocean,ocean,corrected,0.4,2026-10-18 6
+ovean,ocean,ocean,corrected,0.4,2026-10-18 6
+ovean,ocean,ocean,corrected,0.4,2026-10-18 6
+ovean,ocean,ocean,corrected,0.4,2026-10-18 6
+ovean,ocean,ocean,corrected,0.4,2026-10-18 6
+p atch,patch,patch,corrected,1,2026-10-18 6
+pathch,patch,patch,corrected,1,2026-10-18 6
+pekaboo,peekaboo,peekaboo,corrected,1,2026-10-18 6
+pep,pop,pep,reject (dif meaning),0,2026-10-18 6
+pibr,pi,NA,rejected,1.9656854249492381,2026-10-18 6
+pibt,pi,NA,rejected,1.4,2026-10-18 6
+pillare,pillar,pillar,corrected,1,2026-10-18 6
+pir,pi,pi,corrected,1,2026-10-18 6
+pnap,snap,snap,corrected,1,2026-10-18 6
+pop1,pop,pop,corrected,1,2026-10-18 6
+poweder,powder,powder,corrected,1,2026-10-18 6
+power,powder,power,reject (dif meaning),0,2026-10-18 6
+promenafe,promenade,promenade,corrected,0.4,2026-10-18 6
+ptatch,patch,patch,corrected,1,2026-10-18 6
+rail,rain,rail,reject (dif meaning),0,2026-10-18 6
+raim,rain,rain,corrected,0.4,2026-10-18 6
+ranin,rain,rain,corrected,1,2026-10-18 6
+ranin,rain,rain,corrected,1,2026-10-18 6
+raon,rain,rain,corrected,0.4,2026-10-18 6
+reneagede,renegade,NA,rejected,1.5,2026-10-18 6
+riain,rain,rain,corrected,1,2026-10-18 6
+riain,rain,rain,corrected,1,2026-10-18 6
+rrin,rain,orin,corrected,1,2026-10-18 6
+rtain,rain,rain,corrected,1,2026-10-18 6
+rube,ruby,rue,corrected,1,2026-10-18 6
+sap,snap,sap,reject (dif meaning),0,2026-10-18 6
+sap,snap,sap,reject (dif meaning),0,2026-10-18 6
+sare,dare,dare,corrected,0.4,2026-10-18 6
+scean,ocean,ocean,corrected,1,2026-10-18 6
+scean,ocean,ocean,corrected,1,2026-10-18 6
+scen,ocean,NA,rejected,1.694427190999916,2026-10-18 6
+sean,ocean,sean,reject (dif meaning),0,2026-10-18 6
+sell,cell,sell,reject (dif meaning),0,2026-10-18 6
+sell,cell,sell,reject (dif meaning),0,2026-10-18 6
+shae,shade,shae,reject (dif meaning),0,2026-10-18 6
+shugar,sugar,sugar,corrected,1,2026-10-18 6
+shunder,thunder,thunder,corrected,1,2026-10-18 6
+sighal,signal,signal,corrected,0.4,2026-10-18 6
+siglal,signal,signal,corrected,1,2026-10-18 6
+signa,signal,signal,corrected,1,2026-10-18 6
+signam,signal,signal,corrected,0.894427190999916,2026-10-18 6
+signsl,signal,signal,corrected,0.4,2026-10-18 6
+singnal,signal,signal,corrected,1,2026-10-18 6
+singnal,signal,signal,corrected,1,2026-10-18 6
+singnal,signal,signal,corrected,1,2026-10-18 6
+slsy,salty,NA,rejected,1.4,2026-10-18 6
+snab,snap,snap,corrected,1,2026-10-18 6
+snao,snap,snap,corrected,0.4,2026-10-18 6
+snapo,snap,snap,corrected,1,2026-10-18 6
+snflower,sunflower,sunflower,corrected,1,2026-10-18 6
+snp,snap,snp,reject (dif meaning),0,2026-10-18 6
+sognal,signal,signal,corrected,0.4,2026-10-18 6
+sonny,sunny,sonny,exact,0,2026-10-18 6
+sorm,storm,sora,corrected,1,2026-10-18 6
+sould,soul,soul,corrected,1,2026-10-18 6
+sovely,lovely,lovely,corrected,1,2026-10-18 6
+space,spice,space,reject (dif meaning),0,2026-10-18 6
+spap,snap,snap,corrected,1,2026-10-18 6
+srain,rain,rain,corrected,1,2026-10-18 6
+stor,storm,storm,corrected,1,2026-10-18 6
+stor,storm,storm,corrected,1,2026-10-18 6
+storem,storm,storm,corrected,1,2026-10-18 6
+strm,storm,storm,corrected,1,2026-10-18 6
+strm,storm,storm,corrected,1,2026-10-18 6
+strorm,storm,storm,corrected,1,2026-10-18 6
+suger,sugar,sugar,corrected,0.894427190999916,2026-10-18 6
+sunday,sunny,sunday,reject (dif meaning),0,2026-10-18 6
+sundlower,sunflower,sunflower,corrected,0.4,2026-10-18 6
+sunfloer,sunflower,sunflower,corrected,1,2026-10-18 6
+sunk,dusk,sunk,reject (dif meaning),0,2026-10-18 6
+sunnd,sunny,sunny,corrected,1,2026-10-18 6
+sunnd,sunny,sunny,corrected,1,2026-10-18 6
+sunnd,sunny,sunny,corrected,1,2026-10-18 6
+sunnt,sunny,sunny,corrected,0.4,2026-10-18 6
+superban,superman,superman,corrected,0.8,2026-10-18 6
+supergurl,supergirl,supergirl,corrected,0.4,2026-10-18 6
+superma,superman,superman,corrected,1,2026-10-18 6
+supernan,superman,superman,corrected,0.4,2026-10-18 6
+suprman,superman,superman,corrected,1,2026-10-18 6
+susk,dusk,dusk,corrected,0.4,2026-10-18 6
+suunny,sunny,sunny,corrected,1,2026-10-18 6
+tain,rain,rain,corrected,0.4,2026-10-18 6
+tain,rain,rain,corrected,0.4,2026-10-18 6
+tain,rain,rain,corrected,0.4,2026-10-18 6
+tcean,ocean,ocean,corrected,1,2026-10-18 6
+truam,dream,NA,rejected,1.694427190999916,2026-10-18 6
+trynks,trunks,trunks,corrected,0.4,2026-10-18 6
+turunks,trunks,trunks,corrected,1,2026-10-18 6
+ude,dude,dude,corrected,1,2026-10-18 6
+unflower,sunflower,sunflower,corrected,1,2026-10-18 6
+unny,sunny,sunny,corrected,1,2026-10-18 6
+usunflower,sunflower,sunflower,corrected,1,2026-10-18 6
+vilet,violet,violet,corrected,1,2026-10-18 6
+vilet,violet,violet,corrected,1,2026-10-18 6
+viole t,violet,violet,corrected,1,2026-10-18 6
+violt,violet,violet,corrected,1,2026-10-18 6
+viooet,violet,violet,corrected,0.4,2026-10-18 6
+vuiolet,violet,violet,corrected,1,2026-10-18 6
+wain,rain,rain,corrected,0.8,2026-10-18 6
+way,joy,way,reject (dif meaning),0,2026-10-18 6
+wodnder,wonder,wonder,corrected,1,2026-10-18 6
+wohder,wonder,wonder,corrected,0.4,2026-10-18 6
+woinder,wonder,wonder,corrected,1,2026-10-18 6
+wolfd,wolf,wolfe,corrected,0.4,2026-10-18 6
+wolfe,wolf,wolfe,exact,0,2026-10-18 6
+womder,wonder,wonder,corrected,0.4,2026-10-18 6
+womnder,wonder,wonder,corrected,1,2026-10-18 6
+wondeer,wonder,wonder,corrected,1,2026-10-18 6
+woner,wonder,wonder,corrected,1,2026-10-18 6
+woner,wonder,wonder,corrected,1,2026-10-18 6
+wonfdr,wonder,wonder,corrected,0.8,2026-10-18 6
+wonfer,wonder,wonder,corrected,0.4,2026-10-18 6
+wonter,wonder,wonder,corrected,0.894427190999916,2026-10-18 6
+wope,hope,hope,corrected,1,2026-10-18 6
+wuin,ruin,ruin,corrected,0.8,2026-10-18 6
+xontrol,control,control,corrected,0.4,2026-10-18 6
+yoy,joy,joy,corrected,0.5656854249492381,2026-10-18 6
+adate,date,date,corrected,1,2026-10-26 6
+bock,dock,dock,corrected,0.894427190999916,2026-10-26 6
+cock,dock,cock,reject (dif meaning),0,2026-10-26 6
+dovk,dock,dock,corrected,0.4,2026-10-26 6
+dovk,dock,dock,corrected,0.4,2026-10-26 6
+firn,corn,NA,rejected,0.9656854249492381,2026-10-26 6
+fock,dock,dock,corrected,0.4,2026-10-26 6
+hey,hip,hey,reject (dif meaning),0,2026-10-26 6
+jak,jack,jack,corrected,1,2026-10-26 6
+lie,lime,lie,reject (dif meaning),0,2026-10-26 6
+pinch,peach,pinch,reject (dif meaning),0,2026-10-26 6
+poach,peach,poach,reject (dif meaning),0,2026-10-26 6
+poe,poke,poe,reject (dif meaning),0,2026-10-26 6
+rapmp,ramp,ramp,corrected,1,2026-10-26 6
+remp,ramp,ramp,corrected,0.894427190999916,2026-10-26 6
+romp,ramp,ramp,corrected,1,2026-10-26 6
+sip,hip,sip,reject (dif meaning),0,2026-10-26 6
+ace,face,ace,reject (dif meaning),0,2026-10-28 2
+ace,face,ace,reject (dif meaning),0,2026-10-28 2
+ace,face,ace,reject (dif meaning),0,2026-10-28 2
+ahair,hair,hair,corrected,1,2026-10-28 2
+ahair,hair,hair,corrected,1,2026-10-28 2
+air,hair,air,reject (dif meaning),0,2026-10-28 2
+air,hair,air,reject (dif meaning),0,2026-10-28 2
+bouth,mouth,mouth,corrected,0.8,2026-10-28 2
+cace,face,face,corrected,0.5656854249492381,2026-10-28 2
+cace,face,face,corrected,0.5656854249492381,2026-10-28 2
+cace,face,face,corrected,0.5656854249492381,2026-10-28 2
+chgn,chin,chin,corrected,1,2026-10-28 2
+cose,nose,nose,corrected,1,2026-10-28 2
+cye,eye,eye,corrected,0.8,2026-10-28 2
+dace,face,face,corrected,0.4,2026-10-28 2
+dair,hair,hair,corrected,1,2026-10-28 2
+deeth,teeth,teeth,corrected,0.894427190999916,2026-10-28 2
+ea,ear,ea,reject (dif meaning),0,2026-10-28 2
+eard,beard,beard,corrected,1,2026-10-28 2
+eart,ear,ear,corrected,1,2026-10-28 2
+eyedi,eye,NA,rejected,1.5,2026-10-28 2
+eyr,eye,eye,corrected,0.4,2026-10-28 2
+eyte,eye,eye,corrected,1,2026-10-28 2
+face1,face,face,corrected,1,2026-10-28 2
+facen,face,face,corrected,1,2026-10-28 2
+fae,face,face,corrected,1,2026-10-28 2
+fae,face,face,corrected,1,2026-10-28 2
+fae,face,face,corrected,1,2026-10-28 2
+fae,face,face,corrected,1,2026-10-28 2
+fae,face,face,corrected,1,2026-10-28 2
+fae,face,face,corrected,1,2026-10-28 2
+fae,face,face,corrected,1,2026-10-28 2
+fae,face,face,corrected,1,2026-10-28 2
+fase,face,face,corrected,0.5656854249492381,2026-10-28 2
+fave,face,face,corrected,0.4,2026-10-28 2
+fave,face,face,corrected,0.4,2026-10-28 2
+fave,face,face,corrected,0.4,2026-10-28 2
+fave,face,face,corrected,0.4,2026-10-28 2
+fave,face,face,corrected,0.4,2026-10-28 2
+fave,face,face,corrected,0.4,2026-10-28 2
+fce,face,face,corrected,1,2026-10-28 2
+fce,face,face,corrected,1,2026-10-28 2
+fce,face,face,corrected,1,2026-10-28 2
+fdace,face,face,corrected,1,2026-10-28 2
+forehear,forehead,forehead,corrected,0.5656854249492381,2026-10-28 2
+forhead,forehead,forehead,corrected,1,2026-10-28 2
+forhead,forehead,forehead,corrected,1,2026-10-28 2
+frce,face,face,corrected,1,2026-10-28 2
+gace,face,face,corrected,0.4,2026-10-28 2
+gair,hair,hair,corrected,0.4,2026-10-28 2
+gle,eye,NA,rejected,1.894427190999916,2026-10-28 2
+haie,hair,hair,corrected,0.4,2026-10-28 2
+haior,hair,hair,corrected,1,2026-10-28 2
+hairs,hair,hairs,reject (dif meaning),0,2026-10-28 2
+hairs,hair,hairs,reject (dif meaning),0,2026-10-28 2
+hairt,hair,hair,corrected,1,2026-10-28 2
+hait,hair,hair,corrected,0.4,2026-10-28 2
+hait,hair,hair,corrected,0.4,2026-10-28 2
+haor,hair,hair,corrected,0.4,2026-10-28 2
+har,hair,ear,corrected,1,2026-10-28 2
+har,hair,ear,corrected,1,2026-10-28 2
+har,hair,ear,corrected,1,2026-10-28 2
+har,hair,ear,corrected,1,2026-10-28 2
+harir,hair,hair,corrected,1,2026-10-28 2
+harir,hair,hair,corrected,1,2026-10-28 2
+heair,hair,hair,corrected,1,2026-10-28 2
+heair,hair,hair,corrected,1,2026-10-28 2
+heair,hair,hair,corrected,1,2026-10-28 2
+heair,hair,hair,corrected,1,2026-10-28 2
+hear,hair,hear,reject (dif meaning),0,2026-10-28 2
+hear,ear,hear,reject (dif meaning),0,2026-10-28 2
+heir,hair,heir,reject (dif meaning),0,2026-10-28 2
+heir,hair,heir,reject (dif meaning),0,2026-10-28 2
+heir,hair,heir,reject (dif meaning),0,2026-10-28 2
+heir,hair,heir,reject (dif meaning),0,2026-10-28 2
+heir,hair,heir,reject (dif meaning),0,2026-10-28 2
+heirs,hair,heirs,reject (dif meaning),0,2026-10-28 2
+hiar,hair,hair,corrected,0.5,2026-10-28 2
+iye,eye,eye,corrected,1,2026-10-28 2
+kin,skin,kin,reject (dif meaning),0,2026-10-28 2
+kips,lips,lips,corrected,0.4,2026-10-28 2
+lace,face,lace,reject (dif meaning),0,2026-10-28 2
+lends,lens,lends,reject (dif meaning),0,2026-10-28 2
+lense,lens,lens,corrected,1,2026-10-28 2
+lense,lens,lens,corrected,1,2026-10-28 2
+louth,mouth,mouth,corrected,0.894427190999916,2026-10-28 2
+meeth,teeth,teeth,corrected,1,2026-10-28 2
+mno th,mouth,NA,rejected,2,2026-10-28 2
+month,mouth,month,reject (dif meaning),0,2026-10-28 2
+mooth,mouth,mouth,corrected,0.8,2026-10-28 2
+moouth,mouth,mouth,corrected,1,2026-10-28 2
+moth,mouth,moth,reject (dif meaning),0,2026-10-28 2
+moth,mouth,moth,reject (dif meaning),0,2026-10-28 2
+mothu,mouth,NA,rejected,1.9313708498984763,2026-10-28 2
+motuth,mouth,mouth,corrected,1,2026-10-28 2
+mouh,mouth,mouth,corrected,1,2026-10-28 2
+mouhth,mouth,mouth,corrected,1,2026-10-28 2
+mounh,mouth,mouth,corrected,0.894427190999916,2026-10-28 2
+mouthi,mouth,mouth,corrected,1,2026-10-28 2
+mouyh,mouth,mouth,corrected,0.4,2026-10-28 2
+mpouth,mouth,mouth,corrected,1,2026-10-28 2
+muth,mouth,mouth,corrected,1,2026-10-28 2
+norse,nose,nose,corrected,1,2026-10-28 2
+note,nose,note,reject (dif meaning),0,2026-10-28 2
+nouth,mouth,mouth,corrected,0.4,2026-10-28 2
+nouth,mouth,mouth,corrected,0.4,2026-10-28 2
+ose,nose,nose,corrected,1,2026-10-28 2
+pace,face,pace,reject (dif meaning),0,2026-10-28 2
+pein,skin,NA,rejected,2,2026-10-28 2
+rose,nose,rose,reject (dif meaning),0,2026-10-28 2
+sece,face,NA,rejected,1.694427190999916,2026-10-28 2
+skell,skull,skull,corrected,1,2026-10-28 2
+skil,skin,skin,corrected,1,2026-10-28 2
+skinb,skin,skin,corrected,1,2026-10-28 2
+skyll,skull,skull,corrected,0.4,2026-10-28 2
+songue,tongue,tongue,corrected,1,2026-10-28 2
+south,mouth,south,reject (dif meaning),0,2026-10-28 2
+sull,skull,skull,corrected,1,2026-10-28 2
+sye,eye,eye,corrected,0.5656854249492381,2026-10-28 2
+taeth,teeth,teeth,corrected,0.894427190999916,2026-10-28 2
+te ple,temple,temple,corrected,1,2026-10-28 2
+teech,teeth,teeth,corrected,1,2026-10-28 2
+teeht,teeth,teeth,corrected,0.5,2026-10-28 2
+teetch,teeth,teeth,corrected,1,2026-10-28 2
+temble,temple,temple,corrected,1,2026-10-28 2
+theth,teeth,teeth,corrected,1,2026-10-28 2
+thungue,tongue,NA,rejected,1.8,2026-10-28 2
+tondue,tongue,tongue,corrected,0.8,2026-10-28 2
+tonge,tongue,tongue,corrected,1,2026-10-28 2
+tonge,tongue,tongue,corrected,1,2026-10-28 2
+tonge,tongue,tongue,corrected,1,2026-10-28 2
+tongiue,tongue,tongue,corrected,1,2026-10-28 2
+tooth,teeth,tooth,reject (dif meaning),0,2026-10-28 2
+tooth,teeth,tooth,reject (dif meaning),0,2026-10-28 2
+tougue,tongue,tongue,corrected,0.894427190999916,2026-10-28 2
+tougue,tongue,tongue,corrected,0.894427190999916,2026-10-28 2
+tougue,tongue,tongue,corrected,0.894427190999916,2026-10-28 2
+toungue,tongue,tongue,corrected,1,2026-10-28 2
+tungue,tongue,tongue,corrected,0.8,2026-10-28 2
+wair,hair,hair,corrected,1,2026-10-28 2
+ye,eye,ye,reject (dif meaning),0,2026-10-28 2
+ye,eye,ye,reject (dif meaning),0,2026-10-28 2
