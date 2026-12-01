@@ -1,0 +1,167 @@
+---
+engine: knitr
+---
+
+
+```{r}
+library(tidyverse)
+library(stringdist)
+library(stringi)
+library(Biostrings)
+library(reticulate)
+use_virtualenv("/Users/joshuachen/krillion-autocorrect/.venv", required = TRUE)
+```
+
+
+```{python}
+import clavier_lib as clavier
+import numpy as np
+import pandas as pd
+
+
+keyboard = clavier.load_qwerty()
+
+rows, cols = len(keyboard), len(keyboard)
+
+matrix_empty = np.empty((rows, cols))
+
+keys = list(keyboard)
+
+dist_df = pd.DataFrame(
+    matrix_empty,
+    index = [keys],
+    columns = [keys]
+)
+
+for i in keys:
+    for j in keys:
+        if i == j:
+            dist_df.at[i, j] = 0
+        else:
+            dist_df.at[i, j] = keyboard.char_distance(i, j)
+
+dist_df.index = dist_df.index.get_level_values(0)
+dist_df.columns = dist_df.columns.get_level_values(0)
+
+dist_df = dist_df.reset_index()
+```
+
+```{r}
+dist_matrix <- py$dist_df |>
+    column_to_rownames(var = "index") |>
+    as.matrix()
+
+dist_matrix <- 0.4 * dist_matrix
+
+
+krillion_data <- read_csv("/Users/joshuachen/krillion/saved/krillion_responses.csv")
+```
+
+```{r}
+normalize_str <- function(x) {
+    clean_x <- x |>
+        stri_trans_nfc() |>
+        stri_trans_general("Latin-ASCII") |>
+        str_to_lower() |>
+        str_replace_all("[^a-z0-9\\s]", " ") |>
+        str_squish()
+
+    return(clean_x)
+}
+
+library(stringr)
+
+wagner_fischer_keyboard <- function(word1, word2, key_dist_matrix) {
+    chars1 <- str_split_1(word1, "")
+    chars2 <- str_split_1(word2, "")
+    
+    n_rows <- length(chars2) + 1
+    n_cols <- length(chars1) + 1
+    
+    # Use numeric (NA_real_) since key distances are often decimals (e.g., Euclidean distance)
+    wf_dist_matrix <- matrix(
+        data = NA_real_,
+        nrow = n_rows,
+        ncol = n_cols,
+        dimnames = list(c("", chars2), c("", chars1))
+    )
+    
+    # Initialize first row and column (base insertion/deletion costs)
+    wf_dist_matrix[, 1] <- 0:(n_rows - 1)
+    wf_dist_matrix[1, ] <- 0:(n_cols - 1)
+    
+    # Fill the matrix
+    for (i in 2:n_rows) {
+        for (j in 2:n_cols) {
+        c2 <- chars2[i - 1]
+        c1 <- chars1[j - 1]
+        
+        # Look up substitution cost from your key distance matrix
+        sub_cost <- key_dist_matrix[c2, c1]
+        
+        wf_dist_matrix[i, j] <- min(
+            wf_dist_matrix[i - 1, j] + 1,          # Deletion
+            wf_dist_matrix[i, j - 1] + 1,          # Insertion
+            wf_dist_matrix[i - 1, j - 1] + sub_cost # Keyboard-weighted substitution
+        )
+        }
+    }
+    
+    return(wf_dist_matrix)
+}
+
+
+krillion_data <- krillion_data |>
+    mutate(
+        prompt_id = paste(date, prompt_num)
+    )
+```
+
+```{r}
+set.seed(123)
+sampled_groups <- sample(unique(krillion_data$prompt_id), size = 5)
+
+
+
+test_set <- krillion_data |>
+    filter(prompt_id %in% sampled_groups)
+
+autocorrect <- function(input, answers) {
+    clean_input <- normalize_str(input)
+    clean_answers <- normalize_str(answers)
+
+    if (clean_input %in% answers) {
+        exact_idx <- which(clean_answers == clean_input)[1]
+        return(list(matched_answer = answers[exact_idx], confidence = "exact"))
+    }
+
+    distances <- wagner_fischer_keyboard(clean_input, clean_answers, dist_matrix)
+
+    min_dist <- min(distances)
+    best_idx <- which(distances == min_dist)[1]
+
+    input_len <- nchar(clean_input)
+    if (input_len <= 5) {
+        max_dist <- 1
+    }
+    else if (input_len <= 10) {
+        max_dist <- 2
+    }
+    else if (input_len <= 18) {
+        max_dist <- 4
+    }
+    else {
+        max_dist <- 6
+    }
+
+    if (min_dist <= max_dist) {
+        return(list(
+            matched_answer = valid_answers[best_idx]
+            confidence = "corrected",
+            distance = min_dist
+        ))
+    }
+
+    return(list(matched_answer = NULL, confidence = "rejected", distance = min_dist))
+}
+```
