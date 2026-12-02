@@ -426,7 +426,7 @@ test_multi_typo <- test_set |>
 
 ## Benchmarks
 
-### 1. Archive False-Positive Collisions (Baseline Without Global Veto)
+### Archive False-Positive Collisions (Baseline Without Global Veto)
 
 Passing `clean_other = character(0)` isolates how many real Krillion collision pairs are already stopped by `kb_edit_distance` + `max_dist(L)` + `max_osa` alone before the global distractor veto runs.
 
@@ -458,13 +458,16 @@ fp_results <- map(group_split(false_positive_set, prompt_id), function(x) {
     bind_rows()
 
 fp_results |>
-    count(distance, confidence) |>
+    mutate(
+        is_correct = matched_answer == key,
+    ) |>
+    count(distance, confidence, is_correct) |>
     group_by(distance) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     knitr::kable()
 ```
 
-### 2. MSR Keystroke Spelling Pairs
+### MSR Keystroke Spelling Pairs
 
 ```{r}
 #| label: msr-benchmark
@@ -494,12 +497,17 @@ msr_test <- map(test_set, function(x) {
 write_csv(msr_test, "saved/msr_autocorrect.csv")
 
 msr_test |>
-    count(confidence) |>
+    mutate(
+        is_correct = matched_answer == fix,
+        is_real_word = typo %in% all_clean_answers
+    ) |>
+    group_by(is_real_word) |>
+    count(confidence, is_correct) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     knitr::kable()
 ```
 
-### 3. GitHub Typo Corpus
+### GitHub Typo Corpus
 
 *(Note: this corpus contains both true spelling typos and semantic code-refactor diffs such as `change → chance` or `data → date`, which are expected to trigger `reject (dif meaning)`.)*
 
@@ -531,12 +539,17 @@ github_test <- map(test_set, function(x) {
 write_csv(github_test, "saved/github_autocorrect.csv")
 
 github_test |>
-    count(confidence) |>
+    mutate(
+        is_correct = matched_answer == correction,
+        is_real_word = typo %in% all_clean_answers
+    ) |>
+    group_by(is_real_word) |>
+    count(confidence, is_correct) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     knitr::kable()
 ```
 
-### 4. Multi-Word `nlpaug` Benchmark
+### Multi-Word `nlpaug` Benchmark
 
 ```{r}
 #| label: nlpaug-multi-benchmark
@@ -566,7 +579,12 @@ multi_test <- map(test_set, function(x) {
 write_csv(multi_test, "saved/nlpaug_multi_autocorrect.csv")
 
 multi_test |>
-    count(confidence) |>
+    mutate(
+        is_correct = matched_answer == answer,
+        is_real_word = nlpaug_typo %in% all_clean_answers
+    ) |>
+    group_by(is_real_word) |>
+    count(confidence, is_correct) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     knitr::kable()
 ```
@@ -577,11 +595,11 @@ multi_test |>
 #| label: benchmark-summary-table
 
 bind_rows(
-    msr_test    |> transmute(dataset = "MSR Keystroke Pairs", confidence),
-    github_test |> transmute(dataset = "GitHub Typo Corpus", confidence),
-    multi_test  |> transmute(dataset = "Multi-Word (nlpaug)", confidence)
+    msr_test    |> transmute(dataset = "MSR Keystroke Pairs", confidence, is_correct = matched_answer == fix),
+    github_test |> transmute(dataset = "GitHub Typo Corpus",  confidence, is_correct = matched_answer == correction),
+    multi_test  |> transmute(dataset = "Multi-Word (nlpaug)", confidence, is_correct = matched_answer == answer)
 ) |>
-    count(dataset, confidence) |>
+    count(dataset, confidence, is_correct) |>
     group_by(dataset) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     ungroup() |>
