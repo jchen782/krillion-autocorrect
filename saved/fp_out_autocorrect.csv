@@ -5556,7 +5556,7 @@ basar,NA,rejected,NA,2026-08-17 5,NA,0
 coala,coal,corrected,1,2026-08-17 5,NA,1
 coaly,coal,corrected,1,2026-08-17 5,NA,1
 comal,coal,corrected,1,2026-08-17 5,NA,1
-copal,coal,corrected,1,2026-08-17 5,1,2
+copal,NA,rejected (ambiguous),1,2026-08-17 5,1,2
 cowal,coal,corrected,1,2026-08-17 5,NA,1
 coxal,coal,corrected,1,2026-08-17 5,NA,1
 yoal,NA,rejected,1.4422205101855958,2026-08-17 5,NA,0
@@ -23311,7 +23311,7 @@ stin,NA,rejected,NA,2026-09-07 3,NA,0
 tasin,NA,rejected,NA,2026-09-07 3,NA,0
 uptin,NA,rejected,NA,2026-09-07 3,NA,0
 ramin,NA,rejected,NA,2026-09-07 3,NA,0
-carin,arin,corrected,1,2026-09-07 3,1,3
+carin,NA,rejected (ambiguous),1,2026-09-07 3,1,3
 darin,arin,corrected,1,2026-09-07 3,NA,1
 hamin,NA,rejected,NA,2026-09-07 3,NA,0
 zain,NA,rejected,NA,2026-09-07 3,NA,0
@@ -23352,7 +23352,7 @@ aluin,NA,rejected,NA,2026-09-07 3,NA,0
 davin,NA,rejected,NA,2026-09-07 3,NA,0
 farin,arin,corrected,1,2026-09-07 3,NA,1
 kacin,NA,rejected,NA,2026-09-07 3,NA,0
-karin,arin,corrected,1,2026-09-07 3,1,2
+karin,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 makin,NA,rejected,NA,2026-09-07 3,NA,0
 mawin,NA,rejected,NA,2026-09-07 3,NA,0
 narin,arin,corrected,1,2026-09-07 3,NA,1
@@ -23696,7 +23696,7 @@ abora,NA,rejected,NA,2026-09-07 3,NA,0
 atora,tora,corrected,1,2026-09-07 3,NA,1
 alora,NA,rejected,NA,2026-09-07 3,NA,0
 asora,NA,rejected,NA,2026-09-07 3,NA,0
-ara,arua,corrected,1,2026-09-07 3,1,2
+ara,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 aira,aura,corrected,0.4,2026-09-07 3,NA,1
 arao,NA,rejected,NA,2026-09-07 3,NA,0
 adria,NA,rejected,NA,2026-09-07 3,NA,0
@@ -23995,7 +23995,7 @@ anyi,NA,rejected,NA,2026-09-07 3,NA,0
 txai,NA,rejected,NA,2026-09-07 3,NA,0
 auki,NA,rejected,NA,2026-09-07 3,NA,0
 arbi,NA,rejected,NA,2026-09-07 3,NA,0
-arni,arin,corrected,0.5,2026-09-07 3,0.5,2
+arni,NA,rejected (ambiguous),0.5,2026-09-07 3,0.5,2
 arvi,NA,rejected,NA,2026-09-07 3,NA,0
 huai,NA,rejected,NA,2026-09-07 3,NA,0
 mbai,NA,rejected,NA,2026-09-07 3,NA,0
@@ -24049,7 +24049,7 @@ ahaz,NA,rejected,NA,2026-09-07 3,NA,0
 aja,NA,rejected,NA,2026-09-07 3,NA,0
 avar,NA,rejected,NA,2026-09-07 3,NA,0
 aga,NA,rejected,NA,2026-09-07 3,NA,0
-aua,arua,corrected,1,2026-09-07 3,1,3
+aua,NA,rejected (ambiguous),1,2026-09-07 3,1,3
 awa,mawa,corrected,1,2026-09-07 3,NA,1
 aza,NA,rejected,NA,2026-09-07 3,NA,0
 apas,NA,rejected,NA,2026-09-07 3,NA,0
@@ -24157,7 +24157,7 @@ agung,NA,rejected,NA,2026-09-07 3,NA,0
 aguna,NA,rejected,NA,2026-09-07 3,NA,0
 agua,arua,corrected,0.5656854249492381,2026-09-07 3,1,2
 aguaji,aguano,corrected,0.9656854249492381,2026-09-07 3,2.4,1
-hom,ahom,corrected,1,2026-09-07 3,1,2
+hom,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 phom,NA,rejected,2,2026-09-07 3,NA,0
 ahoy,ahom,corrected,0.894427190999916,2026-09-07 3,NA,1
 achomi,NA,rejected,2.294427190999916,2026-09-07 3,2.8,0
@@ -24610,10 +24610,10 @@ asna,NA,rejected,NA,2026-09-07 3,NA,0
 ajne,NA,rejected,NA,2026-09-07 3,NA,0
 anny,NA,rejected,NA,2026-09-07 3,NA,0
 ajnc,NA,rejected,NA,2026-09-07 3,NA,0
-anis,ais,corrected,1,2026-09-07 3,1,2
+anis,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 aix,ais,corrected,0.4,2026-09-07 3,NA,1
 aika,NA,rejected,NA,2026-09-07 3,NA,0
-aire,aore,corrected,0.4,2026-09-07 3,0.4,2
+aire,NA,rejected (ambiguous),0.4,2026-09-07 3,0.4,2
 aiwa,NA,rejected,NA,2026-09-07 3,NA,0
 aija,NA,rejected,1.6492422502470643,2026-09-07 3,NA,0
 aiko,jaiko,corrected,1,2026-09-07 3,NA,1
@@ -25384,7 +25384,7 @@ feurio,NA,rejected,2.8944271909999157,2026-09-07 3,3.264911064067352,0
 krio,NA,rejected,NA,2026-09-07 3,NA,0
 kurdo,NA,rejected,NA,2026-09-07 3,NA,0
 kauri,NA,rejected,NA,2026-09-07 3,NA,0
-kuri,kubi,corrected,0.894427190999916,2026-09-07 3,0.894427190999916,3
+kuri,NA,rejected (ambiguous),0.894427190999916,2026-09-07 3,0.894427190999916,3
 kuris,NA,rejected,NA,2026-09-07 3,NA,0
 kurik,NA,rejected,NA,2026-09-07 3,NA,0
 aureo,NA,rejected,NA,2026-09-07 3,NA,0
@@ -25917,7 +25917,7 @@ sorb,NA,rejected,NA,2026-09-07 3,NA,0
 bors,NA,rejected,2,2026-09-07 3,NA,0
 gort,NA,rejected,NA,2026-09-07 3,NA,0
 torg,NA,rejected,1.6,2026-09-07 3,NA,0
-goro,boro,corrected,0.4,2026-09-07 3,0.4,2
+goro,NA,rejected (ambiguous),0.4,2026-09-07 3,0.4,2
 borp,boro,corrected,0.4,2026-09-07 3,NA,1
 hort,NA,rejected,1.6,2026-09-07 3,NA,0
 poro,NA,rejected,1.6492422502470643,2026-09-07 3,2,0
@@ -25927,7 +25927,7 @@ sors,NA,rejected,NA,2026-09-07 3,NA,0
 ort,NA,rejected,NA,2026-09-07 3,NA,0
 zori,NA,rejected,2,2026-09-07 3,NA,0
 pora,kora,corrected,0.894427190999916,2026-09-07 3,1.264911064067352,1
-ora,jora,corrected,1,2026-09-07 3,1,3
+ora,NA,rejected (ambiguous),1,2026-09-07 3,1,3
 yorn,norn,corrected,0.8,2026-09-07 3,NA,1
 doro,boro,corrected,0.894427190999916,2026-09-07 3,1.2000000000000002,1
 xor,NA,rejected,NA,2026-09-07 3,NA,0
@@ -25943,12 +25943,12 @@ loro,NA,rejected,1.2000000000000002,2026-09-07 3,1.6492422502470643,0
 moro,horo,corrected,0.5656854249492381,2026-09-07 3,0.8,2
 mory,NA,rejected,NA,2026-09-07 3,NA,0
 jory,NA,rejected,2,2026-09-07 3,NA,0
-roro,boro,corrected,0.894427190999916,2026-09-07 3,0.894427190999916,2
+roro,NA,rejected (ambiguous),0.894427190999916,2026-09-07 3,0.894427190999916,2
 nord,NA,rejected,1.264911064067352,2026-09-07 3,2,0
 xoro,xoco,corrected,0.894427190999916,2026-09-07 3,1.2000000000000002,1
 yorx,NA,rejected,NA,2026-09-07 3,NA,0
 forj,NA,rejected,NA,2026-09-07 3,NA,0
-bora,tora,corrected,0.8,2026-09-07 3,0.894427190999916,2
+bora,NA,rejected (ambiguous),0.8,2026-09-07 3,0.894427190999916,2
 vort,NA,rejected,NA,2026-09-07 3,NA,0
 boru,boro,corrected,0.8,2026-09-07 3,NA,1
 dord,NA,rejected,NA,2026-09-07 3,NA,0
@@ -25972,7 +25972,7 @@ oro,ofo,corrected,0.4,2026-09-07 3,1,3
 pori,puri,corrected,0.8,2026-09-07 3,1.788854381999832,1
 yoro,horo,corrected,0.4,2026-09-07 3,0.894427190999916,2
 vory,NA,rejected,NA,2026-09-07 3,NA,0
-bori,boro,corrected,0.4,2026-09-07 3,0.4,3
+bori,NA,rejected (ambiguous),0.4,2026-09-07 3,0.4,3
 iori,nori,corrected,1.1313708498984762,2026-09-07 3,NA,1
 soro,NA,rejected,1.264911064067352,2026-09-07 3,1.6,0
 zor,NA,rejected,NA,2026-09-07 3,NA,0
@@ -26193,7 +26193,7 @@ adega,NA,rejected,NA,2026-09-07 3,NA,0
 alema,NA,rejected,NA,2026-09-07 3,NA,0
 ajebo,NA,rejected,NA,2026-09-07 3,NA,0
 aseb,NA,rejected,NA,2026-09-07 3,NA,0
-arura,arua,corrected,1,2026-09-07 3,1,2
+arura,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 artya,NA,rejected,NA,2026-09-07 3,NA,0
 arida,NA,rejected,NA,2026-09-07 3,NA,0
 arica,NA,rejected,NA,2026-09-07 3,NA,0
@@ -26663,7 +26663,7 @@ airmagic,NA,rejected,2.649242250247064,2026-09-07 3,3,0
 sarua,serua,corrected,0.894427190999916,2026-09-07 3,1,2
 marua,arua,corrected,1,2026-09-07 3,NA,1
 tarua,arua,corrected,1,2026-09-07 3,NA,1
-yarua,arua,corrected,1,2026-09-07 3,1,3
+yarua,NA,rejected (ambiguous),1,2026-09-07 3,1,3
 irua,NA,rejected,1.2000000000000002,2026-09-07 3,2,0
 drua,dura,corrected,0.5,2026-09-07 3,0.8,2
 apua,NA,rejected,2,2026-09-07 3,NA,0
@@ -26854,7 +26854,7 @@ karu,yaru,corrected,0.894427190999916,2026-09-07 3,1.4422205101855958,1
 larus,NA,rejected,NA,2026-09-07 3,NA,0
 taru,yaru,corrected,0.4,2026-09-07 3,NA,1
 pura,puna,corrected,1.1313708498984762,2026-09-07 3,2,1
-tura,tora,corrected,0.8,2026-09-07 3,0.894427190999916,2
+tura,NA,rejected (ambiguous),0.8,2026-09-07 3,0.894427190999916,2
 dua,dura,corrected,1,2026-09-07 3,NA,1
 bua,NA,rejected,NA,2026-09-07 3,NA,0
 zhua,NA,rejected,NA,2026-09-07 3,NA,0
@@ -26872,8 +26872,8 @@ khua,NA,rejected,NA,2026-09-07 3,NA,0
 gura,dura,corrected,0.8,2026-09-07 3,1,2
 iwua,NA,rejected,NA,2026-09-07 3,NA,0
 kua,ka,corrected,1,2026-09-07 3,NA,1
-sura,aura,corrected,0.4,2026-09-07 3,0.4,2
-ura,aura,corrected,1,2026-09-07 3,1,2
+sura,NA,rejected (ambiguous),0.4,2026-09-07 3,0.4,2
+ura,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 zua,NA,rejected,NA,2026-09-07 3,NA,0
 rafa,NA,rejected,NA,2026-09-07 3,NA,0
 rava,NA,rejected,NA,2026-09-07 3,NA,0
@@ -26902,7 +26902,7 @@ frug,NA,rejected,NA,2026-09-07 3,NA,0
 trug,NA,rejected,NA,2026-09-07 3,NA,0
 bru,uru,corrected,1.1313708498984762,2026-09-07 3,NA,1
 mru,uru,corrected,0.8,2026-09-07 3,NA,1
-urum,uru,corrected,1,2026-09-07 3,1,2
+urum,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 krur,NA,rejected,NA,2026-09-07 3,NA,0
 ruh,NA,rejected,NA,2026-09-07 3,NA,0
 crud,NA,rejected,NA,2026-09-07 3,NA,0
@@ -27214,7 +27214,7 @@ busa,NA,rejected,NA,2026-09-07 3,NA,0
 zuba,NA,rejected,NA,2026-09-07 3,NA,0
 tuva,NA,rejected,NA,2026-09-07 3,NA,0
 cuca,NA,rejected,NA,2026-09-07 3,NA,0
-uma,juma,corrected,1,2026-09-07 3,1,2
+uma,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 duma,NA,rejected,1.4422205101855958,2026-09-07 3,1.6,0
 kula,NA,rejected,NA,2026-09-07 3,NA,0
 buba,NA,rejected,NA,2026-09-07 3,NA,0
@@ -27566,7 +27566,7 @@ balao,bala,corrected,1,2026-09-07 3,NA,1
 balas,bala,corrected,1,2026-09-07 3,NA,1
 byala,bala,corrected,1,2026-09-07 3,NA,1
 biala,bala,corrected,1,2026-09-07 3,NA,1
-tala,bala,corrected,0.8,2026-09-07 3,0.894427190999916,2
+tala,NA,rejected (ambiguous),0.8,2026-09-07 3,0.894427190999916,2
 vala,bala,corrected,0.4,2026-09-07 3,NA,1
 pala,palta,corrected,1,2026-09-07 3,2,1
 lala,laua,corrected,0.894427190999916,2026-09-07 3,1.6492422502470643,1
@@ -27840,7 +27840,7 @@ vela,NA,rejected,NA,2026-09-07 3,NA,0
 oola,NA,rejected,1.2000000000000002,2026-09-07 3,NA,0
 lapa,NA,rejected,1.2000000000000002,2026-09-07 3,NA,0
 sela,NA,rejected,NA,2026-09-07 3,NA,0
-fila,nila,corrected,0.894427190999916,2026-09-07 3,0.894427190999916,2
+fila,NA,rejected (ambiguous),0.894427190999916,2026-09-07 3,0.894427190999916,2
 gola,yola,corrected,0.5656854249492381,2026-09-07 3,NA,1
 mila,nila,corrected,0.4,2026-09-07 3,2,1
 sila,wila,corrected,0.4,2026-09-07 3,1.6492422502470643,1
@@ -27914,7 +27914,7 @@ kaza,NA,rejected,NA,2026-09-07 3,NA,0
 maka,makah,corrected,1,2026-09-07 3,2,1
 taya,gaya,corrected,0.4,2026-09-07 3,0.894427190999916,2
 waa,NA,rejected,NA,2026-09-07 3,NA,0
-yama,tama,corrected,0.4,2026-09-07 3,0.4,2
+yama,NA,rejected (ambiguous),0.4,2026-09-07 3,0.4,2
 zana,NA,rejected,2,2026-09-07 3,NA,0
 naxa,NA,rejected,NA,2026-09-07 3,NA,0
 saha,NA,rejected,NA,2026-09-07 3,NA,0
@@ -27926,7 +27926,7 @@ nafa,NA,rejected,NA,2026-09-07 3,NA,0
 nama,tama,corrected,0.894427190999916,2026-09-07 3,1,2
 fapa,NA,rejected,NA,2026-09-07 3,NA,0
 qapa,NA,rejected,NA,2026-09-07 3,NA,0
-tana,tama,corrected,0.4,2026-09-07 3,0.4,3
+tana,NA,rejected (ambiguous),0.4,2026-09-07 3,0.4,3
 kaya,NA,rejected,1.2000000000000002,2026-09-07 3,NA,0
 pama,NA,rejected,2,2026-09-07 3,NA,0
 kaba,NA,rejected,NA,2026-09-07 3,NA,0
@@ -28021,7 +28021,7 @@ barq,bare,corrected,0.8,2026-09-07 3,NA,1
 bayt,NA,rejected,NA,2026-09-07 3,NA,0
 baze,NA,rejected,1.4422205101855958,2026-09-07 3,NA,0
 bani,rani,corrected,0.894427190999916,2026-09-07 3,NA,1
-bima,bija,corrected,0.4,2026-09-07 3,0.4,2
+bima,NA,rejected (ambiguous),0.4,2026-09-07 3,0.4,2
 biba,bina,corrected,0.4,2026-09-07 3,0.894427190999916,2
 biya,bija,corrected,0.5656854249492381,2026-09-07 3,0.8,3
 boka,NA,rejected,NA,2026-09-07 3,NA,0
@@ -28797,7 +28797,7 @@ neto,NA,rejected,NA,2026-09-07 3,NA,0
 jetok,NA,rejected,NA,2026-09-07 3,NA,0
 btwi,NA,rejected,NA,2026-09-07 3,NA,0
 butoh,NA,rejected,NA,2026-09-07 3,NA,0
-boto,boro,corrected,0.4,2026-09-07 3,0.4,2
+boto,NA,rejected (ambiguous),0.4,2026-09-07 3,0.4,2
 bto,NA,rejected,NA,2026-09-07 3,NA,0
 batoo,NA,rejected,NA,2026-09-07 3,NA,0
 bytom,NA,rejected,NA,2026-09-07 3,NA,0
@@ -29569,7 +29569,7 @@ ejro,NA,rejected,NA,2026-09-07 3,NA,0
 rowo,NA,rejected,NA,2026-09-07 3,NA,0
 viro,NA,rejected,NA,2026-09-07 3,NA,0
 kolo,NA,rejected,NA,2026-09-07 3,NA,0
-hoto,horo,corrected,0.4,2026-09-07 3,0.4,3
+hoto,NA,rejected (ambiguous),0.4,2026-09-07 3,0.4,3
 hobo,horo,corrected,0.894427190999916,2026-09-07 3,NA,1
 gozo,NA,rejected,NA,2026-09-07 3,NA,0
 lobo,NA,rejected,NA,2026-09-07 3,NA,0
@@ -31002,7 +31002,7 @@ maxi,NA,rejected,NA,2026-09-07 3,NA,0
 yapi,NA,rejected,NA,2026-09-07 3,NA,0
 hani,rani,corrected,0.894427190999916,2026-09-07 3,1,2
 kaki,NA,rejected,NA,2026-09-07 3,NA,0
-yani,rani,corrected,0.8,2026-09-07 3,0.894427190999916,2
+yani,NA,rejected (ambiguous),0.8,2026-09-07 3,0.894427190999916,2
 jani,NA,rejected,1.264911064067352,2026-09-07 3,NA,0
 papi,pali,corrected,0.5656854249492381,2026-09-07 3,NA,1
 tani,rani,corrected,0.4,2026-09-07 3,NA,1
@@ -32165,7 +32165,7 @@ dulce,NA,rejected,NA,2026-09-07 3,NA,0
 sufle,NA,rejected,NA,2026-09-07 3,NA,0
 gusle,gule,corrected,1,2026-09-07 3,NA,1
 kusle,NA,rejected,NA,2026-09-07 3,NA,0
-ule,gule,corrected,1,2026-09-07 3,1,2
+ule,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 muhle,NA,rejected,NA,2026-09-07 3,NA,0
 sule,NA,rejected,1.2000000000000002,2026-09-07 3,2,0
 mumle,NA,rejected,NA,2026-09-07 3,NA,0
@@ -34413,7 +34413,7 @@ hokito,NA,rejected,1.664911064067352,2026-09-07 3,NA,0
 hibiki,NA,rejected,1.664911064067352,2026-09-07 3,2.8492422502470642,0
 hi matic,NA,rejected,3,2026-09-07 3,NA,0
 homas,homa,corrected,1,2026-09-07 3,NA,1
-oma,homa,corrected,1,2026-09-07 3,1,2
+oma,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 yoma,homa,corrected,0.4,2026-09-07 3,0.8,3
 ooma,ouma,corrected,0.8,2026-09-07 3,1.264911064067352,1
 loma,NA,rejected,1.2000000000000002,2026-09-07 3,NA,0
@@ -34548,7 +34548,7 @@ tema,tama,corrected,0.894427190999916,2026-09-07 3,NA,1
 oca,NA,rejected,NA,2026-09-07 3,NA,0
 oka,ka,corrected,1,2026-09-07 3,NA,1
 kota,kora,corrected,0.4,2026-09-07 3,1.6492422502470643,1
-koa,kora,corrected,1,2026-09-07 3,1,2
+koa,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 ooga,NA,rejected,NA,2026-09-07 3,NA,0
 loa,NA,rejected,NA,2026-09-07 3,NA,0
 toka,NA,rejected,1.6492422502470643,2026-09-07 3,NA,0
@@ -34578,14 +34578,14 @@ poka,NA,rejected,NA,2026-09-07 3,NA,0
 koza,NA,rejected,1.4422205101855958,2026-09-07 3,NA,0
 powa,NA,rejected,2,2026-09-07 3,NA,0
 zoia,NA,rejected,NA,2026-09-07 3,NA,0
-koba,kora,corrected,0.894427190999916,2026-09-07 3,0.894427190999916,2
+koba,NA,rejected (ambiguous),0.894427190999916,2026-09-07 3,0.894427190999916,2
 poa,NA,rejected,NA,2026-09-07 3,NA,0
 toa,tora,corrected,1,2026-09-07 3,NA,1
 lova,NA,rejected,NA,2026-09-07 3,NA,0
 loka,NA,rejected,NA,2026-09-07 3,NA,0
 rota,NA,rejected,NA,2026-09-07 3,NA,0
 tota,tora,corrected,0.4,2026-09-07 3,NA,1
-yoa,yoba,corrected,1,2026-09-07 3,1,2
+yoa,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 roza,NA,rejected,NA,2026-09-07 3,NA,0
 sota,NA,rejected,1.2000000000000002,2026-09-07 3,NA,0
 loca,NA,rejected,NA,2026-09-07 3,NA,0
@@ -35344,7 +35344,7 @@ cgo,NA,rejected,NA,2026-09-07 3,NA,0
 cbo,NA,rejected,NA,2026-09-07 3,NA,0
 n o,NA,rejected,NA,2026-09-07 3,NA,0
 mko,NA,rejected,NA,2026-09-07 3,NA,0
-kao,kato,corrected,1,2026-09-07 3,1,2
+kao,NA,rejected (ambiguous),1,2026-09-07 3,1,2
 ebo,NA,rejected,NA,2026-09-07 3,NA,0
 zno,NA,rejected,NA,2026-09-07 3,NA,0
 eso,NA,rejected,NA,2026-09-07 3,NA,0
@@ -36693,7 +36693,7 @@ samc,NA,rejected,NA,2026-09-07 3,NA,0
 famy,NA,rejected,NA,2026-09-07 3,NA,0
 ramz,NA,rejected,NA,2026-09-07 3,NA,0
 samm,NA,rejected,NA,2026-09-07 3,NA,0
-vam,nam,corrected,0.8,2026-09-07 3,0.8,2
+vam,NA,rejected (ambiguous),0.8,2026-09-07 3,0.8,2
 wamd,NA,rejected,NA,2026-09-07 3,NA,0
 mamo,NA,rejected,NA,2026-09-07 3,NA,0
 7am,NA,rejected,1.264911064067352,2026-09-07 3,2,0
@@ -58562,7 +58562,7 @@ guidas,NA,rejected,1.788854381999832,2026-10-10 1,2.3313708498984766,0
 harpe,harp,corrected,1,2026-10-10 1,NA,1
 harpo,harp,corrected,1,2026-10-10 1,NA,1
 arp,harp,corrected,1,2026-10-10 1,NA,1
-hap,harp,corrected,1,2026-10-10 1,1,2
+hap,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 haro,harp,corrected,0.4,2026-10-10 1,1.1313708498984762,2
 harv,NA,rejected,1.6,2026-10-10 1,2,0
 harb,NA,rejected,2,2026-10-10 1,NA,0
@@ -58793,7 +58793,7 @@ oarr,NA,rejected,NA,2026-10-10 1,NA,0
 qarl,NA,rejected,NA,2026-10-10 1,NA,0
 rarl,NA,rejected,NA,2026-10-10 1,NA,0
 saro,sato,corrected,0.4,2026-10-10 1,1,4
-taru,tar,corrected,1,2026-10-10 1,1,2
+taru,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 varg,NA,rejected,NA,2026-10-10 1,NA,0
 vark,NA,rejected,NA,2026-10-10 1,NA,0
 varn,NA,rejected,NA,2026-10-10 1,NA,0
@@ -58849,7 +58849,7 @@ haon,hano,corrected,0.5,2026-10-10 1,NA,1
 haai,NA,rejected,NA,2026-10-10 1,NA,0
 haie,NA,rejected,NA,2026-10-10 1,NA,0
 hamu,NA,rejected,NA,2026-10-10 1,NA,0
-hato,kato,corrected,0.8,2026-10-10 1,0.894427190999916,2
+hato,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 haji,NA,rejected,NA,2026-10-10 1,NA,0
 hawu,bawu,corrected,0.5656854249492381,2026-10-10 1,NA,1
 haw,hwa,corrected,0.5,2026-10-10 1,NA,1
@@ -58904,7 +58904,7 @@ apian,NA,rejected,NA,2026-10-10 1,NA,0
 prian,NA,rejected,NA,2026-10-10 1,NA,0
 picana,pifana,corrected,0.5656854249492381,2026-10-10 1,1.2000000000000002,2
 priann,NA,rejected,2.5656854249492382,2026-10-10 1,2.9,0
-kano,hano,corrected,0.8,2026-10-10 1,0.894427190999916,2
+kano,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 taino,taiko,corrected,0.894427190999916,2026-10-10 1,NA,1
 ukano,NA,rejected,NA,2026-10-10 1,NA,0
 agano,NA,rejected,NA,2026-10-10 1,NA,0
@@ -59000,7 +59000,7 @@ poang,NA,rejected,NA,2026-10-10 1,NA,0
 pcan,NA,rejected,NA,2026-10-10 1,NA,0
 pran,NA,rejected,NA,2026-10-10 1,NA,0
 plany,NA,rejected,NA,2026-10-10 1,NA,0
-pane,kane,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,2
+pane,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,2
 pnana,NA,rejected,NA,2026-10-10 1,NA,0
 prann,NA,rejected,NA,2026-10-10 1,NA,0
 paans,NA,rejected,NA,2026-10-10 1,NA,0
@@ -59060,7 +59060,7 @@ tsuba,truba,corrected,0.894427190999916,2026-10-10 1,1,2
 tubae,tuba,corrected,1,2026-10-10 1,NA,1
 tubal,tuba,corrected,1,2026-10-10 1,NA,1
 zuba,duba,corrected,0.894427190999916,2026-10-10 1,1.788854381999832,1
-buba,tuba,corrected,0.8,2026-10-10 1,0.894427190999916,2
+buba,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 fuba,duba,corrected,0.4,2026-10-10 1,0.5656854249492381,2
 kuba,NA,rejected,1.264911064067352,2026-10-10 1,2,0
 nuba,tuba,corrected,0.894427190999916,2026-10-10 1,1.264911064067352,1
@@ -59068,10 +59068,10 @@ huba,tuba,corrected,0.5656854249492381,2026-10-10 1,1.2000000000000002,1
 guba,tuba,corrected,0.4,2026-10-10 1,0.8,3
 suba,duba,corrected,0.4,2026-10-10 1,1.264911064067352,1
 luba,luma,corrected,0.8,2026-10-10 1,1.6492422502470643,1
-uba,tuba,corrected,1,2026-10-10 1,1,2
+uba,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 ruba,tuba,corrected,0.4,2026-10-10 1,0.5656854249492381,4
 toba,tiba,corrected,0.4,2026-10-10 1,0.8,2
-tuka,tula,corrected,0.4,2026-10-10 1,0.4,3
+tuka,NA,rejected (ambiguous),0.4,2026-10-10 1,0.4,3
 tuva,tuba,corrected,0.4,2026-10-10 1,2,1
 tura,tuba,corrected,0.894427190999916,2026-10-10 1,1.1313708498984762,2
 tufa,tifa,corrected,0.4,2026-10-10 1,0.5656854249492381,2
@@ -59134,7 +59134,7 @@ tuzla,tula,corrected,1,2026-10-10 1,2,1
 tumak,tunak,corrected,0.4,2026-10-10 1,0.894427190999916,3
 atura,NA,rejected,NA,2026-10-10 1,NA,0
 taua,taus,corrected,0.4,2026-10-10 1,NA,1
-tuan,guan,corrected,0.4,2026-10-10 1,0.4,2
+tuan,NA,rejected (ambiguous),0.4,2026-10-10 1,0.4,2
 tukan,NA,rejected,NA,2026-10-10 1,NA,0
 thuja,NA,rejected,NA,2026-10-10 1,NA,0
 thuya,NA,rejected,NA,2026-10-10 1,NA,0
@@ -59178,7 +59178,7 @@ buna,NA,rejected,2,2026-10-10 1,2,0
 koba,kora,corrected,0.894427190999916,2026-10-10 1,1,2
 buta,NA,rejected,NA,2026-10-10 1,NA,0
 doba,duba,corrected,0.8,2026-10-10 1,1,2
-iba,igba,corrected,1,2026-10-10 1,1,2
+iba,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 kaba,NA,rejected,NA,2026-10-10 1,NA,0
 buga,NA,rejected,NA,2026-10-10 1,NA,0
 biba,tiba,corrected,0.8,2026-10-10 1,1.4422205101855958,1
@@ -59202,7 +59202,7 @@ guab,guan,corrected,0.4,2026-10-10 1,1,2
 aua,cua,corrected,0.894427190999916,2026-10-10 1,NA,1
 cuca,cura,corrected,0.894427190999916,2026-10-10 1,1,3
 rula,tula,corrected,0.4,2026-10-10 1,1,2
-ruka,yuka,corrected,0.8,2026-10-10 1,0.894427190999916,2
+ruka,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 uma,luma,corrected,1,2026-10-10 1,NA,1
 dura,cura,corrected,0.4,2026-10-10 1,0.5656854249492381,3
 hupa,NA,rejected,NA,2026-10-10 1,NA,0
@@ -59228,7 +59228,7 @@ auva,NA,rejected,NA,2026-10-10 1,NA,0
 kuta,NA,rejected,NA,2026-10-10 1,NA,0
 jula,tula,corrected,0.894427190999916,2026-10-10 1,NA,1
 muza,musa,corrected,0.5656854249492381,2026-10-10 1,NA,1
-uka,suka,corrected,1,2026-10-10 1,1,2
+uka,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 jua,NA,rejected,1.6,2026-10-10 1,1.6492422502470643,0
 yuya,yuka,corrected,0.894427190999916,2026-10-10 1,NA,1
 oula,boula,corrected,1,2026-10-10 1,1.6,1
@@ -59240,10 +59240,10 @@ nuca,NA,rejected,NA,2026-10-10 1,NA,0
 xuxa,NA,rejected,NA,2026-10-10 1,NA,0
 zuna,zurna,corrected,1,2026-10-10 1,NA,1
 puha,NA,rejected,NA,2026-10-10 1,NA,0
-gua,cua,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,3
+gua,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,3
 zula,NA,rejected,1.788854381999832,2026-10-10 1,NA,0
 sula,suka,corrected,0.4,2026-10-10 1,1.264911064067352,1
-yula,tula,corrected,0.4,2026-10-10 1,0.4,2
+yula,NA,rejected (ambiguous),0.4,2026-10-10 1,0.4,2
 husa,musa,corrected,0.5656854249492381,2026-10-10 1,NA,1
 jufa,NA,rejected,NA,2026-10-10 1,NA,0
 numa,NA,rejected,1.264911064067352,2026-10-10 1,2,0
@@ -59262,7 +59262,7 @@ huna,hun,corrected,1,2026-10-10 1,NA,1
 nusa,musa,corrected,0.4,2026-10-10 1,NA,1
 nuta,NA,rejected,NA,2026-10-10 1,NA,0
 runa,ruan,corrected,0.5,2026-10-10 1,NA,1
-ula,tula,corrected,1,2026-10-10 1,1,2
+ula,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 zuma,NA,rejected,2,2026-10-10 1,NA,0
 lupa,NA,rejected,1.4422205101855958,2026-10-10 1,2,0
 puya,NA,rejected,NA,2026-10-10 1,NA,0
@@ -59271,7 +59271,7 @@ huha,NA,rejected,NA,2026-10-10 1,NA,0
 rupa,NA,rejected,NA,2026-10-10 1,NA,0
 wuka,suka,corrected,0.4,2026-10-10 1,1.6,1
 fuga,NA,rejected,NA,2026-10-10 1,NA,0
-fuka,suka,corrected,0.8,2026-10-10 1,0.894427190999916,2
+fuka,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 fuza,NA,rejected,NA,2026-10-10 1,NA,0
 jura,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
 yuga,NA,rejected,1.2000000000000002,2026-10-10 1,2,0
@@ -59282,7 +59282,7 @@ ruga,NA,rejected,NA,2026-10-10 1,NA,0
 mupa,NA,rejected,2,2026-10-10 1,NA,0
 muxa,musa,corrected,0.4,2026-10-10 1,NA,1
 duta,dita,corrected,0.4,2026-10-10 1,0.8,4
-gura,gora,corrected,0.8,2026-10-10 1,0.894427190999916,3
+gura,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,3
 juda,NA,rejected,1.6,2026-10-10 1,NA,0
 kua,kus,corrected,0.4,2026-10-10 1,2,1
 kufa,NA,rejected,NA,2026-10-10 1,NA,0
@@ -59335,7 +59335,7 @@ tofa,tifa,corrected,0.4,2026-10-10 1,1.6,1
 taqa,NA,rejected,NA,2026-10-10 1,NA,0
 tela,NA,rejected,1.6,2026-10-10 1,NA,0
 taya,tayaw,corrected,1,2026-10-10 1,NA,1
-tiga,giga,corrected,0.4,2026-10-10 1,0.4,3
+tiga,NA,rejected (ambiguous),0.4,2026-10-10 1,0.4,3
 tova,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
 toma,toka,corrected,0.5656854249492381,2026-10-10 1,1.6492422502470643,1
 teya,NA,rejected,NA,2026-10-10 1,NA,0
@@ -59349,7 +59349,7 @@ tsha,NA,rejected,NA,2026-10-10 1,NA,0
 toya,toka,corrected,0.894427190999916,2026-10-10 1,NA,1
 tira,tifa,corrected,0.4,2026-10-10 1,0.894427190999916,2
 tabu,tambu,corrected,1,2026-10-10 1,1.1313708498984762,2
-tiwa,biwa,corrected,0.8,2026-10-10 1,0.894427190999916,3
+tiwa,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,3
 tka,tna,corrected,0.894427190999916,2026-10-10 1,1,2
 tema,NA,rejected,NA,2026-10-10 1,NA,0
 tika,toka,corrected,0.4,2026-10-10 1,1.264911064067352,1
@@ -59450,7 +59450,7 @@ penjo,NA,rejected,NA,2026-10-10 1,NA,0
 saijo,NA,rejected,NA,2026-10-10 1,NA,0
 varjo,NA,rejected,NA,2026-10-10 1,NA,0
 gadjo,NA,rejected,NA,2026-10-10 1,NA,0
-sajo,salo,corrected,0.8,2026-10-10 1,0.894427190999916,3
+sajo,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,3
 dango,danso,corrected,1.2000000000000002,2026-10-10 1,NA,1
 mando,NA,rejected,2,2026-10-10 1,NA,0
 danfo,danso,corrected,0.8,2026-10-10 1,NA,1
@@ -59702,7 +59702,7 @@ vel,NA,rejected,NA,2026-10-10 1,NA,0
 elu,lu,corrected,1,2026-10-10 1,2,1
 welt,NA,rejected,NA,2026-10-10 1,NA,0
 hele,NA,rejected,NA,2026-10-10 1,NA,0
-sel,se,corrected,1,2026-10-10 1,1,2
+sel,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 eels,NA,rejected,NA,2026-10-10 1,NA,0
 pel,NA,rejected,NA,2026-10-10 1,NA,0
 pele,NA,rejected,NA,2026-10-10 1,NA,0
@@ -59767,7 +59767,7 @@ bblt,NA,rejected,NA,2026-10-10 1,NA,0
 blei,NA,rejected,NA,2026-10-10 1,NA,0
 buol,NA,rejected,NA,2026-10-10 1,NA,0
 buul,blul,corrected,0.894427190999916,2026-10-10 1,NA,1
-bul,bil,corrected,0.4,2026-10-10 1,0.4,4
+bul,NA,rejected (ambiguous),0.4,2026-10-10 1,0.4,4
 bbbl,NA,rejected,NA,2026-10-10 1,NA,0
 bilk,bil,corrected,1,2026-10-10 1,NA,1
 bily,bil,corrected,1,2026-10-10 1,NA,1
@@ -59799,7 +59799,7 @@ beem,NA,rejected,NA,2026-10-10 1,NA,0
 besp,NA,rejected,NA,2026-10-10 1,NA,0
 bebo,NA,rejected,NA,2026-10-10 1,NA,0
 ber,NA,rejected,NA,2026-10-10 1,NA,0
-beo,bo,corrected,1,2026-10-10 1,1,2
+beo,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 beti,NA,rejected,NA,2026-10-10 1,NA,0
 bene,NA,rejected,NA,2026-10-10 1,NA,0
 bece,NA,rejected,NA,2026-10-10 1,NA,0
@@ -59891,7 +59891,7 @@ bulse,NA,rejected,NA,2026-10-10 1,NA,0
 bouge,NA,rejected,NA,2026-10-10 1,NA,0
 bugeye,NA,rejected,2.8000000000000003,2026-10-10 1,3.294427190999916,0
 bugnes,NA,rejected,1.394427190999916,2026-10-10 1,2.5,0
-gule,gue,corrected,1,2026-10-10 1,1,2
+gule,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 gulle,NA,rejected,2,2026-10-10 1,NA,0
 hngle,NA,rejected,NA,2026-10-10 1,NA,0
 tgle,NA,rejected,NA,2026-10-10 1,NA,0
@@ -59975,7 +59975,7 @@ tong,gong,corrected,0.4,2026-10-10 1,0.894427190999916,3
 zong,NA,rejected,1.6492422502470643,2026-10-10 1,2,0
 cong,gong,corrected,0.894427190999916,2026-10-10 1,1,2
 gng,gong,corrected,1,2026-10-10 1,NA,1
-gog,gong,corrected,1,2026-10-10 1,1,2
+gog,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 goog,goong,corrected,1,2026-10-10 1,1.4422205101855958,1
 gunong,NA,rejected,1.8,2026-10-10 1,2.5656854249492382,0
 goyang,bonang,corrected,1.2000000000000002,2026-10-10 1,2.2,1
@@ -60080,7 +60080,7 @@ nog,nogo,corrected,1,2026-10-10 1,NA,1
 rung,trung,corrected,1,2026-10-10 1,2,1
 fung,NA,rejected,2,2026-10-10 1,NA,0
 peng,NA,rejected,1.6,2026-10-10 1,1.6,0
-zeng,ceng,corrected,0.8,2026-10-10 1,0.894427190999916,2
+zeng,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 bung,bungo,corrected,1,2026-10-10 1,1.264911064067352,1
 meng,NA,rejected,1.6,2026-10-10 1,2,0
 mung,mong,corrected,0.8,2026-10-10 1,1,2
@@ -60103,7 +60103,7 @@ loog,NA,rejected,NA,2026-10-10 1,NA,0
 mog,mong,corrected,1,2026-10-10 1,NA,1
 wog,wot,corrected,0.4,2026-10-10 1,NA,1
 ovg,NA,rejected,NA,2026-10-10 1,NA,0
-sog,so,corrected,1,2026-10-10 1,1,2
+sog,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 aocg,NA,rejected,NA,2026-10-10 1,NA,0
 hogg,NA,rejected,NA,2026-10-10 1,NA,0
 cog,NA,rejected,NA,2026-10-10 1,NA,0
@@ -60441,10 +60441,10 @@ sors,NA,rejected,NA,2026-10-10 1,NA,0
 ort,NA,rejected,NA,2026-10-10 1,NA,0
 zori,NA,rejected,2,2026-10-10 1,NA,0
 pora,kora,corrected,0.894427190999916,2026-10-10 1,2,1
-ora,kora,corrected,1,2026-10-10 1,1,2
+ora,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 doro,NA,rejected,1.264911064067352,2026-10-10 1,2,0
 xor,NA,rejected,NA,2026-10-10 1,NA,0
-cora,cura,corrected,0.8,2026-10-10 1,0.894427190999916,2
+cora,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 cori,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
 sord,dord,corrected,0.4,2026-10-10 1,NA,1
 orb,NA,rejected,NA,2026-10-10 1,NA,0
@@ -60493,7 +60493,7 @@ foro,NA,rejected,NA,2026-10-10 1,NA,0
 jor,jori,corrected,1,2026-10-10 1,NA,1
 jorm,jori,corrected,0.894427190999916,2026-10-10 1,NA,1
 korq,kora,corrected,0.4,2026-10-10 1,NA,1
-lora,kora,corrected,0.4,2026-10-10 1,0.4,2
+lora,NA,rejected (ambiguous),0.4,2026-10-10 1,0.4,2
 lorc,NA,rejected,NA,2026-10-10 1,NA,0
 lort,NA,rejected,NA,2026-10-10 1,NA,0
 morm,NA,rejected,NA,2026-10-10 1,NA,0
@@ -60513,7 +60513,7 @@ xoru,NA,rejected,1.2000000000000002,2026-10-10 1,NA,0
 xora,NA,rejected,1.264911064067352,2026-10-10 1,2,0
 zora,NA,rejected,1.6492422502470643,2026-10-10 1,2,0
 hkbn,NA,rejected,NA,2026-10-10 1,NA,0
-hn,hne,corrected,1,2026-10-10 1,1,2
+hn,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 h dn,NA,rejected,NA,2026-10-10 1,NA,0
 hdn,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
 hcn,NA,rejected,1.788854381999832,2026-10-10 1,NA,0
@@ -60548,7 +60548,7 @@ howm,hom,corrected,1,2026-10-10 1,NA,1
 hoke,NA,rejected,NA,2026-10-10 1,NA,0
 hov1,NA,rejected,NA,2026-10-10 1,NA,0
 hoy,hom,corrected,0.894427190999916,2026-10-10 1,NA,1
-hoi,foi,corrected,0.8,2026-10-10 1,0.894427190999916,2
+hoi,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 hoil,NA,rejected,NA,2026-10-10 1,NA,0
 hoom,hom,corrected,1,2026-10-10 1,NA,1
 hoss,NA,rejected,NA,2026-10-10 1,NA,0
@@ -60597,7 +60597,7 @@ lazos,NA,rejected,NA,2026-10-10 1,NA,0
 lazzo,NA,rejected,NA,2026-10-10 1,NA,0
 lazlo,NA,rejected,NA,2026-10-10 1,NA,0
 mazog,NA,rejected,NA,2026-10-10 1,NA,0
-koo,koto,corrected,1,2026-10-10 1,1,2
+koo,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 kumoo,NA,rejected,NA,2026-10-10 1,NA,0
 kozo,NA,rejected,1.788854381999832,2026-10-10 1,2,0
 kloo,NA,rejected,NA,2026-10-10 1,NA,0
@@ -60739,7 +60739,7 @@ ote,NA,rejected,NA,2026-10-10 1,NA,0
 tete,NA,rejected,NA,2026-10-10 1,NA,0
 este,NA,rejected,NA,2026-10-10 1,NA,0
 vete,NA,rejected,NA,2026-10-10 1,NA,0
-bote,bot,corrected,1,2026-10-10 1,1,2
+bote,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 yote,NA,rejected,NA,2026-10-10 1,NA,0
 tote,NA,rejected,NA,2026-10-10 1,NA,0
 yate,NA,rejected,1.6,2026-10-10 1,NA,0
@@ -60891,7 +60891,7 @@ maringa,marimba,corrected,0.8,2026-10-10 1,1.4,1
 marituba,NA,rejected,1.8,2026-10-10 1,2.6313708498984765,0
 obole,oboe,corrected,1,2026-10-10 1,NA,1
 obon,NA,rejected,1.4422205101855958,2026-10-10 1,NA,0
-obo,oboe,corrected,1,2026-10-10 1,1,2
+obo,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 obol,NA,rejected,2,2026-10-10 1,NA,0
 oboy,NA,rejected,1.2000000000000002,2026-10-10 1,NA,0
 bocoe,NA,rejected,NA,2026-10-10 1,NA,0
@@ -60982,7 +60982,7 @@ ome,gome,corrected,1,2026-10-10 1,NA,1
 osse,NA,rejected,NA,2026-10-10 1,NA,0
 swoe,NA,rejected,NA,2026-10-10 1,NA,0
 odie,NA,rejected,NA,2026-10-10 1,NA,0
-soe,se,corrected,1,2026-10-10 1,1,2
+soe,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 ogye,NA,rejected,NA,2026-10-10 1,NA,0
 opie,NA,rejected,NA,2026-10-10 1,NA,0
 oreo,orgo,corrected,0.894427190999916,2026-10-10 1,NA,1
@@ -61016,7 +61016,7 @@ rbow,NA,rejected,NA,2026-10-10 1,NA,0
 booz,NA,rejected,NA,2026-10-10 1,NA,0
 cbo,bo,corrected,1,2026-10-10 1,NA,1
 boj,bot,corrected,0.894427190999916,2026-10-10 1,1,2
-ebo,bo,corrected,1,2026-10-10 1,1,2
+ebo,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 boop,NA,rejected,NA,2026-10-10 1,NA,0
 bok,buk,corrected,0.8,2026-10-10 1,1,3
 boz,bo,corrected,1,2026-10-10 1,1.788854381999832,1
@@ -61949,7 +61949,7 @@ canna,NA,rejected,NA,2026-10-10 1,NA,0
 canta,cata,corrected,1,2026-10-10 1,NA,1
 canca,NA,rejected,NA,2026-10-10 1,NA,0
 cinia,NA,rejected,NA,2026-10-10 1,NA,0
-cana,bana,corrected,0.8,2026-10-10 1,0.894427190999916,2
+cana,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 cangs,NA,rejected,NA,2026-10-10 1,NA,0
 copta,NA,rejected,NA,2026-10-10 1,NA,0
 colma,NA,rejected,NA,2026-10-10 1,NA,0
@@ -62125,7 +62125,7 @@ demba,NA,rejected,NA,2026-10-10 1,NA,0
 djambi,NA,rejected,2.4,2026-10-10 1,2.8944271909999157,0
 doom machine,NA,rejected,2.8,2026-10-10 1,3.365685424949238,0
 erhus,erhu,corrected,1,2026-10-10 1,NA,1
-rhu,erhu,corrected,1,2026-10-10 1,1,2
+rhu,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 derhum,NA,rejected,2.694427190999916,2026-10-10 1,2.965685424949238,0
 rohu,NA,rejected,2,2026-10-10 1,NA,0
 reahu,rehu,corrected,1,2026-10-10 1,NA,1
@@ -62164,7 +62164,7 @@ uru,udu,corrected,0.5656854249492381,2026-10-10 1,NA,1
 tru,tro,corrected,0.8,2026-10-10 1,NA,1
 grau,NA,rejected,NA,2026-10-10 1,NA,0
 ordu,NA,rejected,NA,2026-10-10 1,NA,0
-bru,boru,corrected,1,2026-10-10 1,1,2
+bru,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 mru,NA,rejected,NA,2026-10-10 1,NA,0
 ruh,rih,corrected,0.4,2026-10-10 1,1.2000000000000002,1
 fruu,NA,rejected,NA,2026-10-10 1,NA,0
@@ -62175,7 +62175,7 @@ gru,NA,rejected,NA,2026-10-10 1,NA,0
 ruu,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
 crh,NA,rejected,NA,2026-10-10 1,NA,0
 rhr,NA,rejected,NA,2026-10-10 1,NA,0
-eku,feku,corrected,1,2026-10-10 1,1,2
+eku,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 enau,NA,rejected,NA,2026-10-10 1,NA,0
 eyou,NA,rejected,NA,2026-10-10 1,NA,0
 embu,NA,rejected,NA,2026-10-10 1,NA,0
@@ -62185,7 +62185,7 @@ esha,NA,rejected,NA,2026-10-10 1,NA,0
 ephe,NA,rejected,NA,2026-10-10 1,NA,0
 ethx,NA,rejected,NA,2026-10-10 1,NA,0
 erg,NA,rejected,NA,2026-10-10 1,NA,0
-ere,erke,corrected,1,2026-10-10 1,1,2
+ere,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 eres,tres,corrected,0.8,2026-10-10 1,NA,1
 erre,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
 ergo,NA,rejected,2,2026-10-10 1,NA,0
@@ -62335,7 +62335,7 @@ ifb,NA,rejected,NA,2026-10-10 1,NA,0
 kifu,NA,rejected,NA,2026-10-10 1,NA,0
 mifi,NA,rejected,NA,2026-10-10 1,NA,0
 sify,NA,rejected,NA,2026-10-10 1,NA,0
-nifa,fifa,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,2
+nifa,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,2
 vifs,NA,rejected,NA,2026-10-10 1,NA,0
 kiff,NA,rejected,NA,2026-10-10 1,NA,0
 fofa,fifa,corrected,0.4,2026-10-10 1,NA,1
@@ -62514,7 +62514,7 @@ upg,NA,rejected,NA,2026-10-10 1,NA,0
 snug,NA,rejected,NA,2026-10-10 1,NA,0
 dugu,NA,rejected,1.2000000000000002,2026-10-10 1,1.264911064067352,0
 uig,NA,rejected,NA,2026-10-10 1,NA,0
-iugu,yugu,corrected,0.8,2026-10-10 1,0.894427190999916,2
+iugu,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 chug,chun,corrected,0.5656854249492381,2026-10-10 1,1.2000000000000002,1
 daug,dagu,corrected,0.5,2026-10-10 1,NA,1
 spug,NA,rejected,NA,2026-10-10 1,NA,0
@@ -62597,7 +62597,7 @@ kup,NA,rejected,2,2026-10-10 1,NA,0
 huy,hun,corrected,0.8,2026-10-10 1,NA,1
 zuz,NA,rejected,NA,2026-10-10 1,NA,0
 cun,xun,corrected,0.4,2026-10-10 1,0.894427190999916,3
-suu,subu,corrected,1,2026-10-10 1,1,2
+suu,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 yux,yue,corrected,0.894427190999916,2026-10-10 1,1,2
 sud,rud,corrected,0.894427190999916,2026-10-10 1,2,1
 zum,NA,rejected,NA,2026-10-10 1,NA,0
@@ -62615,7 +62615,7 @@ hus,kus,corrected,0.8,2026-10-10 1,1.6492422502470643,1
 aur,kaur,corrected,1,2026-10-10 1,2,1
 dul,NA,rejected,NA,2026-10-10 1,NA,0
 yui,yu,corrected,1,2026-10-10 1,2,1
-ud,oud,corrected,1,2026-10-10 1,1,3
+ud,NA,rejected (ambiguous),1,2026-10-10 1,1,3
 uus,kus,corrected,0.5656854249492381,2026-10-10 1,NA,1
 ful,NA,rejected,NA,2026-10-10 1,NA,0
 kur,lur,corrected,0.4,2026-10-10 1,0.894427190999916,3
@@ -62629,7 +62629,7 @@ vur,NA,rejected,2,2026-10-10 1,NA,0
 uux,NA,rejected,NA,2026-10-10 1,NA,0
 wui,NA,rejected,NA,2026-10-10 1,NA,0
 muz,NA,rejected,NA,2026-10-10 1,NA,0
-ruk,buk,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,2
+ruk,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,2
 rur,rud,corrected,0.5656854249492381,2026-10-10 1,2,1
 zur,NA,rejected,2,2026-10-10 1,NA,0
 jsx,NA,rejected,NA,2026-10-10 1,NA,0
@@ -62641,7 +62641,7 @@ jee,NA,rejected,NA,2026-10-10 1,NA,0
 j s,NA,rejected,NA,2026-10-10 1,NA,0
 jcb,NA,rejected,NA,2026-10-10 1,NA,0
 jrc,NA,rejected,NA,2026-10-10 1,NA,0
-joi,ji,corrected,1,2026-10-10 1,1,2
+joi,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 j2v,NA,rejected,NA,2026-10-10 1,NA,0
 jf,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
 jlc,NA,rejected,NA,2026-10-10 1,NA,0
@@ -62733,11 +62733,11 @@ korai,kurai,corrected,0.8,2026-10-10 1,1,2
 koura,kokra,corrected,0.5656854249492381,2026-10-10 1,1,2
 korab,kora,corrected,1,2026-10-10 1,NA,1
 skora,kora,corrected,1,2026-10-10 1,NA,1
-kira,kora,corrected,0.4,2026-10-10 1,0.4,2
+kira,NA,rejected (ambiguous),0.4,2026-10-10 1,0.4,2
 kera,NA,rejected,2,2026-10-10 1,NA,0
 kyra,lyra,corrected,0.4,2026-10-10 1,1.2000000000000002,1
 kota,kora,corrected,0.4,2026-10-10 1,1,2
-koa,kora,corrected,1,2026-10-10 1,1,2
+koa,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 koka,kokra,corrected,1,2026-10-10 1,1.264911064067352,1
 koda,kora,corrected,0.5656854249492381,2026-10-10 1,0.894427190999916,2
 koya,kora,corrected,0.8,2026-10-10 1,2,1
@@ -63062,7 +63062,7 @@ poa,NA,rejected,NA,2026-10-10 1,NA,0
 moza,koza,corrected,0.5656854249492381,2026-10-10 1,NA,1
 noma,NA,rejected,1.264911064067352,2026-10-10 1,2,0
 woma,NA,rejected,2,2026-10-10 1,NA,0
-boka,boha,corrected,0.8,2026-10-10 1,0.8,2
+boka,NA,rejected (ambiguous),0.8,2026-10-10 1,0.8,2
 lova,NA,rejected,1.2000000000000002,2026-10-10 1,NA,0
 moea,NA,rejected,NA,2026-10-10 1,NA,0
 noya,NA,rejected,NA,2026-10-10 1,NA,0
@@ -63142,7 +63142,7 @@ koju,NA,rejected,NA,2026-10-10 1,NA,0
 koki,koko,corrected,0.4,2026-10-10 1,NA,1
 koil,NA,rejected,NA,2026-10-10 1,NA,0
 kod,NA,rejected,NA,2026-10-10 1,NA,0
-kodo,koto,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,2
+kodo,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,2
 kohl,khol,corrected,0.5,2026-10-10 1,NA,1
 kohi,NA,rejected,NA,2026-10-10 1,NA,0
 kole,kokle,corrected,1,2026-10-10 1,NA,1
@@ -63342,7 +63342,7 @@ pogo,NA,rejected,1.788854381999832,2026-10-10 1,2,0
 domo,dojo,corrected,0.4,2026-10-10 1,NA,1
 jomo,NA,rejected,NA,2026-10-10 1,NA,0
 moco,NA,rejected,2,2026-10-10 1,NA,0
-okko,ikko,corrected,0.4,2026-10-10 1,0.5,2
+okko,NA,rejected (ambiguous),0.4,2026-10-10 1,0.5,2
 sojo,dojo,corrected,0.4,2026-10-10 1,0.8,2
 jozo,NA,rejected,NA,2026-10-10 1,NA,0
 loso,NA,rejected,NA,2026-10-10 1,NA,0
@@ -63402,7 +63402,7 @@ kumo,NA,rejected,NA,2026-10-10 1,NA,0
 kudo,NA,rejected,NA,2026-10-10 1,NA,0
 kigo,NA,rejected,NA,2026-10-10 1,NA,0
 kebo,NA,rejected,NA,2026-10-10 1,NA,0
-kiko,koko,corrected,0.4,2026-10-10 1,0.5,2
+kiko,NA,rejected (ambiguous),0.4,2026-10-10 1,0.5,2
 kuwo,NA,rejected,NA,2026-10-10 1,NA,0
 klo,NA,rejected,NA,2026-10-10 1,NA,0
 kyso,NA,rejected,NA,2026-10-10 1,NA,0
@@ -63879,11 +63879,11 @@ peda,NA,rejected,1.264911064067352,2026-10-10 1,2,0
 depa,NA,rejected,2,2026-10-10 1,NA,0
 pala,NA,rejected,1.4422205101855958,2026-10-10 1,2,0
 vpa,NA,rejected,NA,2026-10-10 1,NA,0
-pata,pate,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,2
+pata,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,2
 yapa,NA,rejected,1.264911064067352,2026-10-10 1,NA,0
 agpa,NA,rejected,NA,2026-10-10 1,NA,0
 alpa,lapa,corrected,0.5,2026-10-10 1,NA,1
-peva,pena,corrected,0.8,2026-10-10 1,0.894427190999916,2
+peva,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 repa,NA,rejected,2,2026-10-10 1,NA,0
 wapa,NA,rejected,2,2026-10-10 1,NA,0
 paga,pava,corrected,0.5656854249492381,2026-10-10 1,NA,1
@@ -63915,7 +63915,7 @@ aika,NA,rejected,NA,2026-10-10 1,NA,0
 rida,NA,rejected,NA,2026-10-10 1,NA,0
 liwa,lira,corrected,0.8,2026-10-10 1,1.6492422502470643,1
 hida,NA,rejected,NA,2026-10-10 1,NA,0
-iga,giga,corrected,1,2026-10-10 1,1,3
+iga,NA,rejected (ambiguous),1,2026-10-10 1,1,3
 iida,NA,rejected,NA,2026-10-10 1,NA,0
 ina,mina,corrected,1,2026-10-10 1,1.2000000000000002,1
 mima,mina,corrected,0.4,2026-10-10 1,2,1
@@ -63994,7 +63994,7 @@ pixl,NA,rejected,NA,2026-10-10 1,NA,0
 pisi,piri,corrected,0.894427190999916,2026-10-10 1,NA,1
 pim,pi,corrected,1,2026-10-10 1,NA,1
 pib,pi,corrected,1,2026-10-10 1,NA,1
-pir,pi,corrected,1,2026-10-10 1,1,2
+pir,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 pixy,NA,rejected,NA,2026-10-10 1,NA,0
 pikd,NA,rejected,NA,2026-10-10 1,NA,0
 pimy,NA,rejected,NA,2026-10-10 1,NA,0
@@ -64005,7 +64005,7 @@ pidi,piri,corrected,0.5656854249492381,2026-10-10 1,0.894427190999916,3
 pims,NA,rejected,NA,2026-10-10 1,NA,0
 piij,NA,rejected,NA,2026-10-10 1,NA,0
 piit,NA,rejected,NA,2026-10-10 1,NA,0
-piti,piri,corrected,0.4,2026-10-10 1,0.4,3
+piti,NA,rejected (ambiguous),0.4,2026-10-10 1,0.4,3
 lungi,pungi,corrected,0.5656854249492381,2026-10-10 1,NA,1
 mungi,mugni,corrected,0.5,2026-10-10 1,1.4422205101855958,1
 pangi,NA,rejected,2,2026-10-10 1,NA,0
@@ -64062,7 +64062,7 @@ unci,inci,corrected,0.4,2026-10-10 1,NA,1
 tunki,NA,rejected,NA,2026-10-10 1,NA,0
 zunyi,NA,rejected,NA,2026-10-10 1,NA,0
 junyi,NA,rejected,NA,2026-10-10 1,NA,0
-kuni,kni,corrected,1,2026-10-10 1,1,2
+kuni,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 mundi,kundi,corrected,0.5656854249492381,2026-10-10 1,NA,1
 cunei,NA,rejected,NA,2026-10-10 1,NA,0
 fundi,NA,rejected,1.6,2026-10-10 1,NA,0
@@ -64404,7 +64404,7 @@ yalla,NA,rejected,NA,2026-10-10 1,NA,0
 walla,NA,rejected,NA,2026-10-10 1,NA,0
 parla,NA,rejected,NA,2026-10-10 1,NA,0
 lala,lapa,corrected,0.5656854249492381,2026-10-10 1,0.894427190999916,2
-yala,fala,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,2
+yala,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,2
 agla,NA,rejected,NA,2026-10-10 1,NA,0
 sala,fala,corrected,0.8,2026-10-10 1,2,1
 mawla,mala,corrected,1,2026-10-10 1,NA,1
@@ -64412,7 +64412,7 @@ cagla,NA,rejected,NA,2026-10-10 1,NA,0
 hayla,NA,rejected,NA,2026-10-10 1,NA,0
 laila,NA,rejected,NA,2026-10-10 1,NA,0
 atla,NA,rejected,NA,2026-10-10 1,NA,0
-nala,mala,corrected,0.4,2026-10-10 1,0.5,5
+nala,NA,rejected (ambiguous),0.4,2026-10-10 1,0.5,5
 uala,mala,corrected,0.8,2026-10-10 1,1.264911064067352,1
 ayla,NA,rejected,NA,2026-10-10 1,NA,0
 dalba,NA,rejected,NA,2026-10-10 1,NA,0
@@ -65377,7 +65377,7 @@ phooo,NA,rejected,NA,2026-10-10 1,NA,0
 whoso,NA,rejected,NA,2026-10-10 1,NA,0
 zhomo,NA,rejected,1.788854381999832,2026-10-10 1,NA,0
 choho,NA,rejected,NA,2026-10-10 1,NA,0
-shoo,sho,corrected,1,2026-10-10 1,1,2
+shoo,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 choka,NA,rejected,NA,2026-10-10 1,NA,0
 shoki,shoko,corrected,0.4,2026-10-10 1,NA,1
 choky,NA,rejected,NA,2026-10-10 1,NA,0
@@ -65809,7 +65809,7 @@ udin,NA,rejected,NA,2026-10-10 1,NA,0
 ramin,NA,rejected,NA,2026-10-10 1,NA,0
 rin,rih,corrected,0.4,2026-10-10 1,1,2
 rakin,NA,rejected,NA,2026-10-10 1,NA,0
-prin,krin,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,2
+prin,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,2
 rafin,NA,rejected,NA,2026-10-10 1,NA,0
 crein,NA,rejected,NA,2026-10-10 1,NA,0
 grein,NA,rejected,NA,2026-10-10 1,NA,0
@@ -66087,7 +66087,7 @@ eser,NA,rejected,NA,2026-10-10 1,NA,0
 s r,NA,rejected,NA,2026-10-10 1,NA,0
 fsir,NA,rejected,NA,2026-10-10 1,NA,0
 tsyr,NA,rejected,NA,2026-10-10 1,NA,0
-sok,so,corrected,1,2026-10-10 1,1,2
+sok,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 soz,so,corrected,1,2026-10-10 1,NA,1
 lso,so,corrected,1,2026-10-10 1,NA,1
 dso,so,corrected,1,2026-10-10 1,NA,1
@@ -66097,7 +66097,7 @@ ysos,NA,rejected,NA,2026-10-10 1,NA,0
 sso,sao,corrected,0.4,2026-10-10 1,1,2
 hso,sho,corrected,0.5,2026-10-10 1,1,2
 lsof,NA,rejected,NA,2026-10-10 1,NA,0
-eso,eo,corrected,1,2026-10-10 1,1,2
+eso,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 eson,NA,rejected,NA,2026-10-10 1,NA,0
 ssoh,NA,rejected,NA,2026-10-10 1,NA,0
 adar,NA,rejected,NA,2026-10-10 1,NA,0
@@ -66356,7 +66356,7 @@ arta,NA,rejected,NA,2026-10-10 1,NA,0
 ata,cata,corrected,1,2026-10-10 1,NA,1
 awner,NA,rejected,NA,2026-10-10 1,NA,0
 awera,NA,rejected,NA,2026-10-10 1,NA,0
-awa,lawa,corrected,1,2026-10-10 1,1,2
+awa,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 awai,NA,rejected,NA,2026-10-10 1,NA,0
 awal,NA,rejected,NA,2026-10-10 1,NA,0
 awka,NA,rejected,NA,2026-10-10 1,NA,0
@@ -66515,12 +66515,12 @@ bakk,bak,corrected,1,2026-10-10 1,NA,1
 dak,cak,corrected,0.4,2026-10-10 1,0.894427190999916,3
 lak,lau,corrected,0.5656854249492381,2026-10-10 1,1.264911064067352,1
 kak,yak,corrected,0.894427190999916,2026-10-10 1,1.264911064067352,1
-nak,bak,corrected,0.4,2026-10-10 1,0.4,4
+nak,NA,rejected (ambiguous),0.4,2026-10-10 1,0.4,4
 zak,cak,corrected,0.8,2026-10-10 1,1.6,1
 aak,cak,corrected,0.894427190999916,2026-10-10 1,1.6492422502470643,1
 gak,bak,corrected,0.4,2026-10-10 1,0.5656854249492381,3
 bbk,buk,corrected,1.1313708498984762,2026-10-10 1,1.6492422502470643,1
-bik,bil,corrected,0.4,2026-10-10 1,0.4,2
+bik,NA,rejected (ambiguous),0.4,2026-10-10 1,0.4,2
 bab,gab,corrected,0.4,2026-10-10 1,1.264911064067352,1
 bac,brac,corrected,1,2026-10-10 1,2,1
 bau,bak,corrected,0.5656854249492381,2026-10-10 1,1,3
@@ -66666,7 +66666,7 @@ baci,basi,corrected,0.5656854249492381,2026-10-10 1,NA,1
 boac,NA,rejected,2,2026-10-10 1,NA,0
 bada,bara,corrected,0.5656854249492381,2026-10-10 1,1.264911064067352,1
 boaz,NA,rejected,NA,2026-10-10 1,NA,0
-baya,bana,corrected,0.8,2026-10-10 1,0.8,3
+baya,NA,rejected (ambiguous),0.8,2026-10-10 1,0.8,3
 baza,banza,corrected,1,2026-10-10 1,1.4422205101855958,1
 baia,bana,corrected,1.1313708498984762,2026-10-10 1,1.6,1
 baie,NA,rejected,NA,2026-10-10 1,NA,0
@@ -66701,11 +66701,11 @@ bami,NA,rejected,2,2026-10-10 1,NA,0
 blam,NA,rejected,NA,2026-10-10 1,NA,0
 mbau,mabu,corrected,0.5,2026-10-10 1,NA,1
 abat,NA,rejected,NA,2026-10-10 1,NA,0
-baga,bana,corrected,0.5656854249492381,2026-10-10 1,0.5656854249492381,2
+baga,NA,rejected (ambiguous),0.5656854249492381,2026-10-10 1,0.5656854249492381,2
 bahb,NA,rejected,NA,2026-10-10 1,NA,0
 bast,basy,corrected,0.4,2026-10-10 1,1.2000000000000002,1
 basz,NA,rejected,2,2026-10-10 1,2,0
-bava,bana,corrected,0.8,2026-10-10 1,0.8,2
+bava,NA,rejected (ambiguous),0.8,2026-10-10 1,0.8,2
 ebab,rebab,corrected,1,2026-10-10 1,NA,1
 eban,NA,rejected,NA,2026-10-10 1,NA,0
 nbat,NA,rejected,NA,2026-10-10 1,NA,0
@@ -66790,7 +66790,7 @@ wai,waj,corrected,0.5656854249492381,2026-10-10 1,1,2
 ca1,NA,rejected,2,2026-10-10 1,2,0
 ca2,NA,rejected,2,2026-10-10 1,2,0
 ca3,NA,rejected,2,2026-10-10 1,2,0
-cay,cak,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,2
+cay,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,2
 gai,NA,rejected,1.4422205101855958,2026-10-10 1,NA,0
 zai,NA,rejected,NA,2026-10-10 1,NA,0
 zax,NA,rejected,NA,2026-10-10 1,NA,0
@@ -66798,7 +66798,7 @@ gat,gab,corrected,0.8,2026-10-10 1,1.2000000000000002,1
 pau,lau,corrected,0.5656854249492381,2026-10-10 1,1,3
 saz,NA,rejected,1.788854381999832,2026-10-10 1,2,0
 yao,tao,corrected,0.4,2026-10-10 1,0.5656854249492381,3
-nau,nao,corrected,0.8,2026-10-10 1,0.894427190999916,2
+nau,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 yas,NA,rejected,2,2026-10-10 1,NA,0
 dao,sao,corrected,0.4,2026-10-10 1,0.894427190999916,2
 2am,NA,rejected,1.264911064067352,2026-10-10 1,NA,0
@@ -66822,7 +66822,7 @@ eam,cam,corrected,0.8,2026-10-10 1,NA,1
 vam,cam,corrected,0.4,2026-10-10 1,NA,1
 pae,pate,corrected,1,2026-10-10 1,NA,1
 aby,NA,rejected,NA,2026-10-10 1,NA,0
-tam,cam,corrected,1.1313708498984762,2026-10-10 1,1.1313708498984762,2
+tam,NA,rejected (ambiguous),1.1313708498984762,2026-10-10 1,1.1313708498984762,2
 dae,daf,corrected,0.5656854249492381,2026-10-10 1,NA,1
 a5,NA,rejected,NA,2026-10-10 1,NA,0
 wau,waj,corrected,0.4,2026-10-10 1,1,2
@@ -66836,10 +66836,10 @@ nae,NA,rejected,2,2026-10-10 1,2,0
 zan,zang,corrected,1,2026-10-10 1,NA,1
 7am,NA,rejected,2,2026-10-10 1,NA,0
 iau,lau,corrected,0.5656854249492381,2026-10-10 1,2,1
-maa,mala,corrected,1,2026-10-10 1,1,2
+maa,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 nab,gab,corrected,0.5656854249492381,2026-10-10 1,1.6492422502470643,1
 ean,NA,rejected,NA,2026-10-10 1,NA,0
-laa,lapa,corrected,1,2026-10-10 1,1,2
+laa,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 rav,NA,rejected,1.264911064067352,2026-10-10 1,NA,0
 taf,tar,corrected,0.4,2026-10-10 1,0.894427190999916,2
 xa,wa,corrected,0.8,2026-10-10 1,NA,1
@@ -66855,7 +66855,7 @@ bmc,NA,rejected,NA,2026-10-10 1,NA,0
 bgh,NA,rejected,NA,2026-10-10 1,NA,0
 bq,NA,rejected,2,2026-10-10 1,2,0
 b u,bu,corrected,1,2026-10-10 1,NA,1
-bsi,basi,corrected,1,2026-10-10 1,1,2
+bsi,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 bbs,NA,rejected,NA,2026-10-10 1,NA,0
 bdw,NA,rejected,NA,2026-10-10 1,NA,0
 bfc,NA,rejected,NA,2026-10-10 1,NA,0
@@ -66886,7 +66886,7 @@ byc,NA,rejected,NA,2026-10-10 1,NA,0
 bbv,NA,rejected,NA,2026-10-10 1,NA,0
 btv,NA,rejected,NA,2026-10-10 1,NA,0
 bwo,bo,corrected,1,2026-10-10 1,NA,1
-bih,mih,corrected,0.8,2026-10-10 1,0.894427190999916,2
+bih,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 b33,NA,rejected,NA,2026-10-10 1,NA,0
 b6,bu,corrected,0.5656854249492381,2026-10-10 1,1.264911064067352,1
 salaban,balaban,corrected,1.264911064067352,2026-10-10 1,1.9656854249492381,1
@@ -67252,7 +67252,7 @@ bahau,NA,rejected,NA,2026-10-10 1,NA,0
 baras,bara,corrected,1,2026-10-10 1,NA,1
 basap,NA,rejected,NA,2026-10-10 1,NA,0
 bhaya,NA,rejected,NA,2026-10-10 1,NA,0
-abara,bara,corrected,1,2026-10-10 1,1,2
+abara,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 byala,NA,rejected,NA,2026-10-10 1,NA,0
 batra,bara,corrected,1,2026-10-10 1,NA,1
 batza,banza,corrected,0.894427190999916,2026-10-10 1,NA,1
@@ -67260,7 +67260,7 @@ ebanx,NA,rejected,NA,2026-10-10 1,NA,0
 rbann,NA,rejected,NA,2026-10-10 1,NA,0
 ybann,NA,rejected,NA,2026-10-10 1,NA,0
 naga,nafa,corrected,0.4,2026-10-10 1,0.894427190999916,5
-naya,nafa,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,2
+naya,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,2
 dyna,NA,rejected,NA,2026-10-10 1,NA,0
 izna,NA,rejected,NA,2026-10-10 1,NA,0
 naxa,nafa,corrected,0.894427190999916,2026-10-10 1,2,1
@@ -67278,7 +67278,7 @@ laua,laud,corrected,0.8,2026-10-10 1,1,2
 mawa,lawa,corrected,0.894427190999916,2026-10-10 1,2,1
 gata,cata,corrected,0.894427190999916,2026-10-10 1,1,2
 caca,cata,corrected,1.1313708498984762,2026-10-10 1,NA,1
-fama,fala,corrected,0.894427190999916,2026-10-10 1,0.894427190999916,2
+fama,NA,rejected (ambiguous),0.894427190999916,2026-10-10 1,0.894427190999916,2
 gasa,gasba,corrected,1,2026-10-10 1,1,2
 saia,NA,rejected,NA,2026-10-10 1,NA,0
 safa,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
@@ -67297,11 +67297,11 @@ daya,NA,rejected,NA,2026-10-10 1,NA,0
 la a,NA,rejected,2,2026-10-10 1,2,0
 laja,NA,rejected,1.264911064067352,2026-10-10 1,2,0
 raga,ragai,corrected,1,2026-10-10 1,NA,1
-yama,nama,corrected,0.8,2026-10-10 1,0.894427190999916,2
+yama,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 fada,NA,rejected,2,2026-10-10 1,NA,0
 saha,NA,rejected,NA,2026-10-10 1,NA,0
 dama,damar,corrected,1,2026-10-10 1,1,2
-maua,mama,corrected,0.8,2026-10-10 1,0.894427190999916,2
+maua,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 rama,nama,corrected,1.1313708498984762,2026-10-10 1,1.4422205101855958,1
 raha,NA,rejected,NA,2026-10-10 1,NA,0
 zawa,NA,rejected,2,2026-10-10 1,NA,0
@@ -68444,7 +68444,7 @@ myan,NA,rejected,NA,2026-10-10 1,NA,0
 sazan,NA,rejected,1.4422205101855958,2026-10-10 1,NA,0
 akan,NA,rejected,NA,2026-10-10 1,NA,0
 madan,NA,rejected,1.264911064067352,2026-10-10 1,NA,0
-maman,mama,corrected,1,2026-10-10 1,1,2
+maman,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 naban,raban,corrected,1.1313708498984762,2026-10-10 1,1.264911064067352,1
 mahan,NA,rejected,NA,2026-10-10 1,NA,0
 taman,tamak,corrected,0.894427190999916,2026-10-10 1,1,2
@@ -69125,7 +69125,7 @@ tyl,NA,rejected,NA,2026-10-10 1,NA,0
 cpl,NA,rejected,NA,2026-10-10 1,NA,0
 ghl,NA,rejected,NA,2026-10-10 1,NA,0
 ksl,NA,rejected,NA,2026-10-10 1,NA,0
-dol,dhol,corrected,1,2026-10-10 1,1,2
+dol,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 dxl,NA,rejected,NA,2026-10-10 1,NA,0
 adl,NA,rejected,NA,2026-10-10 1,NA,0
 yl,yu,corrected,0.894427190999916,2026-10-10 1,NA,1
@@ -69173,7 +69173,7 @@ hi5,hir,corrected,0.5656854249492381,2026-10-10 1,NA,1
 vib,NA,rejected,NA,2026-10-10 1,NA,0
 zim,NA,rejected,NA,2026-10-10 1,NA,0
 kis,kus,corrected,0.4,2026-10-10 1,NA,1
-siu,si,corrected,1,2026-10-10 1,1,2
+siu,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 tiv,NA,rejected,NA,2026-10-10 1,NA,0
 4ix,NA,rejected,NA,2026-10-10 1,NA,0
 cix,NA,rejected,NA,2026-10-10 1,NA,0
@@ -69439,7 +69439,7 @@ mdo,NA,rejected,NA,2026-10-10 1,NA,0
 mfo,NA,rejected,NA,2026-10-10 1,NA,0
 mo3,NA,rejected,NA,2026-10-10 1,NA,0
 nko,NA,rejected,2,2026-10-10 1,NA,0
-slo,salo,corrected,1,2026-10-10 1,1,2
+slo,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 voj,NA,rejected,NA,2026-10-10 1,NA,0
 poh,NA,rejected,NA,2026-10-10 1,NA,0
 ioi,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
@@ -69839,7 +69839,7 @@ bohio,NA,rejected,NA,2026-10-10 1,NA,0
 bothy,NA,rejected,NA,2026-10-10 1,NA,0
 bodhi,NA,rejected,NA,2026-10-10 1,NA,0
 boohs,NA,rejected,NA,2026-10-10 1,NA,0
-dha,dhaa,corrected,1,2026-10-10 1,1,2
+dha,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 yha,NA,rejected,NA,2026-10-10 1,NA,0
 azha,NA,rejected,NA,2026-10-10 1,NA,0
 isha,NA,rejected,NA,2026-10-10 1,NA,0
@@ -70495,7 +70495,7 @@ houma,NA,rejected,NA,2026-10-10 1,NA,0
 youka,yuka,corrected,1,2026-10-10 1,NA,1
 nouna,NA,rejected,NA,2026-10-10 1,NA,0
 joual,NA,rejected,NA,2026-10-10 1,NA,0
-louma,loma,corrected,1,2026-10-10 1,1,2
+louma,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 nouja,NA,rejected,NA,2026-10-10 1,NA,0
 souly,NA,rejected,NA,2026-10-10 1,NA,0
 moule,NA,rejected,NA,2026-10-10 1,NA,0
@@ -71861,7 +71861,7 @@ odlo,NA,rejected,NA,2026-10-10 1,NA,0
 m3lo,NA,rejected,2,2026-10-10 1,NA,0
 galo,galgo,corrected,1,2026-10-10 1,1.2000000000000002,1
 lejo,NA,rejected,NA,2026-10-10 1,NA,0
-nalo,nal,corrected,1,2026-10-10 1,1,2
+nalo,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 orlo,NA,rejected,1.6,2026-10-10 1,NA,0
 ozlo,NA,rejected,NA,2026-10-10 1,NA,0
 neso,NA,rejected,NA,2026-10-10 1,NA,0
@@ -72308,7 +72308,7 @@ charme,NA,rejected,1.460112615949154,2026-10-10 1,1.9656854249492381,0
 charle,charka,corrected,1.294427190999916,2026-10-10 1,2.4,1
 chappe,NA,rejected,2,2026-10-10 1,2.2,0
 chamre,chande,corrected,0.9656854249492381,2026-10-10 1,1.460112615949154,1
-chape,chap,corrected,1,2026-10-10 1,1,2
+chape,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 chaque,NA,rejected,2.294427190999916,2026-10-10 1,2.5656854249492382,0
 chamoe,NA,rejected,1.8305964890165902,2026-10-10 1,2.4,0
 chanee,chande,corrected,0.4,2026-10-10 1,1.860112615949154,1
@@ -72728,7 +72728,7 @@ mti,NA,rejected,NA,2026-10-10 1,NA,0
 lei,kei,corrected,0.4,2026-10-10 1,NA,1
 rei,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
 lxi,NA,rejected,NA,2026-10-10 1,NA,0
-nei,ney,corrected,0.8,2026-10-10 1,0.894427190999916,2
+nei,NA,rejected (ambiguous),0.8,2026-10-10 1,0.894427190999916,2
 vei,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
 ivi,NA,rejected,NA,2026-10-10 1,NA,0
 iti,riti,corrected,1,2026-10-10 1,NA,1
@@ -73912,7 +73912,7 @@ malco,NA,rejected,NA,2026-10-10 1,NA,0
 malou,NA,rejected,NA,2026-10-10 1,NA,0
 saldo,salo,corrected,1,2026-10-10 1,NA,1
 valio,NA,rejected,NA,2026-10-10 1,NA,0
-salto,salo,corrected,1,2026-10-10 1,1,2
+salto,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 alho,NA,rejected,NA,2026-10-10 1,NA,0
 alco,NA,rejected,NA,2026-10-10 1,NA,0
 galho,galgo,corrected,0.4,2026-10-10 1,NA,1
@@ -75798,7 +75798,7 @@ reget,NA,rejected,NA,2026-10-10 1,NA,0
 regex,NA,rejected,NA,2026-10-10 1,NA,0
 veges,NA,rejected,NA,2026-10-10 1,NA,0
 seget,NA,rejected,NA,2026-10-10 1,NA,0
-eke,ekwe,corrected,1,2026-10-10 1,1,2
+eke,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 ojek,NA,rejected,NA,2026-10-10 1,NA,0
 qtek,NA,rejected,NA,2026-10-10 1,NA,0
 epik,NA,rejected,NA,2026-10-10 1,NA,0
@@ -76080,7 +76080,7 @@ neh,ney,corrected,0.4,2026-10-10 1,NA,1
 nez,NA,rejected,2,2026-10-10 1,NA,0
 zec,NA,rejected,NA,2026-10-10 1,NA,0
 6ee,NA,rejected,NA,2026-10-10 1,NA,0
-ses,se,corrected,1,2026-10-10 1,1,2
+ses,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 ez2,NA,rejected,NA,2026-10-10 1,NA,0
 e85,NA,rejected,NA,2026-10-10 1,NA,0
 seq,se,corrected,1,2026-10-10 1,NA,1
@@ -76668,7 +76668,7 @@ gebe,NA,rejected,NA,2026-10-10 1,NA,0
 gebs,NA,rejected,NA,2026-10-10 1,NA,0
 gleb,NA,rejected,NA,2026-10-10 1,NA,0
 gnaw,NA,rejected,NA,2026-10-10 1,NA,0
-ngao,nao,corrected,1,2026-10-10 1,1,2
+ngao,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 tgas,NA,rejected,NA,2026-10-10 1,NA,0
 gavn,NA,rejected,NA,2026-10-10 1,NA,0
 agat,NA,rejected,NA,2026-10-10 1,NA,0
@@ -84733,7 +84733,7 @@ drego,NA,rejected,NA,2026-10-10 1,NA,0
 slego,NA,rejected,NA,2026-10-10 1,NA,0
 yoigo,NA,rejected,NA,2026-10-10 1,NA,0
 onygo,NA,rejected,NA,2026-10-10 1,NA,0
-sorgo,orgo,corrected,1,2026-10-10 1,1,2
+sorgo,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 oggo,orgo,corrected,0.5656854249492381,2026-10-10 1,NA,1
 soegi,NA,rejected,NA,2026-10-10 1,NA,0
 nymgo,NA,rejected,NA,2026-10-10 1,NA,0
@@ -89578,7 +89578,7 @@ toyos,NA,rejected,NA,2026-10-10 1,NA,0
 topas,NA,rejected,NA,2026-10-10 1,NA,0
 tolut,NA,rejected,NA,2026-10-10 1,NA,0
 toged,NA,rejected,NA,2026-10-10 1,NA,0
-tokai,toka,corrected,1,2026-10-10 1,1,2
+tokai,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 tokat,toka,corrected,1,2026-10-10 1,NA,1
 tokay,toka,corrected,1,2026-10-10 1,NA,1
 tokiwa,NA,rejected,2.965685424949238,2026-10-10 1,3.465685424949238,0
@@ -95214,7 +95214,7 @@ dtac,NA,rejected,NA,2026-10-18 7,NA,0
 bac,bas,corrected,0.5656854249492381,2026-10-18 7,1.2000000000000002,1
 stac,NA,rejected,2,2026-10-18 7,NA,0
 rac,rack,corrected,1,2026-10-18 7,NA,1
-jac,jaw,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,3
+jac,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,3
 teac,NA,rejected,NA,2026-10-18 7,NA,0
 ilac,NA,rejected,NA,2026-10-18 7,NA,0
 apec,alec,corrected,0.5656854249492381,2026-10-18 7,NA,1
@@ -95227,14 +95227,14 @@ upc,pc,corrected,1,2026-10-18 7,NA,1
 spc,pc,corrected,1,2026-10-18 7,NA,1
 cpc,pc,corrected,1,2026-10-18 7,NA,1
 opdc,NA,rejected,NA,2026-10-18 7,NA,0
-ypc,pc,corrected,1,2026-10-18 7,1,2
+ypc,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 hplc,NA,rejected,NA,2026-10-18 7,NA,0
 xpec,NA,rejected,NA,2026-10-18 7,NA,0
 psc,pc,corrected,1,2026-10-18 7,1.4422205101855958,1
 lpc,pc,corrected,1,2026-10-18 7,NA,1
 ppdc,NA,rejected,NA,2026-10-18 7,NA,0
 pag,NA,rejected,NA,2026-10-18 7,NA,0
-paz,az,corrected,1,2026-10-18 7,1,2
+paz,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 pap,NA,rejected,NA,2026-10-18 7,NA,0
 apas,NA,rejected,NA,2026-10-18 7,NA,0
 pao,phao,corrected,1,2026-10-18 7,2,1
@@ -95313,7 +95313,7 @@ otake,NA,rejected,NA,2026-10-18 7,NA,0
 narke,nake,corrected,1,2026-10-18 7,NA,1
 knake,nake,corrected,1,2026-10-18 7,NA,1
 arike,NA,rejected,NA,2026-10-18 7,NA,0
-kake,kane,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,3
+kake,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,3
 peake,NA,rejected,NA,2026-10-18 7,NA,0
 poake,NA,rejected,NA,2026-10-18 7,NA,0
 spake,NA,rejected,NA,2026-10-18 7,NA,0
@@ -95378,10 +95378,10 @@ raka,aka,corrected,1,2026-10-18 7,1.2000000000000002,1
 rako,rsko,corrected,0.4,2026-10-18 7,NA,1
 zrak,NA,rejected,1.6,2026-10-18 7,NA,0
 dtoke,NA,rejected,NA,2026-10-18 7,NA,0
-dace,dave,corrected,0.4,2026-10-18 7,0.4,2
+dace,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
 duane,NA,rejected,NA,2026-10-18 7,NA,0
 daate,NA,rejected,NA,2026-10-18 7,NA,0
-dae,dax,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,4
+dae,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,4
 daxe,dave,corrected,0.8,2026-10-18 7,1,2
 darre,NA,rejected,NA,2026-10-18 7,NA,0
 deare,NA,rejected,NA,2026-10-18 7,NA,0
@@ -95466,7 +95466,7 @@ jey f,NA,rejected,NA,2026-10-18 7,NA,0
 jahez,NA,rejected,NA,2026-10-18 7,NA,0
 jaz,jaw,corrected,0.894427190999916,2026-10-18 7,1,2
 jatz,NA,rejected,NA,2026-10-18 7,NA,0
-jay3,jay1,corrected,0.8,2026-10-18 7,0.894427190999916,2
+jay3,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 jaya,jayq,corrected,0.4,2026-10-18 7,0.8,2
 jayd,jayq,corrected,0.894427190999916,2026-10-18 7,1.1313708498984762,2
 jayk,NA,rejected,2,2026-10-18 7,2,0
@@ -95547,12 +95547,12 @@ didis,NA,rejected,NA,2026-10-18 7,NA,0
 didos,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 didst,NA,rejected,NA,2026-10-18 7,NA,0
 diida,NA,rejected,NA,2026-10-18 7,NA,0
-dmax,dmx,corrected,1,2026-10-18 7,1,2
+dmax,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 1mx,dmx,corrected,1.1313708498984762,2026-10-18 7,NA,1
 lmx,lx,corrected,1,2026-10-18 7,1.788854381999832,1
 dvx,NA,rejected,1.2000000000000002,2026-10-18 7,1.264911064067352,0
-dix,dox,corrected,0.4,2026-10-18 7,0.4,3
-dx,dmx,corrected,1,2026-10-18 7,1,3
+dix,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
+dx,NA,rejected (ambiguous),1,2026-10-18 7,1,3
 dex,dax,corrected,0.894427190999916,2026-10-18 7,1.6,1
 dmz,dmx,corrected,0.4,2026-10-18 7,0.5656854249492381,3
 dmc,dmx,corrected,0.4,2026-10-18 7,NA,1
@@ -95602,7 +95602,7 @@ drex,NA,rejected,NA,2026-10-18 7,NA,0
 damo,dano,corrected,0.4,2026-10-18 7,1,3
 duma,NA,rejected,2,2026-10-18 7,NA,0
 dpm,NA,rejected,2,2026-10-18 7,NA,0
-adme,adje,corrected,0.4,2026-10-18 7,0.4,3
+adme,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 domo,NA,rejected,NA,2026-10-18 7,NA,0
 dnmo,NA,rejected,NA,2026-10-18 7,NA,0
 edm,sdm,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
@@ -95626,10 +95626,10 @@ bix,bia,corrected,0.5656854249492381,2026-10-18 7,1.1313708498984762,2
 yux,NA,rejected,NA,2026-10-18 7,NA,0
 4x,NA,rejected,1.264911064067352,2026-10-18 7,2,0
 nox,NA,rejected,1.264911064067352,2026-10-18 7,1.264911064067352,0
-zax,dax,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+zax,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 bex,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
 glx,lx,corrected,1,2026-10-18 7,2,1
-clx,cl,corrected,1,2026-10-18 7,1,2
+clx,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 ctx,NA,rejected,NA,2026-10-18 7,NA,0
 cx,NA,rejected,2,2026-10-18 7,2,0
 xmg,NA,rejected,NA,2026-10-18 7,NA,0
@@ -95641,7 +95641,7 @@ rix,eix,corrected,0.4,2026-10-18 7,1.4422205101855958,1
 vix,eix,corrected,0.894427190999916,2026-10-18 7,NA,1
 yx,yc,corrected,0.4,2026-10-18 7,1.264911064067352,1
 10x,NA,rejected,NA,2026-10-18 7,NA,0
-jex,jev,corrected,0.8,2026-10-18 7,0.8,3
+jex,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,3
 gpx,NA,rejected,NA,2026-10-18 7,NA,0
 vex,NA,rejected,2,2026-10-18 7,NA,0
 xlx,lx,corrected,1,2026-10-18 7,NA,1
@@ -95651,7 +95651,7 @@ acx,NA,rejected,NA,2026-10-18 7,NA,0
 olx,lx,corrected,1,2026-10-18 7,NA,1
 nlx,lx,corrected,1,2026-10-18 7,NA,1
 b4x,NA,rejected,NA,2026-10-18 7,NA,0
-lyx,lx,corrected,1,2026-10-18 7,1,2
+lyx,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 qfx,NA,rejected,NA,2026-10-18 7,NA,0
 jlx,lx,corrected,1,2026-10-18 7,NA,1
 oxx,foxx,corrected,1,2026-10-18 7,NA,1
@@ -95662,7 +95662,7 @@ vtx,NA,rejected,NA,2026-10-18 7,NA,0
 21x,NA,rejected,NA,2026-10-18 7,NA,0
 uux,NA,rejected,NA,2026-10-18 7,NA,0
 pex,lex,corrected,0.5656854249492381,2026-10-18 7,NA,1
-tix,eix,corrected,0.8,2026-10-18 7,0.894427190999916,2
+tix,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 lix,lx,corrected,1,2026-10-18 7,2,1
 nrx,NA,rejected,NA,2026-10-18 7,NA,0
 wix,eix,corrected,0.4,2026-10-18 7,2,1
@@ -95680,14 +95680,14 @@ umu,NA,rejected,NA,2026-10-18 7,NA,0
 uma,NA,rejected,NA,2026-10-18 7,NA,0
 iml,NA,rejected,NA,2026-10-18 7,NA,0
 emr,NA,rejected,NA,2026-10-18 7,NA,0
-ome,jme,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+ome,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 cmc,NA,rejected,2,2026-10-18 7,NA,0
 lmt,NA,rejected,NA,2026-10-18 7,NA,0
 bmc,bm,corrected,1,2026-10-18 7,NA,1
 cmf,NA,rejected,1.6,2026-10-18 7,NA,0
 hmd,mhd,corrected,0.5,2026-10-18 7,0.894427190999916,2
 mda,NA,rejected,NA,2026-10-18 7,NA,0
-vmk,cmk,corrected,0.4,2026-10-18 7,0.4,3
+vmk,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 ema,NA,rejected,NA,2026-10-18 7,NA,0
 oms,NA,rejected,NA,2026-10-18 7,NA,0
 sma,sam,corrected,0.5,2026-10-18 7,1,2
@@ -95916,13 +95916,13 @@ kukna,NA,rejected,NA,2026-10-18 7,NA,0
 munia,muria,corrected,1.1313708498984762,2026-10-18 7,NA,1
 junya,NA,rejected,NA,2026-10-18 7,NA,0
 sunan,NA,rejected,NA,2026-10-18 7,NA,0
-tuana,tana,corrected,1,2026-10-18 7,1,2
+tuana,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 hunka,NA,rejected,NA,2026-10-18 7,NA,0
 quena,NA,rejected,NA,2026-10-18 7,NA,0
 suona,NA,rejected,NA,2026-10-18 7,NA,0
 tunda,tuna,corrected,1,2026-10-18 7,NA,1
 zurna,zuna,corrected,1,2026-10-18 7,NA,1
-buna,tuna,corrected,0.8,2026-10-18 7,0.894427190999916,2
+buna,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 munka,NA,rejected,NA,2026-10-18 7,NA,0
 bunda,NA,rejected,NA,2026-10-18 7,NA,0
 bunia,buni,corrected,1,2026-10-18 7,NA,1
@@ -96126,7 +96126,7 @@ yuki,yumi,corrected,0.5656854249492381,2026-10-18 7,1.264911064067352,1
 jurki,NA,rejected,NA,2026-10-18 7,NA,0
 nueki,NA,rejected,NA,2026-10-18 7,NA,0
 wuki,duki,corrected,0.5656854249492381,2026-10-18 7,NA,1
-buki,duki,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+buki,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 tunki,NA,rejected,NA,2026-10-18 7,NA,0
 auki,duki,corrected,0.8,2026-10-18 7,NA,1
 fuki,duki,corrected,0.4,2026-10-18 7,NA,1
@@ -96293,7 +96293,7 @@ tiges,NA,rejected,NA,2026-10-18 7,NA,0
 vigas,NA,rejected,NA,2026-10-18 7,NA,0
 tigon,timon,corrected,0.894427190999916,2026-10-18 7,NA,1
 xigou,NA,rejected,NA,2026-10-18 7,NA,0
-kigo,kino,corrected,0.5656854249492381,2026-10-18 7,0.5656854249492381,2
+kigo,NA,rejected (ambiguous),0.5656854249492381,2026-10-18 7,0.5656854249492381,2
 tigo,NA,rejected,NA,2026-10-18 7,NA,0
 igo,gio,corrected,0.5,2026-10-18 7,2,1
 vigo,vingo,corrected,1,2026-10-18 7,NA,1
@@ -96366,7 +96366,7 @@ mizo,kizo,corrected,0.5656854249492381,2026-10-18 7,2,1
 mido,NA,rejected,1.264911064067352,2026-10-18 7,2,0
 minoh,mino,corrected,1,2026-10-18 7,NA,1
 miio,mino,corrected,1.1313708498984762,2026-10-18 7,NA,1
-mio,miu,corrected,0.8,2026-10-18 7,0.894427190999916,3
+mio,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,3
 micon,NA,rejected,NA,2026-10-18 7,NA,0
 mico,NA,rejected,1.2000000000000002,2026-10-18 7,1.4422205101855958,0
 miro,niro,corrected,0.4,2026-10-18 7,1.1313708498984762,2
@@ -96410,16 +96410,16 @@ nars,nas,corrected,1,2026-10-18 7,2,1
 naso,nas,corrected,1,2026-10-18 7,NA,1
 nads,nas,corrected,1,2026-10-18 7,2,1
 nask,nas,corrected,1,2026-10-18 7,NA,1
-nias,nas,corrected,1,2026-10-18 7,1,2
-yas,nas,corrected,0.8,2026-10-18 7,0.894427190999916,2
-tas,bas,corrected,0.8,2026-10-18 7,0.894427190999916,2
+nias,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+yas,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
+tas,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 oas,NA,rejected,1.4422205101855958,2026-10-18 7,1.788854381999832,0
 nts,NA,rejected,1.2000000000000002,2026-10-18 7,1.6492422502470643,0
 nis,NA,rejected,2,2026-10-18 7,NA,0
 nds,nas,corrected,0.8,2026-10-18 7,1.1313708498984762,2
 nxs,nas,corrected,0.5656854249492381,2026-10-18 7,NA,1
 nau,NA,rejected,1.4422205101855958,2026-10-18 7,2,0
-nar,nav,corrected,0.8,2026-10-18 7,0.894427190999916,3
+nar,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,3
 naz,nas,corrected,0.5656854249492381,2026-10-18 7,1,3
 nad,nas,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 nal,NA,rejected,2,2026-10-18 7,2,0
@@ -96554,10 +96554,10 @@ gasa,rasa,corrected,0.5656854249492381,2026-10-18 7,NA,1
 wasf,NA,rejected,NA,2026-10-18 7,NA,0
 easi,NA,rejected,NA,2026-10-18 7,NA,0
 rasp,NA,rejected,2,2026-10-18 7,2,0
-raas,rass,corrected,0.4,2026-10-18 7,0.5,2
+raas,NA,rejected (ambiguous),0.4,2026-10-18 7,0.5,2
 eyas,NA,rejected,NA,2026-10-18 7,NA,0
 kasa,kaza,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
-hasa,hava,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+hasa,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 masi,mavi,corrected,0.894427190999916,2026-10-18 7,2,1
 aso,NA,rejected,2,2026-10-18 7,NA,0
 yasu,NA,rejected,NA,2026-10-18 7,NA,0
@@ -96578,7 +96578,7 @@ wasi,NA,rejected,NA,2026-10-18 7,NA,0
 zasu,NA,rejected,NA,2026-10-18 7,NA,0
 a7s,NA,rejected,NA,2026-10-18 7,NA,0
 caos,NA,rejected,NA,2026-10-18 7,NA,0
-yass,rass,corrected,0.8,2026-10-18 7,0.894427190999916,2
+yass,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 pars,pras,corrected,0.5,2026-10-18 7,NA,1
 sast,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 iasi,NA,rejected,NA,2026-10-18 7,NA,0
@@ -96615,7 +96615,7 @@ wasu,NA,rejected,NA,2026-10-18 7,NA,0
 oars,NA,rejected,NA,2026-10-18 7,NA,0
 pasa,NA,rejected,2,2026-10-18 7,NA,0
 taas,NA,rejected,NA,2026-10-18 7,NA,0
-asr,ar,corrected,1,2026-10-18 7,1,2
+asr,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 kais,NA,rejected,NA,2026-10-18 7,NA,0
 lasi,NA,rejected,NA,2026-10-18 7,NA,0
 mays,NA,rejected,1.2000000000000002,2026-10-18 7,1.6492422502470643,0
@@ -96663,7 +96663,7 @@ naga,raga,corrected,1.1313708498984762,2026-10-18 7,1.6492422502470643,1
 nabe,NA,rejected,1.264911064067352,2026-10-18 7,2,0
 naya,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
 nyad,NA,rejected,NA,2026-10-18 7,NA,0
-navi,mavi,corrected,0.4,2026-10-18 7,0.4,4
+navi,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,4
 onan,NA,rejected,NA,2026-10-18 7,NA,0
 gnaw,NA,rejected,NA,2026-10-18 7,NA,0
 nari,nabi,corrected,0.894427190999916,2026-10-18 7,1,2
@@ -96677,7 +96677,7 @@ ena,NA,rejected,2,2026-10-18 7,NA,0
 ina,ian,corrected,0.5,2026-10-18 7,NA,1
 nago,NA,rejected,NA,2026-10-18 7,NA,0
 naka,nake,corrected,0.894427190999916,2026-10-18 7,1,2
-naze,naza,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+naze,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 naby,baby,corrected,0.4,2026-10-18 7,0.8,2
 mnav,nav,corrected,1,2026-10-18 7,NA,1
 napo,NA,rejected,1.2000000000000002,2026-10-18 7,2,0
@@ -96706,15 +96706,15 @@ nafa,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 nama,NA,rejected,1.6,2026-10-18 7,2,0
 narh,nach,corrected,0.894427190999916,2026-10-18 7,NA,1
 nga,ngan,corrected,1,2026-10-18 7,NA,1
-tna,tana,corrected,1,2026-10-18 7,1,2
+tna,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 nala,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
 nva,nav,corrected,0.5,2026-10-18 7,NA,1
 nazu,NA,rejected,2,2026-10-18 7,NA,0
 nata,mata,corrected,0.4,2026-10-18 7,0.894427190999916,2
-nali,bali,corrected,0.4,2026-10-18 7,0.4,3
+nali,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 unau,NA,rejected,NA,2026-10-18 7,NA,0
 naam,NA,rejected,2,2026-10-18 7,NA,0
-nakt,nake,corrected,0.8,2026-10-18 7,0.894427190999916,2
+nakt,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 nka,NA,rejected,2,2026-10-18 7,2,0
 noat,not,corrected,1,2026-10-18 7,NA,1
 nual,NA,rejected,NA,2026-10-18 7,NA,0
@@ -96758,7 +96758,7 @@ gls,NA,rejected,2,2026-10-18 7,NA,0
 iqs,iss,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
 tcs,NA,rejected,NA,2026-10-18 7,NA,0
 kus,NA,rejected,2,2026-10-18 7,NA,0
-saz,az,corrected,1,2026-10-18 7,1,2
+saz,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 j s,NA,rejected,NA,2026-10-18 7,NA,0
 ovs,NA,rejected,2,2026-10-18 7,NA,0
 mks,NA,rejected,NA,2026-10-18 7,NA,0
@@ -96789,7 +96789,7 @@ wss,NA,rejected,2,2026-10-18 7,2,0
 qes,NA,rejected,NA,2026-10-18 7,NA,0
 bss,bas,corrected,0.4,2026-10-18 7,1.4422205101855958,1
 jbs,NA,rejected,NA,2026-10-18 7,NA,0
-osa,osad,corrected,1,2026-10-18 7,1,2
+osa,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 wis,wos,corrected,0.4,2026-10-18 7,2,1
 uus,NA,rejected,NA,2026-10-18 7,NA,0
 gcs,NA,rejected,NA,2026-10-18 7,NA,0
@@ -96807,7 +96807,7 @@ jos,NA,rejected,2,2026-10-18 7,NA,0
 cfs,NA,rejected,NA,2026-10-18 7,NA,0
 cgs,NA,rejected,NA,2026-10-18 7,NA,0
 ebs,NA,rejected,NA,2026-10-18 7,NA,0
-eys,deys,corrected,1,2026-10-18 7,1,2
+eys,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 kis,ksi,corrected,0.5,2026-10-18 7,NA,1
 kys,NA,rejected,NA,2026-10-18 7,NA,0
 lus,NA,rejected,NA,2026-10-18 7,NA,0
@@ -96823,7 +96823,7 @@ xs,s,corrected,1,2026-10-18 7,NA,1
 i s,NA,rejected,2,2026-10-18 7,2,0
 jps,NA,rejected,NA,2026-10-18 7,NA,0
 sys,NA,rejected,NA,2026-10-18 7,NA,0
-sar,sa4,corrected,0.4,2026-10-18 7,0.4,5
+sar,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,5
 yks,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 ys,yc,corrected,0.5656854249492381,2026-10-18 7,1,2
 3 s,NA,rejected,NA,2026-10-18 7,NA,0
@@ -96861,7 +96861,7 @@ anr,ar,corrected,1,2026-10-18 7,NA,1
 caf,saf,corrected,0.5656854249492381,2026-10-18 7,NA,1
 gaj,NA,rejected,NA,2026-10-18 7,NA,0
 vai,avi,corrected,0.5,2026-10-18 7,1.264911064067352,1
-gan,ban,corrected,0.4,2026-10-18 7,0.4,3
+gan,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 laz,az,corrected,1,2026-10-18 7,NA,1
 zay,NA,rejected,1.2000000000000002,2026-10-18 7,2,0
 aao,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
@@ -96870,9 +96870,9 @@ maw,jaw,corrected,0.4,2026-10-18 7,NA,1
 anp,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 jal,jai,corrected,0.5656854249492381,2026-10-18 7,2,1
 jao,jai,corrected,0.4,2026-10-18 7,0.894427190999916,2
-maz,az,corrected,1,2026-10-18 7,1,2
+maz,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 waa,NA,rejected,NA,2026-10-18 7,NA,0
-zaz,az,corrected,1,2026-10-18 7,1,3
+zaz,NA,rejected (ambiguous),1,2026-10-18 7,1,3
 jav,nav,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,3
 aad,azad,corrected,1,2026-10-18 7,NA,1
 aat,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
@@ -96896,17 +96896,17 @@ zak,ziak,corrected,1,2026-10-18 7,2,1
 rau,NA,rejected,NA,2026-10-18 7,NA,0
 aak,aka,corrected,0.5,2026-10-18 7,0.8,2
 yal,yl,corrected,1,2026-10-18 7,NA,1
-faz,az,corrected,1,2026-10-18 7,1,2
+faz,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 zap,NA,rejected,2,2026-10-18 7,NA,0
 zan,NA,rejected,1.4422205101855958,2026-10-18 7,1.6,0
 7am,iam,corrected,0.5656854249492381,2026-10-18 7,1.6,1
 xar,ar,corrected,1,2026-10-18 7,NA,1
-iau,iam,corrected,0.8,2026-10-18 7,0.894427190999916,2
+iau,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 kao,kano,corrected,1,2026-10-18 7,1.2000000000000002,1
 maa,mata,corrected,1,2026-10-18 7,NA,1
 vap,NA,rejected,NA,2026-10-18 7,NA,0
 haw,jaw,corrected,0.4,2026-10-18 7,1,3
-fae,face,corrected,1,2026-10-18 7,1,2
+fae,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 aau,NA,rejected,NA,2026-10-18 7,NA,0
 ean,wean,corrected,1,2026-10-18 7,1.1313708498984762,2
 gak,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
@@ -96914,12 +96914,12 @@ hav,nav,corrected,0.4,2026-10-18 7,0.8,3
 jak,jai,corrected,0.4,2026-10-18 7,2,1
 kaj,kay,corrected,0.5656854249492381,2026-10-18 7,NA,1
 kam,iam,corrected,0.4,2026-10-18 7,0.894427190999916,3
-laa,laja,corrected,1,2026-10-18 7,1,2
+laa,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 rav,nav,corrected,1.1313708498984762,2026-10-18 7,NA,1
 taf,NA,rejected,1.264911064067352,2026-10-18 7,2,0
 xa,sa,corrected,0.4,2026-10-18 7,NA,1
 xad,NA,rejected,NA,2026-10-18 7,NA,0
-za,zz,corrected,0.4,2026-10-18 7,0.5,5
+za,NA,rejected (ambiguous),0.4,2026-10-18 7,0.5,5
 zal,NA,rejected,2,2026-10-18 7,NA,0
 zao,NA,rejected,1.788854381999832,2026-10-18 7,2,0
 nok,nko,corrected,0.5,2026-10-18 7,1.2000000000000002,1
@@ -96961,7 +96961,7 @@ nvu,NA,rejected,NA,2026-10-18 7,NA,0
 neh,NA,rejected,NA,2026-10-18 7,NA,0
 nez,neza,corrected,1,2026-10-18 7,NA,1
 ngw,NA,rejected,NA,2026-10-18 7,NA,0
-nou,not,corrected,0.8,2026-10-18 7,0.894427190999916,2
+nou,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 nue,gue,corrected,0.5656854249492381,2026-10-18 7,NA,1
 nxn,NA,rejected,NA,2026-10-18 7,NA,0
 nbb,NA,rejected,NA,2026-10-18 7,NA,0
@@ -96972,7 +96972,7 @@ n o,k o,corrected,0.894427190999916,2026-10-18 7,2,1
 n9,NA,rejected,2,2026-10-18 7,2,0
 nb4,NA,rejected,NA,2026-10-18 7,NA,0
 nee,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
-nig,mig,corrected,0.4,2026-10-18 7,0.4,2
+nig,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
 niv,NA,rejected,2,2026-10-18 7,NA,0
 nol,NA,rejected,1.6,2026-10-18 7,1.6492422502470643,0
 nwo,NA,rejected,2,2026-10-18 7,NA,0
@@ -97185,7 +97185,7 @@ d fi,NA,rejected,NA,2026-10-18 7,NA,0
 topi,NA,rejected,2,2026-10-18 7,NA,0
 taim,taiu,corrected,0.8,2026-10-18 7,1.264911064067352,1
 twip,NA,rejected,NA,2026-10-18 7,NA,0
-oti,otp,corrected,0.8,2026-10-18 7,0.894427190999916,2
+oti,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 tobi,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
 tori,toxi,corrected,1.1313708498984762,2026-10-18 7,NA,1
 tiki,NA,rejected,NA,2026-10-18 7,NA,0
@@ -97235,7 +97235,7 @@ tdai,NA,rejected,NA,2026-10-18 7,NA,0
 tiib,NA,rejected,NA,2026-10-18 7,NA,0
 tik,tyk,corrected,0.8,2026-10-18 7,1,3
 trik,trim,corrected,0.5656854249492381,2026-10-18 7,NA,1
-tril,bril,corrected,0.8,2026-10-18 7,0.894427190999916,2
+tril,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 tris,NA,rejected,2,2026-10-18 7,NA,0
 it e,NA,rejected,NA,2026-10-18 7,NA,0
 to r,NA,rejected,NA,2026-10-18 7,NA,0
@@ -97276,7 +97276,7 @@ iki,oki,corrected,0.4,2026-10-18 7,2,1
 evi,avi,corrected,0.894427190999916,2026-10-18 7,1,2
 gci,NA,rejected,NA,2026-10-18 7,NA,0
 mni,NA,rejected,NA,2026-10-18 7,NA,0
-oni,ovi,corrected,0.8,2026-10-18 7,0.894427190999916,2
+oni,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 moi,NA,rejected,2,2026-10-18 7,NA,0
 cci,NA,rejected,NA,2026-10-18 7,NA,0
 aci,avi,corrected,0.4,2026-10-18 7,0.894427190999916,2
@@ -97288,7 +97288,7 @@ kui,kum,corrected,0.894427190999916,2026-10-18 7,2,1
 sui,suzi,corrected,1,2026-10-18 7,NA,1
 udi,NA,rejected,NA,2026-10-18 7,NA,0
 uxi,NA,rejected,NA,2026-10-18 7,NA,0
-isi,ksi,corrected,0.4,2026-10-18 7,0.4,3
+isi,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 ici,izi,corrected,0.8,2026-10-18 7,NA,1
 lbi,NA,rejected,NA,2026-10-18 7,NA,0
 yui,yumi,corrected,1,2026-10-18 7,NA,1
@@ -97385,7 +97385,7 @@ tog,nog,corrected,0.894427190999916,2026-10-18 7,NA,1
 tpf,tif,corrected,0.8,2026-10-18 7,NA,1
 tec,NA,rejected,NA,2026-10-18 7,NA,0
 tod,tkd,corrected,0.5656854249492381,2026-10-18 7,NA,1
-tyg,tyga,corrected,1,2026-10-18 7,1,2
+tyg,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 teg,ceg,corrected,1.1313708498984762,2026-10-18 7,NA,1
 tek,tk,corrected,1,2026-10-18 7,1.2000000000000002,1
 tpo,NA,rejected,2,2026-10-18 7,NA,0
@@ -97407,7 +97407,7 @@ tqg,NA,rejected,NA,2026-10-18 7,NA,0
 tko,nko,corrected,0.894427190999916,2026-10-18 7,1,2
 trt,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 t9,tk,corrected,0.894427190999916,2026-10-18 7,1.788854381999832,1
-tnk,tyk,corrected,0.8,2026-10-18 7,0.8,4
+tnk,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,4
 tpk,tk,corrected,1,2026-10-18 7,1.6,1
 ttp,NA,rejected,1.6,2026-10-18 7,NA,0
 t78,NA,rejected,NA,2026-10-18 7,NA,0
@@ -97416,7 +97416,7 @@ tto,teto,corrected,1,2026-10-18 7,1.6492422502470643,1
 txc,NA,rejected,NA,2026-10-18 7,NA,0
 ty1,NA,rejected,2,2026-10-18 7,NA,0
 tln,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
-tro,ero,corrected,0.8,2026-10-18 7,0.8,3
+tro,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,3
 tyl,tyk,corrected,0.4,2026-10-18 7,1,2
 twe,NA,rejected,NA,2026-10-18 7,NA,0
 toa,tao,corrected,0.5,2026-10-18 7,NA,1
@@ -97431,12 +97431,12 @@ tvn,NA,rejected,NA,2026-10-18 7,NA,0
 tou,NA,rejected,NA,2026-10-18 7,NA,0
 t10,b10,corrected,0.8,2026-10-18 7,1.264911064067352,1
 tdb,db,corrected,1,2026-10-18 7,NA,1
-ttg,dtg,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+ttg,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 tty,NA,rejected,NA,2026-10-18 7,NA,0
 trf,NA,rejected,1.6,2026-10-18 7,NA,0
 tka,tkd,corrected,0.8,2026-10-18 7,1,2
 t4,NA,rejected,1.788854381999832,2026-10-18 7,NA,0
-tuf,guf,corrected,0.4,2026-10-18 7,0.4,2
+tuf,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
 tuu,tutu,corrected,1,2026-10-18 7,NA,1
 t42,NA,rejected,NA,2026-10-18 7,NA,0
 t5,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
@@ -97509,7 +97509,7 @@ hga,NA,rejected,NA,2026-10-18 7,NA,0
 buga,NA,rejected,1.2000000000000002,2026-10-18 7,1.264911064067352,0
 moga,NA,rejected,NA,2026-10-18 7,NA,0
 pega,peja,corrected,0.8,2026-10-18 7,2,1
-rega,vega,corrected,0.8,2026-10-18 7,0.894427190999916,2
+rega,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 fuga,suga,corrected,0.8,2026-10-18 7,NA,1
 jiga,NA,rejected,NA,2026-10-18 7,NA,0
 18ga,NA,rejected,NA,2026-10-18 7,NA,0
@@ -97556,7 +97556,7 @@ fyg,fye,corrected,0.894427190999916,2026-10-18 7,1,3
 taka,tana,corrected,0.894427190999916,2026-10-18 7,1,2
 tala,NA,rejected,1.264911064067352,2026-10-18 7,1.264911064067352,0
 taza,naza,corrected,0.894427190999916,2026-10-18 7,1.264911064067352,1
-tuka,buka,corrected,0.8,2026-10-18 7,0.894427190999916,2
+tuka,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 tima,timal,corrected,1,2026-10-18 7,NA,1
 tuva,tuna,corrected,0.8,2026-10-18 7,NA,1
 tama,tana,corrected,0.4,2026-10-18 7,1.1313708498984762,2
@@ -97578,7 +97578,7 @@ tuta,tuna,corrected,0.894427190999916,2026-10-18 7,2,1
 tiba,biba,corrected,0.8,2026-10-18 7,NA,1
 tifa,tif,corrected,1,2026-10-18 7,NA,1
 toma,NA,rejected,NA,2026-10-18 7,NA,0
-taua,tata,corrected,0.8,2026-10-18 7,0.894427190999916,2
+taua,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 tena,tana,corrected,0.894427190999916,2026-10-18 7,1.6,1
 teta,tata,corrected,0.894427190999916,2026-10-18 7,2,1
 tota,rota,corrected,0.4,2026-10-18 7,2,1
@@ -97956,7 +97956,7 @@ ainee,NA,rejected,NA,2026-10-18 7,NA,0
 daine,NA,rejected,NA,2026-10-18 7,NA,0
 faine,NA,rejected,NA,2026-10-18 7,NA,0
 raine,NA,rejected,NA,2026-10-18 7,NA,0
-saine,sain,corrected,1,2026-10-18 7,1,3
+saine,NA,rejected (ambiguous),1,2026-10-18 7,1,3
 aliane,allame,corrected,0.9656854249492381,2026-10-18 7,1.8,1
 rajine,NA,rejected,2.064911064067352,2026-10-18 7,2.5313708498984764,0
 ramune,NA,rejected,2.529822128134704,2026-10-18 7,2.5313708498984764,0
@@ -98050,7 +98050,7 @@ adire,NA,rejected,NA,2026-10-18 7,NA,0
 aire,NA,rejected,NA,2026-10-18 7,NA,0
 alife,NA,rejected,NA,2026-10-18 7,NA,0
 apice,NA,rejected,NA,2026-10-18 7,NA,0
-adie,adje,corrected,0.5656854249492381,2026-10-18 7,0.5656854249492381,2
+adie,NA,rejected (ambiguous),0.5656854249492381,2026-10-18 7,0.5656854249492381,2
 atiye,NA,rejected,NA,2026-10-18 7,NA,0
 aise,NA,rejected,NA,2026-10-18 7,NA,0
 aime,NA,rejected,2,2026-10-18 7,NA,0
@@ -98063,8 +98063,8 @@ azide,NA,rejected,NA,2026-10-18 7,NA,0
 alie,NA,rejected,2,2026-10-18 7,NA,0
 arien,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 ainu,NA,rejected,NA,2026-10-18 7,NA,0
-arin,ari,corrected,1,2026-10-18 7,1,2
-avin,avi,corrected,1,2026-10-18 7,1,2
+arin,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+avin,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 akino,kino,corrected,1,2026-10-18 7,NA,1
 ahing,NA,rejected,NA,2026-10-18 7,NA,0
 adina,NA,rejected,NA,2026-10-18 7,NA,0
@@ -98184,9 +98184,9 @@ yono,NA,rejected,NA,2026-10-18 7,NA,0
 puno,NA,rejected,NA,2026-10-18 7,NA,0
 seno,deno,corrected,0.4,2026-10-18 7,0.894427190999916,4
 fano,dano,corrected,0.4,2026-10-18 7,0.5656854249492381,2
-jano,jani,corrected,0.4,2026-10-18 7,0.4,2
+jano,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
 lino,kino,corrected,0.4,2026-10-18 7,0.894427190999916,2
-ino,kino,corrected,1,2026-10-18 7,1,2
+ino,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 8uno,NA,rejected,NA,2026-10-18 7,NA,0
 mano,kano,corrected,0.5656854249492381,2026-10-18 7,1,2
 srno,NA,rejected,NA,2026-10-18 7,NA,0
@@ -98197,7 +98197,7 @@ fino,NA,rejected,1.264911064067352,2026-10-18 7,1.6,0
 neno,eno,corrected,1,2026-10-18 7,1.264911064067352,1
 weno,deno,corrected,0.5656854249492381,2026-10-18 7,1,2
 syno,NA,rejected,NA,2026-10-18 7,NA,0
-nino,mino,corrected,0.4,2026-10-18 7,0.4,5
+nino,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,5
 nono,NA,rejected,NA,2026-10-18 7,NA,0
 onno,NA,rejected,NA,2026-10-18 7,NA,0
 meno,eno,corrected,1,2026-10-18 7,1.1313708498984762,2
@@ -98209,10 +98209,10 @@ chno,cho,corrected,1,2026-10-18 7,2,1
 obon,oboy,corrected,0.8,2026-10-18 7,NA,1
 buro,boro,corrected,0.8,2026-10-18 7,1,2
 boto,boro,corrected,0.4,2026-10-18 7,0.8,2
-obo,bobo,corrected,1,2026-10-18 7,1,2
+obo,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 bero,mero,corrected,0.8,2026-10-18 7,1,3
 bloo,NA,rejected,NA,2026-10-18 7,NA,0
-beto,teto,corrected,0.8,2026-10-18 7,0.894427190999916,5
+beto,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,5
 belo,gelo,corrected,0.4,2026-10-18 7,0.8,3
 obao,NA,rejected,NA,2026-10-18 7,NA,0
 bolo,volo,corrected,0.4,2026-10-18 7,1.264911064067352,1
@@ -98240,13 +98240,13 @@ cbo,cho,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
 bwo,beo,corrected,0.4,2026-10-18 7,NA,1
 bonk,monk,corrected,0.8,2026-10-18 7,NA,1
 bako,NA,rejected,2,2026-10-18 7,NA,0
-ebo,ego,corrected,0.4,2026-10-18 7,0.4,6
+ebo,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,6
 biko,NA,rejected,NA,2026-10-18 7,NA,0
 brco,NA,rejected,NA,2026-10-18 7,NA,0
 broo,boro,corrected,0.5,2026-10-18 7,NA,1
 bulo,NA,rejected,NA,2026-10-18 7,NA,0
 oblo,NA,rejected,NA,2026-10-18 7,NA,0
-bina,biba,corrected,0.4,2026-10-18 7,0.4,4
+bina,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,4
 bung,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 bink,tink,corrected,0.8,2026-10-18 7,1,3
 bunt,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
@@ -98366,7 +98366,7 @@ alok,NA,rejected,NA,2026-10-18 7,NA,0
 lokd,loka,corrected,0.8,2026-10-18 7,NA,1
 cloke,NA,rejected,NA,2026-10-18 7,NA,0
 sloka,loka,corrected,1,2026-10-18 7,NA,1
-lok,loka,corrected,1,2026-10-18 7,1,2
+lok,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 olok,look,corrected,0.5,2026-10-18 7,2,1
 bokh,NA,rejected,2,2026-10-18 7,NA,0
 boku,NA,rejected,NA,2026-10-18 7,NA,0
@@ -98468,7 +98468,7 @@ boyey,NA,rejected,NA,2026-10-18 7,NA,0
 bobek,NA,rejected,NA,2026-10-18 7,NA,0
 stef,NA,rejected,NA,2026-10-18 7,NA,0
 gef,hef,corrected,0.4,2026-10-18 7,1.6,1
-ef,efo,corrected,1,2026-10-18 7,1,2
+ef,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 kief,NA,rejected,NA,2026-10-18 7,NA,0
 alef,alec,corrected,0.5656854249492381,2026-10-18 7,NA,1
 elef,NA,rejected,NA,2026-10-18 7,NA,0
@@ -98517,7 +98517,7 @@ roeg,NA,rejected,NA,2026-10-18 7,NA,0
 roen,ren,corrected,1,2026-10-18 7,1.4422205101855958,1
 goep,NA,rejected,NA,2026-10-18 7,NA,0
 toee,NA,rejected,NA,2026-10-18 7,NA,0
-biff,diff,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+biff,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 blf,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 bccf,NA,rejected,NA,2026-10-18 7,NA,0
 bgsf,NA,rejected,NA,2026-10-18 7,NA,0
@@ -99167,7 +99167,7 @@ pakul,paul,corrected,1,2026-10-18 7,NA,1
 vakil,NA,rejected,NA,2026-10-18 7,NA,0
 zakul,NA,rejected,NA,2026-10-18 7,NA,0
 haka,aka,corrected,1,2026-10-18 7,1.6492422502470643,1
-akan,aka,corrected,1,2026-10-18 7,1,2
+akan,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 makah,NA,rejected,NA,2026-10-18 7,NA,0
 waka,aka,corrected,1,2026-10-18 7,NA,1
 sakar,NA,rejected,NA,2026-10-18 7,NA,0
@@ -99311,7 +99311,7 @@ cayton,camron,corrected,1.294427190999916,2026-10-18 7,2.8,1
 cahoon,NA,rejected,1.460112615949154,2026-10-18 7,1.460112615949154,0
 carin,NA,rejected,2,2026-10-18 7,NA,0
 cagro,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
-caro,cro,corrected,1,2026-10-18 7,1,3
+caro,NA,rejected (ambiguous),1,2026-10-18 7,1,3
 cambot,calboy,corrected,1.294427190999916,2026-10-18 7,1.788854381999832,1
 camgo,NA,rejected,NA,2026-10-18 7,NA,0
 camloo,NA,rejected,2.2422205101855956,2026-10-18 7,2.6593382550672677,0
@@ -99414,7 +99414,7 @@ cezve,NA,rejected,NA,2026-10-18 7,NA,0
 cebz,NA,rejected,NA,2026-10-18 7,NA,0
 clezo,NA,rejected,NA,2026-10-18 7,NA,0
 baza,naza,corrected,0.4,2026-10-18 7,1.264911064067352,1
-aza,naza,corrected,1,2026-10-18 7,1,4
+aza,NA,rejected (ambiguous),1,2026-10-18 7,1,4
 onza,NA,rejected,NA,2026-10-18 7,NA,0
 zeia,NA,rejected,NA,2026-10-18 7,NA,0
 raza,rasa,corrected,0.5656854249492381,2026-10-18 7,1.1313708498984762,2
@@ -99530,7 +99530,7 @@ celo,gelo,corrected,0.894427190999916,2026-10-18 7,2,1
 ceng,feng,corrected,0.5656854249492381,2026-10-18 7,1,2
 cec,ceg,corrected,0.894427190999916,2026-10-18 7,NA,1
 cere,ceren,corrected,1,2026-10-18 7,NA,1
-cero,cro,corrected,1,2026-10-18 7,1,2
+cero,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 cevi,NA,rejected,2,2026-10-18 7,NA,0
 cel,cl,corrected,1,2026-10-18 7,1.6,1
 cep,NA,rejected,2,2026-10-18 7,NA,0
@@ -99545,12 +99545,12 @@ chaniya,NA,rejected,1.8,2026-10-18 7,2.2,0
 chania,chahid,corrected,1.2000000000000002,2026-10-18 7,2,1
 chey,che,corrected,1,2026-10-18 7,NA,1
 chue,che,corrected,1,2026-10-18 7,NA,1
-cheo,che,corrected,1,2026-10-18 7,1,2
+cheo,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 chek,che,corrected,1,2026-10-18 7,NA,1
 ghe,ghr,corrected,0.4,2026-10-18 7,0.5656854249492381,3
 cpe,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 cce,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
-cge,che,corrected,0.4,2026-10-18 7,0.5,3
+cge,NA,rejected (ambiguous),0.4,2026-10-18 7,0.5,3
 chb,che,corrected,1.1313708498984762,2026-10-18 7,1.788854381999832,1
 miche,NA,rejected,NA,2026-10-18 7,NA,0
 moche,NA,rejected,NA,2026-10-18 7,NA,0
@@ -99718,7 +99718,7 @@ exe,eve,corrected,0.8,2026-10-18 7,1.264911064067352,1
 jie,jid,corrected,0.4,2026-10-18 7,0.894427190999916,3
 ile,NA,rejected,NA,2026-10-18 7,NA,0
 jne,jme,corrected,0.4,2026-10-18 7,1,2
-jee,6ee,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,5
+jee,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,5
 rie,rei,corrected,0.5,2026-10-18 7,1.4422205101855958,1
 ise,iss,corrected,0.5656854249492381,2026-10-18 7,2,1
 kee,keke,corrected,1,2026-10-18 7,1.1313708498984762,2
@@ -99753,7 +99753,7 @@ ohm,NA,rejected,NA,2026-10-18 7,NA,0
 mhm,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 oho,NA,rejected,2,2026-10-18 7,NA,0
 sho,cho,corrected,0.5656854249492381,2026-10-18 7,NA,1
-gho,cho,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+gho,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 ahc,NA,rejected,NA,2026-10-18 7,NA,0
 hcl,cl,corrected,1,2026-10-18 7,NA,1
 ahr,ar,corrected,1,2026-10-18 7,1.6,1
@@ -99762,7 +99762,7 @@ rhr,ghr,corrected,0.5656854249492381,2026-10-18 7,NA,1
 hhr,ghr,corrected,0.4,2026-10-18 7,NA,1
 hy,fy,corrected,0.8,2026-10-18 7,NA,1
 shb,sfb,corrected,0.8,2026-10-18 7,NA,1
-gh,g,corrected,1,2026-10-18 7,1,2
+gh,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 uhn,NA,rejected,NA,2026-10-18 7,NA,0
 rhu,NA,rejected,NA,2026-10-18 7,NA,0
 khr,NA,rejected,1.2000000000000002,2026-10-18 7,1.264911064067352,0
@@ -99786,7 +99786,7 @@ ctt,NA,rejected,NA,2026-10-18 7,NA,0
 cob,coby,corrected,1,2026-10-18 7,NA,1
 cct,NA,rejected,NA,2026-10-18 7,NA,0
 cnt,NA,rejected,NA,2026-10-18 7,NA,0
-csl,cl,corrected,1,2026-10-18 7,1,2
+csl,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 cst,NA,rejected,NA,2026-10-18 7,NA,0
 ctm,NA,rejected,NA,2026-10-18 7,NA,0
 cnm,NA,rejected,NA,2026-10-18 7,NA,0
@@ -99801,7 +99801,7 @@ crp,cro,corrected,0.4,2026-10-18 7,NA,1
 cdb,db,corrected,1,2026-10-18 7,NA,1
 cid,sid,corrected,0.5656854249492381,2026-10-18 7,1.6492422502470643,1
 cil,cl,corrected,1,2026-10-18 7,NA,1
-cjr,cj,corrected,1,2026-10-18 7,1,2
+cjr,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 cnc,NA,rejected,NA,2026-10-18 7,NA,0
 cuk,cmk,corrected,0.8,2026-10-18 7,NA,1
 cpl,cl,corrected,1,2026-10-18 7,NA,1
@@ -100006,14 +100006,14 @@ kgj,NA,rejected,NA,2026-10-18 7,NA,0
 voj,NA,rejected,NA,2026-10-18 7,NA,0
 oja,NA,rejected,NA,2026-10-18 7,NA,0
 j7,k7,corrected,0.4,2026-10-18 7,0.894427190999916,2
-jv,jr,corrected,0.8,2026-10-18 7,0.894427190999916,6
+jv,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,6
 sja,sa,corrected,1,2026-10-18 7,1.6492422502470643,1
 iij,NA,rejected,NA,2026-10-18 7,NA,0
 jq,je,corrected,0.8,2026-10-18 7,1.2000000000000002,1
 ijn,NA,rejected,2,2026-10-18 7,NA,0
 j4,jr,corrected,0.4,2026-10-18 7,0.5656854249492381,3
 oca,NA,rejected,NA,2026-10-18 7,NA,0
-ico,zico,corrected,1,2026-10-18 7,1,2
+ico,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 mcg,NA,rejected,2,2026-10-18 7,NA,0
 vcr,NA,rejected,NA,2026-10-18 7,NA,0
 mcm,NA,rejected,NA,2026-10-18 7,NA,0
@@ -100029,7 +100029,7 @@ wcf,NA,rejected,NA,2026-10-18 7,NA,0
 ecg,ceg,corrected,0.5,2026-10-18 7,NA,1
 ocu,oscu,corrected,1,2026-10-18 7,NA,1
 oc1,NA,rejected,NA,2026-10-18 7,NA,0
-oco,coco,corrected,1,2026-10-18 7,1,2
+oco,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 wcw,NA,rejected,NA,2026-10-18 7,NA,0
 ycz,yc,corrected,1,2026-10-18 7,NA,1
 kcn,NA,rejected,1.264911064067352,2026-10-18 7,2,0
@@ -100051,7 +100051,7 @@ v3,d3,corrected,0.5656854249492381,2026-10-18 7,1,2
 v4,v,corrected,1,2026-10-18 7,NA,1
 yy,yt,corrected,0.4,2026-10-18 7,0.5656854249492381,3
 48,NA,rejected,2,2026-10-18 7,NA,0
-kt,jt,corrected,0.4,2026-10-18 7,0.5,5
+kt,NA,rejected (ambiguous),0.4,2026-10-18 7,0.5,5
 u9,NA,rejected,2,2026-10-18 7,NA,0
 bq,NA,rejected,2,2026-10-18 7,2,0
 qv,v,corrected,1,2026-10-18 7,NA,1
@@ -100061,7 +100061,7 @@ uu,NA,rejected,NA,2026-10-18 7,NA,0
 90,NA,rejected,NA,2026-10-18 7,NA,0
 e1,41,corrected,0.5656854249492381,2026-10-18 7,2,1
 fd,3d,corrected,0.894427190999916,2026-10-18 7,1.264911064067352,1
-gd,g,corrected,1,2026-10-18 7,1,2
+gd,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 kp,NA,rejected,1.264911064067352,2026-10-18 7,1.4422205101855958,0
 q1,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 q8,NA,rejected,NA,2026-10-18 7,NA,0
@@ -100069,7 +100069,7 @@ s7,s,corrected,1,2026-10-18 7,1.1313708498984762,1
 kk,km,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,3
 yb,yg,corrected,0.4,2026-10-18 7,0.8,5
 ud,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
-gn,g,corrected,1,2026-10-18 7,1,2
+gn,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 rw,r2,corrected,0.4,2026-10-18 7,2,1
 99,NA,rejected,2,2026-10-18 7,NA,0
 oy,NA,rejected,2,2026-10-18 7,NA,0
@@ -100079,7 +100079,7 @@ zk,z9,corrected,0.894427190999916,2026-10-18 7,1,2
 oq,NA,rejected,NA,2026-10-18 7,NA,0
 p1,NA,rejected,1.2000000000000002,2026-10-18 7,1.4422205101855958,0
 vq,v,corrected,1,2026-10-18 7,NA,1
-vz,v,corrected,1,2026-10-18 7,1,2
+vz,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 w7,NA,rejected,2,2026-10-18 7,NA,0
 xr,sr,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 gq,g,corrected,1,2026-10-18 7,NA,1
@@ -100090,7 +100090,7 @@ zo,z9,corrected,0.4,2026-10-18 7,1.1313708498984762,1
 k3,NA,rejected,1.4422205101855958,2026-10-18 7,1.6,0
 zu,z9,corrected,0.894427190999916,2026-10-18 7,2,1
 16,NA,rejected,NA,2026-10-18 7,NA,0
-21,23,corrected,0.8,2026-10-18 7,0.8,2
+21,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,2
 24,23,corrected,0.4,2026-10-18 7,1.788854381999832,1
 28,2k,corrected,0.8,2026-10-18 7,2,1
 33,23,corrected,0.4,2026-10-18 7,0.8,3
@@ -100099,14 +100099,14 @@ zu,z9,corrected,0.894427190999916,2026-10-18 7,2,1
 77,k7,corrected,0.894427190999916,2026-10-18 7,NA,1
 p2,NA,rejected,1.264911064067352,2026-10-18 7,1.264911064067352,0
 x1,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
-yk,tk,corrected,0.4,2026-10-18 7,0.4,6
+yk,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,6
 19,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
 29,2k,corrected,0.894427190999916,2026-10-18 7,1.264911064067352,1
 11,113,corrected,1,2026-10-18 7,1.2000000000000002,1
 17,NA,rejected,2,2026-10-18 7,NA,0
 b6,NA,rejected,1.1313708498984762,2026-10-18 7,1.264911064067352,0
-e2,r2,corrected,0.4,2026-10-18 7,0.4,2
-ov,ovi,corrected,1,2026-10-18 7,1,2
+e2,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
+ov,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 r6,NA,rejected,1.1313708498984762,2026-10-18 7,1.264911064067352,0
 r7,rk,corrected,0.894427190999916,2026-10-18 7,1.2000000000000002,1
 xt,NA,rejected,1.788854381999832,2026-10-18 7,2,0
@@ -100145,7 +100145,7 @@ apl,NA,rejected,2,2026-10-18 7,NA,0
 olm,NA,rejected,NA,2026-10-18 7,NA,0
 3lw,NA,rejected,NA,2026-10-18 7,NA,0
 gol,NA,rejected,NA,2026-10-18 7,NA,0
-wyl,wylo,corrected,1,2026-10-18 7,1,2
+wyl,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 slb,slf,corrected,0.5656854249492381,2026-10-18 7,1,2
 ply,plk,corrected,0.894427190999916,2026-10-18 7,2,1
 ulu,NA,rejected,NA,2026-10-18 7,NA,0
@@ -100157,7 +100157,7 @@ gul,jul,corrected,0.8,2026-10-18 7,2,1
 aql,adl,corrected,0.894427190999916,2026-10-18 7,NA,1
 etl,NA,rejected,NA,2026-10-18 7,NA,0
 fl1,NA,rejected,NA,2026-10-18 7,NA,0
-glo,gio,corrected,0.5656854249492381,2026-10-18 7,0.5656854249492381,3
+glo,NA,rejected (ambiguous),0.5656854249492381,2026-10-18 7,0.5656854249492381,3
 xln,NA,rejected,2,2026-10-18 7,NA,0
 alu,NA,rejected,NA,2026-10-18 7,NA,0
 kol,kolo,corrected,1,2026-10-18 7,NA,1
@@ -100169,7 +100169,7 @@ alr,ar,corrected,1,2026-10-18 7,NA,1
 elu,NA,rejected,NA,2026-10-18 7,NA,0
 bfl,NA,rejected,NA,2026-10-18 7,NA,0
 jlc,NA,rejected,2,2026-10-18 7,NA,0
-klo,kleo,corrected,1,2026-10-18 7,1,2
+klo,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 mlc,NA,rejected,NA,2026-10-18 7,NA,0
 mol,NA,rejected,1.788854381999832,2026-10-18 7,2,0
 oll,NA,rejected,NA,2026-10-18 7,NA,0
@@ -100179,7 +100179,7 @@ spl,sl,corrected,1,2026-10-18 7,NA,1
 ssl,sl,corrected,1,2026-10-18 7,NA,1
 xlb,NA,rejected,NA,2026-10-18 7,NA,0
 ily,illy,corrected,1,2026-10-18 7,NA,1
-slo,sl,corrected,1,2026-10-18 7,1,2
+slo,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 bpl,NA,rejected,NA,2026-10-18 7,NA,0
 gpl,NA,rejected,NA,2026-10-18 7,NA,0
 klh,kln,corrected,0.4,2026-10-18 7,NA,1
@@ -100199,7 +100199,7 @@ zel,zell,corrected,1,2026-10-18 7,2,1
 ful,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
 iwl,NA,rejected,NA,2026-10-18 7,NA,0
 uly,NA,rejected,NA,2026-10-18 7,NA,0
-olo,kolo,corrected,1,2026-10-18 7,1,2
+olo,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 ula,ucla,corrected,1,2026-10-18 7,NA,1
 kel,NA,rejected,NA,2026-10-18 7,NA,0
 klp,NA,rejected,1.788854381999832,2026-10-18 7,NA,0
@@ -100306,7 +100306,7 @@ noyz,NA,rejected,NA,2026-10-18 7,NA,0
 koze,kode,corrected,0.894427190999916,2026-10-18 7,2,1
 lonz,NA,rejected,NA,2026-10-18 7,NA,0
 lopz,NA,rejected,NA,2026-10-18 7,NA,0
-ozz,cozz,corrected,1,2026-10-18 7,1,2
+ozz,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 rooz,booz,corrected,0.894427190999916,2026-10-18 7,NA,1
 cott,sott,corrected,0.5656854249492381,2026-10-18 7,NA,1
 coub,NA,rejected,2,2026-10-18 7,NA,0
@@ -100315,7 +100315,7 @@ cour,NA,rejected,2,2026-10-18 7,NA,0
 cori,NA,rejected,NA,2026-10-18 7,NA,0
 coti,NA,rejected,NA,2026-10-18 7,NA,0
 codi,NA,rejected,NA,2026-10-18 7,NA,0
-coro,boro,corrected,0.8,2026-10-18 7,0.894427190999916,3
+coro,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,3
 cony,coby,corrected,0.4,2026-10-18 7,NA,1
 coax,NA,rejected,NA,2026-10-18 7,NA,0
 cort,NA,rejected,NA,2026-10-18 7,NA,0
@@ -100483,9 +100483,9 @@ corrsk,NA,rejected,2.23059648901659,2026-10-18 7,2.8944271909999157,0
 corpo,NA,rejected,NA,2026-10-18 7,NA,0
 croy,cro,corrected,1,2026-10-18 7,NA,1
 ciro,civo,corrected,0.8,2026-10-18 7,1,3
-cryo,cro,corrected,1,2026-10-18 7,1,2
+cryo,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 iro,uro,corrected,0.4,2026-10-18 7,1,2
-kro,krk,corrected,0.5656854249492381,2026-10-18 7,0.5656854249492381,3
+kro,NA,rejected (ambiguous),0.5656854249492381,2026-10-18 7,0.5656854249492381,3
 oro,uro,corrected,0.8,2026-10-18 7,1,3
 aro,ari,corrected,0.4,2026-10-18 7,0.894427190999916,5
 cupro,NA,rejected,NA,2026-10-18 7,NA,0
@@ -100543,7 +100543,7 @@ krio,NA,rejected,NA,2026-10-18 7,NA,0
 aros,NA,rejected,2,2026-10-18 7,NA,0
 haro,yaro,corrected,0.4,2026-10-18 7,NA,1
 siro,sido,corrected,0.5656854249492381,2026-10-18 7,1.6492422502470643,1
-jero,mero,corrected,0.4,2026-10-18 7,0.4,3
+jero,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 goro,boro,corrected,0.4,2026-10-18 7,1.6492422502470643,1
 hiro,niro,corrected,0.4,2026-10-18 7,NA,1
 proa,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
@@ -100555,7 +100555,7 @@ froe,NA,rejected,NA,2026-10-18 7,NA,0
 ordo,NA,rejected,NA,2026-10-18 7,NA,0
 kroj,NA,rejected,NA,2026-10-18 7,NA,0
 vero,ero,corrected,1,2026-10-18 7,1.2000000000000002,1
-ergo,ego,corrected,1,2026-10-18 7,1,2
+ergo,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 arao,NA,rejected,1.788854381999832,2026-10-18 7,NA,0
 gero,mero,corrected,0.894427190999916,2026-10-18 7,1,4
 etro,ero,corrected,1,2026-10-18 7,NA,1
@@ -100570,7 +100570,7 @@ myro,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
 ziro,zico,corrected,0.894427190999916,2026-10-18 7,2,1
 garo,yaro,corrected,0.5656854249492381,2026-10-18 7,1.4422205101855958,1
 orok,NA,rejected,NA,2026-10-18 7,NA,0
-karo,kero,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,4
+karo,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,4
 atro,astro,corrected,1,2026-10-18 7,NA,1
 armo,aymo,corrected,0.8,2026-10-18 7,1,2
 loro,loco,corrected,0.894427190999916,2026-10-18 7,1.6492422502470643,1
@@ -100594,10 +100594,10 @@ krop,NA,rejected,NA,2026-10-18 7,NA,0
 paro,NA,rejected,1.6,2026-10-18 7,NA,0
 proz,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 roo,woo,corrected,0.8,2026-10-18 7,1.2000000000000002,1
-kiro,kiyo,corrected,0.8,2026-10-18 7,0.894427190999916,3
-maro,mero,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,3
+kiro,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,3
+maro,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,3
 roh,NA,rejected,NA,2026-10-18 7,NA,0
-reo,rei,corrected,0.4,2026-10-18 7,0.5,5
+reo,NA,rejected (ambiguous),0.4,2026-10-18 7,0.5,5
 raro,yaro,corrected,0.8,2026-10-18 7,NA,1
 joro,boro,corrected,0.894427190999916,2026-10-18 7,1.4422205101855958,1
 oreo,NA,rejected,NA,2026-10-18 7,NA,0
@@ -100626,7 +100626,7 @@ brom,NA,rejected,NA,2026-10-18 7,NA,0
 drov,NA,rejected,NA,2026-10-18 7,NA,0
 droz,NA,rejected,NA,2026-10-18 7,NA,0
 ejro,ero,corrected,1,2026-10-18 7,NA,1
-foro,ofro,corrected,0.5,2026-10-18 7,0.5656854249492381,2
+foro,NA,rejected (ambiguous),0.5,2026-10-18 7,0.5656854249492381,2
 fror,NA,rejected,NA,2026-10-18 7,NA,0
 groj,NA,rejected,NA,2026-10-18 7,NA,0
 gron,gson,corrected,0.894427190999916,2026-10-18 7,NA,1
@@ -100661,7 +100661,7 @@ ciao,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 cuko,NA,rejected,NA,2026-10-18 7,NA,0
 ecco,NA,rejected,2,2026-10-18 7,NA,0
 acto,NA,rejected,NA,2026-10-18 7,NA,0
-cido,sido,corrected,0.5656854249492381,2026-10-18 7,0.5656854249492381,2
+cido,NA,rejected (ambiguous),0.5656854249492381,2026-10-18 7,0.5656854249492381,2
 ecto,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 c co,NA,rejected,2,2026-10-18 7,NA,0
 ciso,civo,corrected,0.894427190999916,2026-10-18 7,NA,1
@@ -100723,12 +100723,12 @@ pgo,NA,rejected,2,2026-10-18 7,NA,0
 pwo,NA,rejected,NA,2026-10-18 7,NA,0
 sso,ssio,corrected,1,2026-10-18 7,NA,1
 j2o,NA,rejected,NA,2026-10-18 7,NA,0
-keo,eo,corrected,1,2026-10-18 7,1,3
+keo,NA,rejected (ambiguous),1,2026-10-18 7,1,3
 qoo,woo,corrected,0.4,2026-10-18 7,NA,1
-sio,sido,corrected,1,2026-10-18 7,1,2
+sio,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 ovo,ovi,corrected,0.4,2026-10-18 7,NA,1
 uyo,uro,corrected,0.8,2026-10-18 7,1.2000000000000002,1
-eto,ego,corrected,0.4,2026-10-18 7,0.4,8
+eto,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,8
 mor,mo3,corrected,0.5656854249492381,2026-10-18 7,NA,1
 orn,osn,corrected,0.894427190999916,2026-10-18 7,NA,1
 axo,NA,rejected,2,2026-10-18 7,NA,0
@@ -100741,19 +100741,19 @@ zor,zkr,corrected,0.5656854249492381,2026-10-18 7,NA,1
 mko,nko,corrected,0.4,2026-10-18 7,NA,1
 lio,NA,rejected,1.6,2026-10-18 7,NA,0
 9po,NA,rejected,NA,2026-10-18 7,NA,0
-eso,efo,corrected,0.8,2026-10-18 7,0.894427190999916,3
+eso,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,3
 gor,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 ivo,civo,corrected,1,2026-10-18 7,NA,1
 jor,jr,corrected,1,2026-10-18 7,NA,1
 lyo,NA,rejected,2,2026-10-18 7,NA,0
 myo,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
 oto,otp,corrected,0.4,2026-10-18 7,NA,1
-ugo,ugk,corrected,0.5656854249492381,2026-10-18 7,0.5656854249492381,2
-ara,abra,corrected,1,2026-10-18 7,1,3
+ugo,NA,rejected (ambiguous),0.5656854249492381,2026-10-18 7,0.5656854249492381,2
+ara,NA,rejected (ambiguous),1,2026-10-18 7,1,3
 erg,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 iru,NA,rejected,NA,2026-10-18 7,NA,0
 pru,NA,rejected,NA,2026-10-18 7,NA,0
-brm,rm,corrected,1,2026-10-18 7,1,2
+brm,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 zrc,NA,rejected,NA,2026-10-18 7,NA,0
 mrt,mert,corrected,1,2026-10-18 7,2,1
 uru,uro,corrected,0.8,2026-10-18 7,1,2
@@ -100764,7 +100764,7 @@ urn,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
 jrc,jcc,corrected,0.894427190999916,2026-10-18 7,1,2
 bru,NA,rejected,NA,2026-10-18 7,NA,0
 mru,NA,rejected,1.6,2026-10-18 7,NA,0
-kry,k6y,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+kry,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 rrr,NA,rejected,NA,2026-10-18 7,NA,0
 yrf,NA,rejected,NA,2026-10-18 7,NA,0
 arf,art,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,3
@@ -100772,7 +100772,7 @@ irt,NA,rejected,2,2026-10-18 7,NA,0
 hrg,hxg,corrected,1.1313708498984762,2026-10-18 7,NA,1
 erb,NA,rejected,1.788854381999832,2026-10-18 7,NA,0
 grg,gng,corrected,1.1313708498984762,2026-10-18 7,NA,1
-arb,art,corrected,0.8,2026-10-18 7,0.894427190999916,4
+arb,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,4
 gr3,NA,rejected,NA,2026-10-18 7,NA,0
 arp,ari,corrected,0.8,2026-10-18 7,1,2
 irb,NA,rejected,NA,2026-10-18 7,NA,0
@@ -100891,7 +100891,7 @@ rampo,NA,rejected,NA,2026-10-18 7,NA,0
 rambo,NA,rejected,NA,2026-10-18 7,NA,0
 zambo,NA,rejected,NA,2026-10-18 7,NA,0
 nammo,NA,rejected,NA,2026-10-18 7,NA,0
-tamo,amo,corrected,1,2026-10-18 7,1,2
+tamo,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 tamsk,NA,rejected,NA,2026-10-18 7,NA,0
 ramse,NA,rejected,NA,2026-10-18 7,NA,0
 ramsh,NA,rejected,NA,2026-10-18 7,NA,0
@@ -101080,10 +101080,10 @@ adriel,NA,rejected,1.5,2026-10-18 7,2.5,0
 barkie,NA,rejected,1.894427190999916,2026-10-18 7,2.4601126159491544,0
 dorkie,NA,rejected,2.5656854249492382,2026-10-18 7,2.8944271909999157,0
 darkiss,NA,rejected,2.2,2026-10-18 7,2.5656854249492382,0
-davie,dave,corrected,1,2026-10-18 7,1,2
+davie,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 davet,dave,corrected,1,2026-10-18 7,NA,1
 daven,dave,corrected,1,2026-10-18 7,NA,1
-vave,cave,corrected,0.4,2026-10-18 7,0.4,3
+vave,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 iave,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
 mave,made,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
 tave,fave,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,3
@@ -101118,7 +101118,7 @@ save9,NA,rejected,NA,2026-10-18 7,NA,0
 advew,NA,rejected,NA,2026-10-18 7,NA,0
 awave,NA,rejected,NA,2026-10-18 7,NA,0
 caver,cave,corrected,1,2026-10-18 7,NA,1
-cavie,avie,corrected,1,2026-10-18 7,1,2
+cavie,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 clave,cave,corrected,1,2026-10-18 7,NA,1
 eaved,NA,rejected,NA,2026-10-18 7,NA,0
 eaver,NA,rejected,NA,2026-10-18 7,NA,0
@@ -101133,7 +101133,7 @@ laved,NA,rejected,NA,2026-10-18 7,NA,0
 laver,NA,rejected,NA,2026-10-18 7,NA,0
 laves,NA,rejected,NA,2026-10-18 7,NA,0
 loave,NA,rejected,NA,2026-10-18 7,NA,0
-mavie,avie,corrected,1,2026-10-18 7,1,2
+mavie,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 naeve,NA,rejected,NA,2026-10-18 7,NA,0
 naved,NA,rejected,NA,2026-10-18 7,NA,0
 navew,NA,rejected,NA,2026-10-18 7,NA,0
@@ -101168,7 +101168,7 @@ xdate,NA,rejected,NA,2026-10-18 7,NA,0
 dauer,auer,corrected,1,2026-10-18 7,NA,1
 edale,NA,rejected,NA,2026-10-18 7,NA,0
 dajie,NA,rejected,NA,2026-10-18 7,NA,0
-adame,dame,corrected,1,2026-10-18 7,1,2
+adame,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 datec,NA,rejected,NA,2026-10-18 7,NA,0
 daces,NA,rejected,NA,2026-10-18 7,NA,0
 daled,NA,rejected,NA,2026-10-18 7,NA,0
@@ -101329,7 +101329,7 @@ diam,diams,corrected,1,2026-10-18 7,1,2
 dhar,NA,rejected,NA,2026-10-18 7,NA,0
 idau,NA,rejected,NA,2026-10-18 7,NA,0
 pda6,NA,rejected,NA,2026-10-18 7,NA,0
-adr,ar,corrected,1,2026-10-18 7,1,2
+adr,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 dung,NA,rejected,NA,2026-10-18 7,NA,0
 digi,NA,rejected,NA,2026-10-18 7,NA,0
 duhg,NA,rejected,NA,2026-10-18 7,NA,0
@@ -101352,7 +101352,7 @@ zig,NA,rejected,2,2026-10-18 7,NA,0
 gog,nog,corrected,0.5656854249492381,2026-10-18 7,1.4422205101855958,1
 aeg,ceg,corrected,0.894427190999916,2026-10-18 7,NA,1
 mwg,NA,rejected,2,2026-10-18 7,NA,0
-mog,mig,corrected,0.4,2026-10-18 7,0.4,3
+mog,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 xpg,NA,rejected,NA,2026-10-18 7,NA,0
 ltg,NA,rejected,1.264911064067352,2026-10-18 7,2,0
 mpg,mig,corrected,0.8,2026-10-18 7,NA,1
@@ -101389,14 +101389,14 @@ rdp,NA,rejected,1.788854381999832,2026-10-18 7,NA,0
 bdw,NA,rejected,NA,2026-10-18 7,NA,0
 edk,adk,corrected,0.894427190999916,2026-10-18 7,2,1
 pdv,NA,rejected,2,2026-10-18 7,NA,0
-hdn,han,corrected,0.8,2026-10-18 7,0.894427190999916,2
+hdn,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 odp,otp,corrected,0.894427190999916,2026-10-18 7,NA,1
 rdb,rdn,corrected,0.4,2026-10-18 7,1,2
 sdp,svdp,corrected,1,2026-10-18 7,1.4422205101855958,1
 sdc,NA,rejected,1.6,2026-10-18 7,NA,0
 odt,NA,rejected,NA,2026-10-18 7,NA,0
 idt,NA,rejected,1.264911064067352,2026-10-18 7,1.264911064067352,0
-odn,osn,corrected,0.4,2026-10-18 7,0.5,2
+odn,NA,rejected (ambiguous),0.4,2026-10-18 7,0.5,2
 jdb,db,corrected,1,2026-10-18 7,NA,1
 idu,idk,corrected,0.5656854249492381,2026-10-18 7,2,1
 odu,NA,rejected,NA,2026-10-18 7,NA,0
@@ -101630,7 +101630,7 @@ dants,NA,rejected,NA,2026-10-18 7,NA,0
 dungs,NA,rejected,NA,2026-10-18 7,NA,0
 dunts,NA,rejected,NA,2026-10-18 7,NA,0
 dito,diho,corrected,0.5656854249492381,2026-10-18 7,NA,1
-dico,dick,corrected,0.5656854249492381,2026-10-18 7,0.5656854249492381,3
+dico,NA,rejected (ambiguous),0.5656854249492381,2026-10-18 7,0.5656854249492381,3
 diot,NA,rejected,NA,2026-10-18 7,NA,0
 dipo,wipo,corrected,0.5656854249492381,2026-10-18 7,1.6492422502470643,1
 dicot,NA,rejected,NA,2026-10-18 7,NA,0
@@ -101706,7 +101706,7 @@ jorga,NA,rejected,NA,2026-10-18 7,NA,0
 jona,NA,rejected,NA,2026-10-18 7,NA,0
 dzinga,NA,rejected,2.4,2026-10-18 7,2.8,0
 drooga,NA,rejected,2.707131574252948,2026-10-18 7,3.4,0
-dona,don,corrected,1,2026-10-18 7,1,2
+dona,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 dzong,NA,rejected,NA,2026-10-18 7,NA,0
 drongo,dongo,corrected,1,2026-10-18 7,1.2000000000000002,2
 django,NA,rejected,1.8,2026-10-18 7,2.4492422502470643,0
@@ -101804,7 +101804,7 @@ quzi,suzi,corrected,0.5656854249492381,2026-10-18 7,NA,1
 juni,buni,corrected,0.894427190999916,2026-10-18 7,2,1
 yupi,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
 sugi,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
-muni,buni,corrected,0.8,2026-10-18 7,0.894427190999916,2
+muni,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 pumi,NA,rejected,1.6,2026-10-18 7,NA,0
 iuni,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
 rugi,rubi,corrected,0.4,2026-10-18 7,NA,1
@@ -101859,7 +101859,7 @@ puke,NA,rejected,NA,2026-10-18 7,NA,0
 uka,buka,corrected,1,2026-10-18 7,2,1
 kuko,kukon,corrected,1,2026-10-18 7,NA,1
 yuka,buka,corrected,0.894427190999916,2026-10-18 7,1,2
-buk,bk,corrected,1,2026-10-18 7,1,2
+buk,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 suka,sukha,corrected,1,2026-10-18 7,1.2000000000000002,1
 tuke,NA,rejected,NA,2026-10-18 7,NA,0
 huko,NA,rejected,NA,2026-10-18 7,NA,0
@@ -102044,7 +102044,7 @@ sene,NA,rejected,2,2026-10-18 7,NA,0
 qene,NA,rejected,NA,2026-10-18 7,NA,0
 weee,NA,rejected,NA,2026-10-18 7,NA,0
 epee,NA,rejected,NA,2026-10-18 7,NA,0
-kene,kane,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+kene,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 bere,bege,corrected,0.5656854249492381,2026-10-18 7,NA,1
 gele,NA,rejected,2,2026-10-18 7,NA,0
 lele,NA,rejected,2,2026-10-18 7,NA,0
@@ -102145,7 +102145,7 @@ eku,NA,rejected,NA,2026-10-18 7,NA,0
 eg3,ege,corrected,0.4,2026-10-18 7,2,1
 epm,epmd,corrected,1,2026-10-18 7,NA,1
 ebk,bk,corrected,1,2026-10-18 7,NA,1
-eon,don,corrected,0.4,2026-10-18 7,0.5,3
+eon,NA,rejected (ambiguous),0.4,2026-10-18 7,0.5,3
 eby,NA,rejected,NA,2026-10-18 7,NA,0
 ewr,NA,rejected,NA,2026-10-18 7,NA,0
 e85,NA,rejected,NA,2026-10-18 7,NA,0
@@ -102273,7 +102273,7 @@ meng,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 keng,NA,rejected,1.6,2026-10-18 7,2,0
 fung,NA,rejected,1.6,2026-10-18 7,NA,0
 fing,NA,rejected,1.6,2026-10-18 7,2,0
-fen,den,corrected,0.4,2026-10-18 7,0.4,3
+fen,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 fens,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
 lufeng,NA,rejected,3,2026-10-18 7,NA,0
 tengu,NA,rejected,NA,2026-10-18 7,NA,0
@@ -102475,7 +102475,7 @@ grado,NA,rejected,NA,2026-10-18 7,NA,0
 gapco,NA,rejected,NA,2026-10-18 7,NA,0
 gasco,NA,rejected,NA,2026-10-18 7,NA,0
 gadol,NA,rejected,NA,2026-10-18 7,NA,0
-gaon,gson,corrected,0.4,2026-10-18 7,0.4,2
+gaon,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
 gadjo,NA,rejected,NA,2026-10-18 7,NA,0
 garou,NA,rejected,NA,2026-10-18 7,NA,0
 garod,NA,rejected,NA,2026-10-18 7,NA,0
@@ -102515,7 +102515,7 @@ pyzo,NA,rejected,NA,2026-10-18 7,NA,0
 zayo,NA,rejected,NA,2026-10-18 7,NA,0
 zabo,NA,rejected,NA,2026-10-18 7,NA,0
 dozo,NA,rejected,1.6,2026-10-18 7,NA,0
-kozo,jozo,corrected,0.4,2026-10-18 7,0.4,2
+kozo,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
 taho,tao,corrected,1,2026-10-18 7,NA,1
 aggo,NA,rejected,NA,2026-10-18 7,NA,0
 sako,seko,corrected,0.894427190999916,2026-10-18 7,1,2
@@ -102579,7 +102579,7 @@ bazr,NA,rejected,2,2026-10-18 7,NA,0
 qazy,NA,rejected,NA,2026-10-18 7,NA,0
 yazh,NA,rejected,NA,2026-10-18 7,NA,0
 tazy,NA,rejected,NA,2026-10-18 7,NA,0
-azd,az,corrected,1,2026-10-18 7,1,2
+azd,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 mazy,NA,rejected,NA,2026-10-18 7,NA,0
 gobo,bobo,corrected,0.4,2026-10-18 7,1.264911064067352,1
 gojo,goko,corrected,0.4,2026-10-18 7,NA,1
@@ -102656,11 +102656,11 @@ gehazi,NA,rejected,2.188854381999832,2026-10-18 7,2.8,0
 ghazni,NA,rejected,NA,2026-10-18 7,NA,0
 ghrami,NA,rejected,4.264911064067352,2026-10-18 7,4.4,0
 ghanti,NA,rejected,2.559338255067268,2026-10-18 7,2.9593382550672676,0
-jali,kali,corrected,0.4,2026-10-18 7,0.4,4
+jali,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,4
 koali,kali,corrected,1,2026-10-18 7,NA,1
 sali,NA,rejected,1.264911064067352,2026-10-18 7,2,0
 wali,NA,rejected,1.4422205101855958,2026-10-18 7,2,0
-yali,bali,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,3
+yali,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,3
 lali,kali,corrected,0.4,2026-10-18 7,0.894427190999916,2
 vaali,NA,rejected,NA,2026-10-18 7,NA,0
 mwali,mali,corrected,1,2026-10-18 7,NA,1
@@ -102831,7 +102831,7 @@ wimp,NA,rejected,NA,2026-10-18 7,NA,0
 rimu,rimk,corrected,0.5656854249492381,2026-10-18 7,NA,1
 sima,NA,rejected,1.6,2026-10-18 7,NA,0
 timo,nimo,corrected,0.894427190999916,2026-10-18 7,1,2
-mim,miu,corrected,0.8,2026-10-18 7,0.894427190999916,3
+mim,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,3
 pim,NA,rejected,NA,2026-10-18 7,NA,0
 himi,NA,rejected,NA,2026-10-18 7,NA,0
 mima,mims,corrected,0.4,2026-10-18 7,NA,1
@@ -103022,7 +103022,7 @@ hur,NA,rejected,NA,2026-10-18 7,NA,0
 kup,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
 huy,huey,corrected,1,2026-10-18 7,NA,1
 aua,aka,corrected,0.5656854249492381,2026-10-18 7,NA,1
-zuz,gzuz,corrected,1,2026-10-18 7,1,2
+zuz,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 fut,NA,rejected,NA,2026-10-18 7,NA,0
 suu,NA,rejected,NA,2026-10-18 7,NA,0
 sud,sid,corrected,0.4,2026-10-18 7,NA,1
@@ -103033,7 +103033,7 @@ kuu,kum,corrected,0.8,2026-10-18 7,NA,1
 kuy,k6y,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
 jua,NA,rejected,2,2026-10-18 7,NA,0
 ruh,NA,rejected,NA,2026-10-18 7,NA,0
-aur,ar,corrected,1,2026-10-18 7,1,2
+aur,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 rud,NA,rejected,1.6,2026-10-18 7,NA,0
 xun,NA,rejected,NA,2026-10-18 7,NA,0
 kur,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
@@ -103111,7 +103111,7 @@ iba,bia,corrected,0.5,2026-10-18 7,1,3
 poa,NA,rejected,NA,2026-10-18 7,NA,0
 uba,NA,rejected,NA,2026-10-18 7,NA,0
 ita,NA,rejected,NA,2026-10-18 7,NA,0
-ata,mata,corrected,1,2026-10-18 7,1,3
+ata,NA,rejected (ambiguous),1,2026-10-18 7,1,3
 moa,mo3,corrected,1.1313708498984762,2026-10-18 7,NA,1
 soa,sa,corrected,1,2026-10-18 7,2,1
 ozu,NA,rejected,NA,2026-10-18 7,NA,0
@@ -103251,11 +103251,11 @@ hamel,NA,rejected,NA,2026-10-18 7,NA,0
 hames,NA,rejected,NA,2026-10-18 7,NA,0
 humankind,NA,rejected,2,2026-10-18 7,NA,0
 hey ai,NA,rejected,2.1313708498984765,2026-10-18 7,2.694427190999916,0
-bian,ian,corrected,1,2026-10-18 7,1,4
+bian,NA,rejected (ambiguous),1,2026-10-18 7,1,4
 iana,lana,corrected,0.5656854249492381,2026-10-18 7,1,2
 jian,ian,corrected,1,2026-10-18 7,NA,1
-rian,ian,corrected,1,2026-10-18 7,1,2
-iban,ian,corrected,1,2026-10-18 7,1,2
+rian,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+iban,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 tian,ian,corrected,1,2026-10-18 7,NA,1
 kian,kyan,corrected,0.8,2026-10-18 7,1,2
 zian,ziak,corrected,0.894427190999916,2026-10-18 7,1,2
@@ -103268,7 +103268,7 @@ isana,NA,rejected,NA,2026-10-18 7,NA,0
 gilan,NA,rejected,NA,2026-10-18 7,NA,0
 indan,NA,rejected,NA,2026-10-18 7,NA,0
 qiang,NA,rejected,NA,2026-10-18 7,NA,0
-kiano,kano,corrected,1,2026-10-18 7,1,2
+kiano,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 ilans,NA,rejected,NA,2026-10-18 7,NA,0
 kisan,NA,rejected,NA,2026-10-18 7,NA,0
 xiang,NA,rejected,NA,2026-10-18 7,NA,0
@@ -103343,7 +103343,7 @@ phan,han,corrected,1,2026-10-18 7,1.4422205101855958,1
 uvan,NA,rejected,NA,2026-10-18 7,NA,0
 hahn,han,corrected,1,2026-10-18 7,1.264911064067352,1
 sana,saba,corrected,0.4,2026-10-18 7,1.264911064067352,1
-kani,jani,corrected,0.4,2026-10-18 7,0.4,3
+kani,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 raen,ren,corrected,1,2026-10-18 7,1.264911064067352,1
 fayn,NA,rejected,NA,2026-10-18 7,NA,0
 zain,sain,corrected,0.5656854249492381,2026-10-18 7,NA,1
@@ -103433,7 +103433,7 @@ iyon,NA,rejected,NA,2026-10-18 7,NA,0
 linn,NA,rejected,NA,2026-10-18 7,NA,0
 rinn,ronn,corrected,0.4,2026-10-18 7,1,2
 sien,sine,corrected,0.5,2026-10-18 7,NA,1
-uin,bin,corrected,1.1313708498984762,2026-10-18 7,1.2000000000000002,1
+uin,NA,rejected (ambiguous),1.1313708498984762,2026-10-18 7,1.2000000000000002,1
 isar,NA,rejected,NA,2026-10-18 7,NA,0
 isaw,NA,rejected,NA,2026-10-18 7,NA,0
 riad,NA,rejected,NA,2026-10-18 7,NA,0
@@ -103584,7 +103584,7 @@ noka,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 orka,NA,rejected,NA,2026-10-18 7,NA,0
 kiku,NA,rejected,NA,2026-10-18 7,NA,0
 kkr,krk,corrected,0.5,2026-10-18 7,2,1
-kiko,kino,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,2
+kiko,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,2
 okko,NA,rejected,NA,2026-10-18 7,NA,0
 kkkt,NA,rejected,NA,2026-10-18 7,NA,0
 wkke,NA,rejected,NA,2026-10-18 7,NA,0
@@ -103827,7 +103827,7 @@ sidr,sid,corrected,1,2026-10-18 7,2,1
 aida,NA,rejected,NA,2026-10-18 7,NA,0
 htid,NA,rejected,NA,2026-10-18 7,NA,0
 nida,NA,rejected,NA,2026-10-18 7,NA,0
-kidz,kiaz,corrected,0.8,2026-10-18 7,0.894427190999916,2
+kidz,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 eida,NA,rejected,NA,2026-10-18 7,NA,0
 sidi,sido,corrected,0.4,2026-10-18 7,1,2
 kidi,kiid,corrected,0.5,2026-10-18 7,2,1
@@ -103902,7 +103902,7 @@ fib,NA,rejected,NA,2026-10-18 7,NA,0
 viv,NA,rejected,NA,2026-10-18 7,NA,0
 wik,wiu,corrected,0.5656854249492381,2026-10-18 7,NA,1
 fiv,NA,rejected,NA,2026-10-18 7,NA,0
-viu,wiu,corrected,1.1313708498984762,2026-10-18 7,1.2000000000000002,1
+viu,NA,rejected (ambiguous),1.1313708498984762,2026-10-18 7,1.2000000000000002,1
 pib,NA,rejected,NA,2026-10-18 7,NA,0
 kiq,NA,rejected,NA,2026-10-18 7,NA,0
 fic,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
@@ -104087,10 +104087,10 @@ tad rock,NA,rejected,2.1593382550672677,2026-10-18 7,2.8,0
 rio rock,NA,rejected,2.4,2026-10-18 7,2.8,0
 kedrock,NA,rejected,2.9,2026-10-18 7,3,0
 skhid rock,NA,rejected,2,2026-10-18 7,NA,0
-oking,king,corrected,1,2026-10-18 7,1,2
+oking,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 kinga,king,corrected,1,2026-10-18 7,NA,1
 kaing,king,corrected,1,2026-10-18 7,NA,1
-kingo,king,corrected,1,2026-10-18 7,1,2
+kingo,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 kinx,NA,rejected,1.264911064067352,2026-10-18 7,2,0
 king k,NA,rejected,2.4,2026-10-18 7,2.5656854249492382,0
 kidung,NA,rejected,2.6,2026-10-18 7,3.264911064067352,0
@@ -104216,7 +104216,7 @@ kiyi,kiyo,corrected,0.4,2026-10-18 7,NA,1
 kifu,NA,rejected,NA,2026-10-18 7,NA,0
 kirz,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 kieu,NA,rejected,NA,2026-10-18 7,NA,0
-kiho,kino,corrected,0.4,2026-10-18 7,0.4,2
+kiho,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
 kiji,NA,rejected,NA,2026-10-18 7,NA,0
 kiri,NA,rejected,NA,2026-10-18 7,NA,0
 kiff,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
@@ -104277,7 +104277,7 @@ ksv,NA,rejected,1.788854381999832,2026-10-18 7,NA,0
 ksc,NA,rejected,2,2026-10-18 7,NA,0
 ksh,ksi,corrected,0.894427190999916,2026-10-18 7,NA,1
 karsi,NA,rejected,NA,2026-10-18 7,NA,0
-keski,kesi,corrected,1,2026-10-18 7,1,2
+keski,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 kasai,NA,rejected,NA,2026-10-18 7,NA,0
 kosai,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 koshi,NA,rejected,NA,2026-10-18 7,NA,0
@@ -104643,7 +104643,7 @@ panto,NA,rejected,NA,2026-10-18 7,NA,0
 ratoo,NA,rejected,NA,2026-10-18 7,NA,0
 yarto,yaro,corrected,1,2026-10-18 7,NA,1
 maito,maino,corrected,0.894427190999916,2026-10-18 7,NA,1
-kanto,kano,corrected,1,2026-10-18 7,1,2
+kanto,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 paito,NA,rejected,NA,2026-10-18 7,NA,0
 faeto,faneto,corrected,1,2026-10-18 7,NA,1
 jatho,NA,rejected,NA,2026-10-18 7,NA,0
@@ -104714,7 +104714,7 @@ latik,hatik,corrected,1.2000000000000002,2026-10-18 7,NA,1
 lauta,kauta,corrected,0.4,2026-10-18 7,NA,1
 lahti,ahti,corrected,1,2026-10-18 7,1.264911064067352,1
 lavta,NA,rejected,NA,2026-10-18 7,NA,0
-lata,mata,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,3
+lata,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,3
 lathr,NA,rejected,NA,2026-10-18 7,NA,0
 latah,NA,rejected,NA,2026-10-18 7,NA,0
 lated,NA,rejected,NA,2026-10-18 7,NA,0
@@ -104776,7 +104776,7 @@ lauma,NA,rejected,NA,2026-10-18 7,NA,0
 laba,lana,corrected,0.4,2026-10-18 7,0.894427190999916,2
 lalka,NA,rejected,NA,2026-10-18 7,NA,0
 larga,NA,rejected,NA,2026-10-18 7,NA,0
-laha,laja,corrected,0.4,2026-10-18 7,0.4,2
+laha,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
 lakha,NA,rejected,NA,2026-10-18 7,NA,0
 lagra,NA,rejected,NA,2026-10-18 7,NA,0
 pleurae,NA,rejected,2.788854381999832,2026-10-18 7,NA,0
@@ -104794,7 +104794,7 @@ lechee,NA,rejected,1.788854381999832,2026-10-18 7,3.007905935134834,0
 seto,sefo,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
 meto,mero,corrected,0.4,2026-10-18 7,0.894427190999916,3
 neto,teto,corrected,0.894427190999916,2026-10-18 7,1.1313708498984762,2
-lejo,lelo,corrected,0.8,2026-10-18 7,0.894427190999916,2
+lejo,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 letx,lex,corrected,1,2026-10-18 7,2,1
 klepto,NA,rejected,3.188854381999832,2026-10-18 7,4,0
 leitao,NA,rejected,2.8944271909999157,2026-10-18 7,3,0
@@ -104937,7 +104937,7 @@ kebo,kero,corrected,0.894427190999916,2026-10-18 7,NA,1
 sego,sefo,corrected,0.4,2026-10-18 7,1,2
 xeko,seko,corrected,0.4,2026-10-18 7,NA,1
 peco,NA,rejected,NA,2026-10-18 7,NA,0
-melo,gelo,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,3
+melo,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,3
 nejo,bejo,corrected,0.4,2026-10-18 7,0.894427190999916,2
 vedo,NA,rejected,NA,2026-10-18 7,NA,0
 wejo,fejo,corrected,0.894427190999916,2026-10-18 7,1.4422205101855958,1
@@ -105472,7 +105472,7 @@ mac vee,mac dre,corrected,0.9656854249492381,2026-10-18 7,2.294427190999916,1
 mawes,maes,corrected,1,2026-10-18 7,NA,1
 mabes,maes,corrected,1,2026-10-18 7,NA,1
 mapes,gapes,corrected,0.894427190999916,2026-10-18 7,1,2
-mases,maes,corrected,1,2026-10-18 7,1,3
+mases,NA,rejected (ambiguous),1,2026-10-18 7,1,3
 mael,NA,rejected,1.4422205101855958,2026-10-18 7,2,0
 matjes,NA,rejected,2.4,2026-10-18 7,2.4000000000000004,0
 maples,maolee,corrected,0.9656854249492381,2026-10-18 7,3.664911064067352,1
@@ -105669,7 +105669,7 @@ manea,NA,rejected,NA,2026-10-18 7,NA,0
 magei,NA,rejected,NA,2026-10-18 7,NA,0
 spes,NA,rejected,NA,2026-10-18 7,NA,0
 tres,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
-aer,ar,corrected,1,2026-10-18 7,1,2
+aer,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 saek,sadek,corrected,1,2026-10-18 7,NA,1
 amem,NA,rejected,NA,2026-10-18 7,NA,0
 sael,rael,corrected,0.894427190999916,2026-10-18 7,NA,1
@@ -105709,16 +105709,16 @@ makj,NA,rejected,NA,2026-10-18 7,NA,0
 mabu,NA,rejected,NA,2026-10-18 7,NA,0
 maud,NA,rejected,2,2026-10-18 7,NA,0
 maua,mata,corrected,0.8,2026-10-18 7,2,1
-mati,maui,corrected,0.8,2026-10-18 7,0.894427190999916,2
+mati,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 marl,marlo,corrected,1,2026-10-18 7,NA,1
 maar,NA,rejected,NA,2026-10-18 7,NA,0
 mair,NA,rejected,NA,2026-10-18 7,NA,0
 maty,NA,rejected,2,2026-10-18 7,NA,0
 maha,mata,corrected,0.5656854249492381,2026-10-18 7,NA,1
 maji,maui,corrected,0.4,2026-10-18 7,0.8,2
-mabi,mavi,corrected,0.4,2026-10-18 7,0.4,3
+mabi,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 mafa,mata,corrected,0.5656854249492381,2026-10-18 7,NA,1
-maja,mata,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,3
+maja,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,3
 marr,NA,rejected,NA,2026-10-18 7,NA,0
 matu,matue,corrected,1,2026-10-18 7,2,1
 maur,NA,rejected,1.6,2026-10-18 7,NA,0
@@ -105791,7 +105791,7 @@ madli,mali,corrected,1,2026-10-18 7,NA,1
 malko,makko,corrected,0.4,2026-10-18 7,NA,1
 malba,NA,rejected,NA,2026-10-18 7,NA,0
 malam,NA,rejected,NA,2026-10-18 7,NA,0
-malvi,mali,corrected,1,2026-10-18 7,1,2
+malvi,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 malco,NA,rejected,NA,2026-10-18 7,NA,0
 malou,NA,rejected,NA,2026-10-18 7,NA,0
 malha,NA,rejected,NA,2026-10-18 7,NA,0
@@ -105958,13 +105958,13 @@ master kg,NA,rejected,1.894427190999916,2026-10-18 7,3.5656854249492382,0
 msata,mata,corrected,1,2026-10-18 7,NA,1
 matra,mata,corrected,1,2026-10-18 7,NA,1
 amata,mata,corrected,1,2026-10-18 7,NA,1
-matca,mata,corrected,1,2026-10-18 7,1,2
+matca,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 matai,mata,corrected,1,2026-10-18 7,NA,1
 makta,mata,corrected,1,2026-10-18 7,NA,1
 matha,mata,corrected,1,2026-10-18 7,NA,1
 kata,mata,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,3
 pata,patan,corrected,1,2026-10-18 7,1.4422205101855958,1
-bata,mata,corrected,0.8,2026-10-18 7,0.8,3
+bata,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,3
 jata,mata,corrected,0.4,2026-10-18 7,0.894427190999916,2
 sata,saba,corrected,0.8,2026-10-18 7,1.264911064067352,1
 mcta,mata,corrected,0.894427190999916,2026-10-18 7,NA,1
@@ -106205,7 +106205,7 @@ tatz,tata,corrected,0.4,2026-10-18 7,NA,1
 wuta,NA,rejected,NA,2026-10-18 7,NA,0
 rafa,raga,corrected,0.4,2026-10-18 7,0.8,2
 bada,NA,rejected,NA,2026-10-18 7,NA,0
-vala,vald,corrected,0.8,2026-10-18 7,0.894427190999916,2
+vala,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 baya,NA,rejected,NA,2026-10-18 7,NA,0
 vara,vacra,corrected,1,2026-10-18 7,NA,1
 baia,bia,corrected,1,2026-10-18 7,NA,1
@@ -106232,14 +106232,14 @@ fala,falz,corrected,0.4,2026-10-18 7,0.8,2
 uala,ucla,corrected,0.894427190999916,2026-10-18 7,2,1
 fapa,NA,rejected,NA,2026-10-18 7,NA,0
 qapa,NA,rejected,NA,2026-10-18 7,NA,0
-kaya,kay,corrected,1,2026-10-18 7,1,4
+kaya,NA,rejected (ambiguous),1,2026-10-18 7,1,4
 kaba,kava,corrected,0.4,2026-10-18 7,1.6,1
 raha,raga,corrected,0.4,2026-10-18 7,1.6,1
 zawa,NA,rejected,NA,2026-10-18 7,NA,0
 kala,NA,rejected,2,2026-10-18 7,2,0
 paua,NA,rejected,2,2026-10-18 7,NA,0
 fara,NA,rejected,NA,2026-10-18 7,NA,0
-saja,sala,corrected,0.8,2026-10-18 7,0.894427190999916,3
+saja,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,3
 wala,sala,corrected,0.4,2026-10-18 7,0.894427190999916,2
 yara,NA,rejected,2,2026-10-18 7,NA,0
 sada,saba,corrected,0.894427190999916,2026-10-18 7,2,1
@@ -106349,7 +106349,7 @@ mc ster,NA,rejected,2.025798040898392,2026-10-18 7,2.531370849898476,0
 amero,mero,corrected,1,2026-10-18 7,NA,1
 mehro,gehro,corrected,0.894427190999916,2026-10-18 7,1,2
 meero,mero,corrected,1,2026-10-18 7,NA,1
-meru,mero,corrected,0.8,2026-10-18 7,0.8,2
+meru,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,2
 mery,mert,corrected,0.4,2026-10-18 7,0.5656854249492381,3
 merv,mert,corrected,0.894427190999916,2026-10-18 7,2,1
 merf,mert,corrected,0.5656854249492381,2026-10-18 7,2,1
@@ -106568,7 +106568,7 @@ moud,mond,corrected,0.894427190999916,2026-10-18 7,1.6492422502470643,1
 m96d,NA,rejected,NA,2026-10-18 7,NA,0
 mr d,NA,rejected,NA,2026-10-18 7,NA,0
 modt,modd,corrected,0.894427190999916,2026-10-18 7,NA,1
-mund,mond,corrected,0.8,2026-10-18 7,0.894427190999916,2
+mund,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 mohl,NA,rejected,NA,2026-10-18 7,NA,0
 moh,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
 mok,monk,corrected,1,2026-10-18 7,2,1
@@ -107232,7 +107232,7 @@ ryam,NA,rejected,NA,2026-10-18 7,NA,0
 traum,NA,rejected,NA,2026-10-18 7,NA,0
 praam,NA,rejected,NA,2026-10-18 7,NA,0
 romam,NA,rejected,NA,2026-10-18 7,NA,0
-aram,arab,corrected,0.8,2026-10-18 7,0.8,2
+aram,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,2
 raam,NA,rejected,NA,2026-10-18 7,NA,0
 raum,NA,rejected,NA,2026-10-18 7,NA,0
 triam,trim,corrected,1,2026-10-18 7,2,1
@@ -108046,7 +108046,7 @@ arima,NA,rejected,NA,2026-10-18 7,NA,0
 rimau,NA,rejected,NA,2026-10-18 7,NA,0
 frim,trim,corrected,0.5656854249492381,2026-10-18 7,NA,1
 ritmo,NA,rejected,NA,2026-10-18 7,NA,0
-brim,trim,corrected,0.8,2026-10-18 7,0.894427190999916,2
+brim,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 rimal,timal,corrected,0.4,2026-10-18 7,NA,1
 rimon,timon,corrected,0.4,2026-10-18 7,NA,1
 primi,NA,rejected,NA,2026-10-18 7,NA,0
@@ -108209,7 +108209,7 @@ briss,NA,rejected,NA,2026-10-18 7,NA,0
 criss,NA,rejected,NA,2026-10-18 7,NA,0
 frass,rass,corrected,1,2026-10-18 7,NA,1
 pross,NA,rejected,NA,2026-10-18 7,NA,0
-rasas,rasa,corrected,1,2026-10-18 7,1,2
+rasas,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 reses,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 resus,NA,rejected,NA,2026-10-18 7,NA,0
 risps,NA,rejected,NA,2026-10-18 7,NA,0
@@ -108379,7 +108379,7 @@ aqaba,NA,rejected,NA,2026-10-18 7,NA,0
 gabar,NA,rejected,NA,2026-10-18 7,NA,0
 abak,NA,rejected,NA,2026-10-18 7,NA,0
 zabra,abra,corrected,1,2026-10-18 7,NA,1
-arba,abra,corrected,0.5,2026-10-18 7,0.5,2
+arba,NA,rejected (ambiguous),0.5,2026-10-18 7,0.5,2
 jabra,abra,corrected,1,2026-10-18 7,NA,1
 araba,arab,corrected,1,2026-10-18 7,NA,1
 babas,NA,rejected,NA,2026-10-18 7,NA,0
@@ -108924,7 +108924,7 @@ tsum,NA,rejected,NA,2026-10-18 7,NA,0
 sump,NA,rejected,NA,2026-10-18 7,NA,0
 stom,NA,rejected,NA,2026-10-18 7,NA,0
 syml,NA,rejected,NA,2026-10-18 7,NA,0
-stam,sam,corrected,1,2026-10-18 7,1,2
+stam,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 sumy,NA,rejected,NA,2026-10-18 7,NA,0
 sgmt,NA,rejected,NA,2026-10-18 7,NA,0
 semu,NA,rejected,NA,2026-10-18 7,NA,0
@@ -109153,7 +109153,7 @@ fodo,NA,rejected,NA,2026-10-18 7,NA,0
 vibo,NA,rejected,NA,2026-10-18 7,NA,0
 wiko,wipo,corrected,0.894427190999916,2026-10-18 7,NA,1
 fijo,frijo,corrected,1,2026-10-18 7,2,1
-wico,rico,corrected,0.8,2026-10-18 7,0.894427190999916,2
+wico,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 aiko,saiko,corrected,1,2026-10-18 7,NA,1
 xiyo,NA,rejected,2,2026-10-18 7,NA,0
 zibo,zico,corrected,0.8,2026-10-18 7,NA,1
@@ -109243,7 +109243,7 @@ scaur,NA,rejected,NA,2026-10-18 7,NA,0
 snary,NA,rejected,NA,2026-10-18 7,NA,0
 spaer,NA,rejected,NA,2026-10-18 7,NA,0
 stary,NA,rejected,NA,2026-10-18 7,NA,0
-shar,shaw,corrected,0.8,2026-10-18 7,0.8,2
+shar,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,2
 soay,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 sdayn,NA,rejected,NA,2026-10-18 7,NA,0
 shays,shay,corrected,1,2026-10-18 7,NA,1
@@ -109785,7 +109785,7 @@ utok,NA,rejected,NA,2026-10-18 7,NA,0
 utak,NA,rejected,NA,2026-10-18 7,NA,0
 ubik,NA,rejected,NA,2026-10-18 7,NA,0
 usku,NA,rejected,NA,2026-10-18 7,NA,0
-unko,nko,corrected,1,2026-10-18 7,1,2
+unko,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 uurk,NA,rejected,NA,2026-10-18 7,NA,0
 uige,NA,rejected,NA,2026-10-18 7,NA,0
 u go,NA,rejected,NA,2026-10-18 7,NA,0
@@ -110885,8 +110885,8 @@ karai,NA,rejected,NA,2026-10-18 7,NA,0
 yauri,NA,rejected,NA,2026-10-18 7,NA,0
 arni,ari,corrected,1,2026-10-18 7,NA,1
 arui,ari,corrected,1,2026-10-18 7,NA,1
-arvi,ari,corrected,1,2026-10-18 7,1,2
-aris,ari,corrected,1,2026-10-18 7,1,2
+arvi,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+aris,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 arri,ari,corrected,1,2026-10-18 7,NA,1
 fario,NA,rejected,NA,2026-10-18 7,NA,0
 faris,NA,rejected,NA,2026-10-18 7,NA,0
@@ -110924,7 +110924,7 @@ laari,NA,rejected,NA,2026-10-18 7,NA,0
 laris,NA,rejected,NA,2026-10-18 7,NA,0
 maril,NA,rejected,NA,2026-10-18 7,NA,0
 marri,NA,rejected,NA,2026-10-18 7,NA,0
-mauri,maui,corrected,1,2026-10-18 7,1,2
+mauri,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 mbari,NA,rejected,NA,2026-10-18 7,NA,0
 naric,NA,rejected,NA,2026-10-18 7,NA,0
 owari,NA,rejected,NA,2026-10-18 7,NA,0
@@ -111331,7 +111331,7 @@ kuru,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
 ouru,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 nuru,guru,corrected,0.5656854249492381,2026-10-18 7,NA,1
 buru,guru,corrected,0.4,2026-10-18 7,NA,1
-turu,guru,corrected,0.4,2026-10-18 7,0.4,2
+turu,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
 goru,guru,corrected,0.8,2026-10-18 7,NA,1
 voru,vory,corrected,0.4,2026-10-18 7,NA,1
 xoru,NA,rejected,NA,2026-10-18 7,NA,0
@@ -111469,7 +111469,7 @@ agil,NA,rejected,NA,2026-10-18 7,NA,0
 axel,NA,rejected,NA,2026-10-18 7,NA,0
 tapl,NA,rejected,NA,2026-10-18 7,NA,0
 baol,NA,rejected,NA,2026-10-18 7,NA,0
-arly,ary,corrected,1,2026-10-18 7,1,2
+arly,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 alli,NA,rejected,NA,2026-10-18 7,NA,0
 kaol,NA,rejected,NA,2026-10-18 7,NA,0
 raol,NA,rejected,2,2026-10-18 7,NA,0
@@ -111627,7 +111627,7 @@ alai,NA,rejected,NA,2026-10-18 7,NA,0
 algi,NA,rejected,NA,2026-10-18 7,NA,0
 amyi,NA,rejected,NA,2026-10-18 7,NA,0
 awyi,NA,rejected,NA,2026-10-18 7,NA,0
-arty,art,corrected,1,2026-10-18 7,1,2
+arty,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 astn,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 ahaz,NA,rejected,NA,2026-10-18 7,NA,0
 ahom,NA,rejected,NA,2026-10-18 7,NA,0
@@ -112216,7 +112216,7 @@ ankhoi,NA,rejected,2.4,2026-10-18 7,5.264911064067352,0
 ankhs,NA,rejected,NA,2026-10-18 7,NA,0
 anona,anna,corrected,1,2026-10-18 7,NA,1
 annat,anna,corrected,1,2026-10-18 7,NA,1
-annya,anna,corrected,1,2026-10-18 7,1,2
+annya,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 annaz,anna,corrected,1,2026-10-18 7,NA,1
 jannah,NA,rejected,1.694427190999916,2026-10-18 7,1.8601126159491543,0
 alanna,NA,rejected,1.794427190999916,2026-10-18 7,3.294427190999916,0
@@ -113920,7 +113920,7 @@ yalin,NA,rejected,1.4422205101855958,2026-10-18 7,2,0
 talli,NA,rejected,NA,2026-10-18 7,NA,0
 dalin,calin,corrected,0.4,2026-10-18 7,NA,1
 kalit,kali,corrected,1,2026-10-18 7,1.1313708498984762,2
-mauli,mali,corrected,1,2026-10-18 7,1,2
+mauli,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 kalli,kali,corrected,1,2026-10-18 7,NA,1
 ralli,NA,rejected,NA,2026-10-18 7,NA,0
 aalii,NA,rejected,NA,2026-10-18 7,NA,0
@@ -115964,7 +115964,7 @@ xpano,NA,rejected,NA,2026-10-18 7,NA,0
 kanon,kano,corrected,1,2026-10-18 7,NA,1
 zanol,NA,rejected,NA,2026-10-18 7,NA,0
 ragno,NA,rejected,NA,2026-10-18 7,NA,0
-kanoe,kane,corrected,1,2026-10-18 7,1,2
+kanoe,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 kanpo,kano,corrected,1,2026-10-18 7,NA,1
 kaano,kano,corrected,1,2026-10-18 7,NA,1
 fanon,NA,rejected,NA,2026-10-18 7,NA,0
@@ -123305,7 +123305,7 @@ nolos,NA,rejected,NA,2026-10-18 7,NA,0
 solon,slon,corrected,1,2026-10-18 7,NA,1
 xolos,NA,rejected,NA,2026-10-18 7,NA,0
 molof,NA,rejected,NA,2026-10-18 7,NA,0
-volto,volo,corrected,1,2026-10-18 7,1,2
+volto,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 khloy,NA,rejected,NA,2026-10-18 7,NA,0
 knopo,NA,rejected,NA,2026-10-18 7,NA,0
 koton,NA,rejected,NA,2026-10-18 7,NA,0

@@ -91,12 +91,12 @@ ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
 ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
 uits,its,its,corrected,1,2026-08-27 5,NA,1
 ves,its,NA,rejected,1.788854381999832,2026-08-27 5,NA,0
-vts,its,vms,corrected,1.1313708498984762,2026-08-27 5,1.2000000000000002,1
+vts,its,NA,rejected (ambiguous),1.1313708498984762,2026-08-27 5,1.2000000000000002,1
 wts,its,NA,rejected,2,2026-08-27 5,2,0
 wts,its,NA,rejected,2,2026-08-27 5,2,0
 wts,its,NA,rejected,2,2026-08-27 5,2,0
-yts,its,its,corrected,0.8,2026-08-27 5,0.894427190999916,2
-yts,its,its,corrected,0.8,2026-08-27 5,0.894427190999916,2
+yts,its,NA,rejected (ambiguous),0.8,2026-08-27 5,0.894427190999916,2
+yts,its,NA,rejected (ambiguous),0.8,2026-08-27 5,0.894427190999916,2
 euba,cuba,cuba,corrected,0.8,2026-09-04 5,NA,1
 i8eland,iceland,NA,rejected,2,2026-09-04 5,2.365685424949238,0
 icland,iceland,iceland,corrected,1,2026-09-04 5,2.2,1
@@ -423,7 +423,7 @@ pibr,pi,NA,rejected,NA,2026-10-10 1,NA,0
 pibt,pi,NA,rejected,NA,2026-10-10 1,NA,0
 piono,piano,NA,rejected,2,2026-10-10 1,NA,0
 piono,piano,NA,rejected,2,2026-10-10 1,NA,0
-pir,pi,pi,corrected,1,2026-10-10 1,1,2
+pir,pi,NA,rejected (ambiguous),1,2026-10-10 1,1,2
 piyano,piano,piano,corrected,1,2026-10-10 1,2.8944271909999157,1
 pot,bot,pot,reject (dif meaning),0,2026-10-10 1,NA,0
 sa,so,sa,reject (dif meaning),0,2026-10-10 1,NA,0
@@ -496,7 +496,7 @@ aea,sea,sea,corrected,0.4,2026-10-18 7,2,1
 aea,sea,sea,corrected,0.4,2026-10-18 7,2,1
 aea,sea,sea,corrected,0.4,2026-10-18 7,2,1
 aed,red,aed,reject (dif meaning),0,2026-10-18 7,NA,0
-aes,sea,maes,corrected,1,2026-10-18 7,1,2
+aes,sea,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 afer,after,after,corrected,1,2026-10-18 7,1.264911064067352,1
 afeter,after,after,corrected,1,2026-10-18 7,1.365685424949238,1
 afogr,after,NA,rejected,NA,2026-10-18 7,NA,0
@@ -532,7 +532,7 @@ aret,art,art,corrected,1,2026-10-18 7,1.264911064067352,1
 arter,after,after,corrected,0.4,2026-10-18 7,NA,1
 arts,art,arts,reject (dif meaning),0,2026-10-18 7,NA,0
 artwo,art,NA,rejected,NA,2026-10-18 7,NA,0
-arty,art,art,corrected,1,2026-10-18 7,1,2
+arty,art,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 ary,art,ary,exact,0,2026-10-18 7,NA,0
 ascause,because,NA,rejected,2.2149276751963023,2026-10-18 7,NA,0
 at,art,at,reject (dif meaning),0,2026-10-18 7,NA,0
@@ -719,8 +719,8 @@ cace,face,cave,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 cared,red,cared,reject (dif meaning),0,2026-10-18 7,NA,0
 cea,sea,sea,corrected,0.5656854249492381,2026-10-18 7,1,2
 ceason,reason,reason,corrected,0.894427190999916,2026-10-18 7,2.8,1
-ced,red,ceg,corrected,0.8,2026-10-18 7,0.8,3
-ced,red,ceg,corrected,0.8,2026-10-18 7,0.8,3
+ced,red,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,3
+ced,red,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,3
 choicve,choice,choice,corrected,1,2026-10-18 7,4.149242250247064,1
 clack,black,clack,reject (dif meaning),0,2026-10-18 7,NA,0
 clack,black,clack,reject (dif meaning),0,2026-10-18 7,NA,0
@@ -730,10 +730,10 @@ colight,light,NA,rejected,NA,2026-10-18 7,NA,0
 commom,common,common,corrected,0.4,2026-10-18 7,3.2257980408983924,1
 commom,common,common,corrected,0.4,2026-10-18 7,3.2257980408983924,1
 commond,common,common,corrected,1,2026-10-18 7,2.8,1
-cve,cave,eve,corrected,0.8,2026-10-18 7,0.894427190999916,3
+cve,cave,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,3
 d,g,d,reject (dif meaning),0,2026-10-18 7,NA,0
 d,3d,d,reject (dif meaning),0,2026-10-18 7,NA,0
-dace,face,dave,corrected,0.4,2026-10-18 7,0.4,2
+dace,face,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
 dea,sea,dea,reject (dif meaning),0,2026-10-18 7,NA,0
 dea,sea,dea,reject (dif meaning),0,2026-10-18 7,NA,0
 ded,red,red,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
@@ -785,14 +785,14 @@ examle,example,example,corrected,1,2026-10-18 7,3.649242250247064,1
 f,g,f,reject (dif meaning),0,2026-10-18 7,NA,0
 face1,face,face,corrected,1,2026-10-18 7,NA,1
 facen,face,face,corrected,1,2026-10-18 7,NA,1
-fae,face,face,corrected,1,2026-10-18 7,1,2
-fae,face,face,corrected,1,2026-10-18 7,1,2
-fae,face,face,corrected,1,2026-10-18 7,1,2
-fae,face,face,corrected,1,2026-10-18 7,1,2
-fae,face,face,corrected,1,2026-10-18 7,1,2
-fae,face,face,corrected,1,2026-10-18 7,1,2
-fae,face,face,corrected,1,2026-10-18 7,1,2
-fae,face,face,corrected,1,2026-10-18 7,1,2
+fae,face,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+fae,face,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+fae,face,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+fae,face,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+fae,face,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+fae,face,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+fae,face,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+fae,face,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 fase,face,face,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
 fave,face,fave,exact,0,2026-10-18 7,NA,0
 fave,face,fave,exact,0,2026-10-18 7,NA,0
@@ -807,7 +807,7 @@ fdace,face,face,corrected,1,2026-10-18 7,NA,1
 fed,red,fed,reject (dif meaning),0,2026-10-18 7,NA,0
 fed,red,fed,reject (dif meaning),0,2026-10-18 7,NA,0
 fee,sea,fee,reject (dif meaning),0,2026-10-18 7,NA,0
-fesh,fresh,desh,corrected,0.4,2026-10-18 7,0.4,3
+fesh,fresh,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
 fgrest,forest,NA,rejected,1.6492422502470643,2026-10-18 7,2.4,0
 filest,forest,NA,rejected,2.4,2026-10-18 7,2.4,0
 fision,vision,vision,corrected,0.4,2026-10-18 7,2.8,1
@@ -844,7 +844,7 @@ futures,future,futures,reject (dif meaning),0,2026-10-18 7,NA,0
 futurestic,futuristic,NA,rejected,2,2026-10-18 7,NA,0
 fyture,future,future,corrected,0.4,2026-10-18 7,NA,1
 gace,face,face,corrected,0.4,2026-10-18 7,0.8,2
-gea,sea,gza,corrected,1.1313708498984762,2026-10-18 7,1.2000000000000002,1
+gea,sea,NA,rejected (ambiguous),1.1313708498984762,2026-10-18 7,1.2000000000000002,1
 ged,red,ged,reject (dif meaning),0,2026-10-18 7,NA,0
 get,not,get,reject (dif meaning),0,2026-10-18 7,NA,0
 get,not,get,reject (dif meaning),0,2026-10-18 7,NA,0
@@ -892,7 +892,7 @@ iook,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
 iook,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
 iook,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
 iook,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
-isd,iss,iss,corrected,0.4,2026-10-18 7,0.5,3
+isd,iss,NA,rejected (ambiguous),0.4,2026-10-18 7,0.5,3
 ist,mist,ist,reject (dif meaning),0,2026-10-18 7,NA,0
 jellt,jelly,jelly,corrected,0.4,2026-10-18 7,NA,1
 jellyf,jelly,jelly,corrected,1,2026-10-18 7,3.664911064067352,1
@@ -950,18 +950,18 @@ liook,look,look,corrected,1,2026-10-18 7,NA,1
 litht,light,light,corrected,0.4,2026-10-18 7,0.8,2
 llok,look,look,corrected,0.4,2026-10-18 7,NA,1
 llok,look,look,corrected,0.4,2026-10-18 7,NA,1
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
-lok,look,loka,corrected,1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
+lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,2,1
 lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,2,1
 lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,2,1
@@ -976,7 +976,7 @@ loog,look,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
 looh,look,look,corrected,0.8,2026-10-18 7,NA,1
 looj,look,look,corrected,0.4,2026-10-18 7,NA,1
 look i,look,NA,rejected,2.8944271909999157,2026-10-18 7,4.0492422502470635,0
-looka,look,loka,corrected,1,2026-10-18 7,1,2
+looka,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 looked,look,looked,reject (dif meaning),0,2026-10-18 7,NA,0
 lookk,look,look,corrected,1,2026-10-18 7,NA,1
 lookk,look,look,corrected,1,2026-10-18 7,NA,1
@@ -999,7 +999,7 @@ make,made,make,reject (dif meaning),0,2026-10-18 7,NA,0
 make,made,make,reject (dif meaning),0,2026-10-18 7,NA,0
 meade,made,made,corrected,1,2026-10-18 7,NA,1
 mede,made,made,corrected,0.894427190999916,2026-10-18 7,1.1313708498984762,2
-mest,best,best,corrected,0.8,2026-10-18 7,0.894427190999916,2
+mest,best,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 mile,mike,mile,reject (dif meaning),0,2026-10-18 7,NA,0
 mists,mist,mists,reject (dif meaning),0,2026-10-18 7,NA,0
 mlack,black,black,corrected,0.8,2026-10-18 7,1.264911064067352,1
@@ -1039,7 +1039,7 @@ nor,not,nor,reject (dif meaning),0,2026-10-18 7,NA,0
 nor,not,nor,reject (dif meaning),0,2026-10-18 7,NA,0
 not,hot,not,exact,0,2026-10-18 7,NA,0
 note,not,note,reject (dif meaning),0,2026-10-18 7,NA,0
-nots,not,not,corrected,1,2026-10-18 7,1,2
+nots,not,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 notso,not,NA,rejected,NA,2026-10-18 7,NA,0
 now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
 now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
@@ -1145,7 +1145,7 @@ redt,red,red,corrected,1,2026-10-18 7,NA,1
 ree,red,red,corrected,0.4,2026-10-18 7,0.894427190999916,3
 res,red,res,reject (dif meaning),0,2026-10-18 7,NA,0
 res,red,res,reject (dif meaning),0,2026-10-18 7,NA,0
-ret,not,red,corrected,0.894427190999916,2026-10-18 7,0.894427190999916,3
+ret,not,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,3
 rew,red,red,corrected,0.5656854249492381,2026-10-18 7,1.788854381999832,1
 ria,sea,ria,reject (dif meaning),0,2026-10-18 7,NA,0
 rid,red,rid,reject (dif meaning),0,2026-10-18 7,NA,0
@@ -1179,7 +1179,7 @@ seack,black,NA,rejected,NA,2026-10-18 7,NA,0
 seagu,sea,NA,rejected,NA,2026-10-18 7,NA,0
 seak,sea,sea,corrected,1,2026-10-18 7,NA,1
 seam,sea,seam,reject (dif meaning),0,2026-10-18 7,NA,0
-sear,sea,sea,corrected,1,2026-10-18 7,1,2
+sear,sea,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 seas,sea,seas,reject (dif meaning),0,2026-10-18 7,NA,0
 seas,sea,seas,reject (dif meaning),0,2026-10-18 7,NA,0
 seas,sea,seas,reject (dif meaning),0,2026-10-18 7,NA,0
@@ -1231,7 +1231,7 @@ smow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 smow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 smow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 smow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
-sn,s,osn,corrected,1,2026-10-18 7,1,2
+sn,s,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 snaw,snow,shaw,corrected,0.4,2026-10-18 7,2,1
 snbow,snow,snow,corrected,1,2026-10-18 7,NA,1
 snlw,snow,snow,corrected,0.4,2026-10-18 7,NA,1
@@ -1313,7 +1313,7 @@ vlack,black,black,corrected,0.4,2026-10-18 7,1.4422205101855958,1
 vlack,black,black,corrected,0.4,2026-10-18 7,1.4422205101855958,1
 vlack,black,black,corrected,0.4,2026-10-18 7,1.4422205101855958,1
 vook,look,NA,rejected,2,2026-10-18 7,NA,0
-vot,not,not,corrected,0.8,2026-10-18 7,0.894427190999916,2
+vot,not,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
 w,s,w,reject (dif meaning),0,2026-10-18 7,NA,0
 wam,iam,sam,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 waok,look,NA,rejected,NA,2026-10-18 7,NA,0

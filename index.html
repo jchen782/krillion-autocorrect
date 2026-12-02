@@ -2689,24 +2689,39 @@ window.Quarto = {
 <span id="cb7-123"><a href="#cb7-123" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-124"><a href="#cb7-124" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(valid_idx) <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
 <span id="cb7-125"><a href="#cb7-125" aria-hidden="true" tabindex="-1"></a>        best_valid <span class="ot">&lt;-</span> valid_idx[<span class="fu">which.min</span>(fine_distances[valid_idx])]</span>
-<span id="cb7-126"><a href="#cb7-126" aria-hidden="true" tabindex="-1"></a>        best_original_idx <span class="ot">&lt;-</span> shortlist_original_indices[best_valid]</span>
-<span id="cb7-127"><a href="#cb7-127" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
-<span id="cb7-128"><a href="#cb7-128" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> clean_answers[best_original_idx],</span>
-<span id="cb7-129"><a href="#cb7-129" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;corrected&quot;</span>,</span>
-<span id="cb7-130"><a href="#cb7-130" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">unname</span>(fine_distances[best_valid]),</span>
-<span id="cb7-131"><a href="#cb7-131" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> second_best_dist,</span>
-<span id="cb7-132"><a href="#cb7-132" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid =</span> <span class="fu">length</span>(valid_idx)</span>
-<span id="cb7-133"><a href="#cb7-133" aria-hidden="true" tabindex="-1"></a>        ))</span>
-<span id="cb7-134"><a href="#cb7-134" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb7-135"><a href="#cb7-135" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-136"><a href="#cb7-136" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">list</span>(</span>
-<span id="cb7-137"><a href="#cb7-137" aria-hidden="true" tabindex="-1"></a>        <span class="at">matched_answer =</span> <span class="cn">NULL</span>,</span>
-<span id="cb7-138"><a href="#cb7-138" aria-hidden="true" tabindex="-1"></a>        <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>,</span>
-<span id="cb7-139"><a href="#cb7-139" aria-hidden="true" tabindex="-1"></a>        <span class="at">distance =</span> <span class="fu">min</span>(fine_distances, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb7-140"><a href="#cb7-140" aria-hidden="true" tabindex="-1"></a>        <span class="at">second_best_distance =</span> second_best_dist,</span>
-<span id="cb7-141"><a href="#cb7-141" aria-hidden="true" tabindex="-1"></a>        <span class="at">num_valid =</span> <span class="dv">0</span>L</span>
-<span id="cb7-142"><a href="#cb7-142" aria-hidden="true" tabindex="-1"></a>    ))</span>
-<span id="cb7-143"><a href="#cb7-143" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb7-126"><a href="#cb7-126" aria-hidden="true" tabindex="-1"></a>        best_dist  <span class="ot">&lt;-</span> <span class="fu">unname</span>(fine_distances[best_valid])</span>
+<span id="cb7-127"><a href="#cb7-127" aria-hidden="true" tabindex="-1"></a>        best_len   <span class="ot">&lt;-</span> <span class="fu">nchar</span>(shortlist_answers[best_valid])</span>
+<span id="cb7-128"><a href="#cb7-128" aria-hidden="true" tabindex="-1"></a>        margin     <span class="ot">&lt;-</span> <span class="cf">if</span> (<span class="fu">is.na</span>(second_best_dist)) <span class="cn">Inf</span> <span class="cf">else</span> second_best_dist <span class="sc">-</span> best_dist</span>
+<span id="cb7-129"><a href="#cb7-129" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-130"><a href="#cb7-130" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Reject ambiguous ties on short answers (e.g. &quot;dace&quot; -&gt; &quot;dave&quot; vs &quot;face&quot;)</span></span>
+<span id="cb7-131"><a href="#cb7-131" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> (best_len <span class="sc">&lt;=</span> <span class="dv">4</span> <span class="sc">&amp;&amp;</span> margin <span class="sc">&lt;</span> <span class="fl">0.1</span>) {</span>
+<span id="cb7-132"><a href="#cb7-132" aria-hidden="true" tabindex="-1"></a>            <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-133"><a href="#cb7-133" aria-hidden="true" tabindex="-1"></a>                <span class="at">matched_answer =</span> <span class="cn">NULL</span>,</span>
+<span id="cb7-134"><a href="#cb7-134" aria-hidden="true" tabindex="-1"></a>                <span class="at">confidence =</span> <span class="st">&quot;rejected (ambiguous)&quot;</span>,</span>
+<span id="cb7-135"><a href="#cb7-135" aria-hidden="true" tabindex="-1"></a>                <span class="at">distance =</span> best_dist,</span>
+<span id="cb7-136"><a href="#cb7-136" aria-hidden="true" tabindex="-1"></a>                <span class="at">second_best_distance =</span> second_best_dist,</span>
+<span id="cb7-137"><a href="#cb7-137" aria-hidden="true" tabindex="-1"></a>                <span class="at">num_valid =</span> <span class="fu">length</span>(valid_idx)</span>
+<span id="cb7-138"><a href="#cb7-138" aria-hidden="true" tabindex="-1"></a>            ))</span>
+<span id="cb7-139"><a href="#cb7-139" aria-hidden="true" tabindex="-1"></a>        }</span>
+<span id="cb7-140"><a href="#cb7-140" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-141"><a href="#cb7-141" aria-hidden="true" tabindex="-1"></a>        best_original_idx <span class="ot">&lt;-</span> shortlist_original_indices[best_valid]</span>
+<span id="cb7-142"><a href="#cb7-142" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-143"><a href="#cb7-143" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> clean_answers[best_original_idx],</span>
+<span id="cb7-144"><a href="#cb7-144" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;corrected&quot;</span>,</span>
+<span id="cb7-145"><a href="#cb7-145" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> best_dist,</span>
+<span id="cb7-146"><a href="#cb7-146" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> second_best_dist,</span>
+<span id="cb7-147"><a href="#cb7-147" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid =</span> <span class="fu">length</span>(valid_idx)</span>
+<span id="cb7-148"><a href="#cb7-148" aria-hidden="true" tabindex="-1"></a>        ))</span>
+<span id="cb7-149"><a href="#cb7-149" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-150"><a href="#cb7-150" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-151"><a href="#cb7-151" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-152"><a href="#cb7-152" aria-hidden="true" tabindex="-1"></a>        <span class="at">matched_answer =</span> <span class="cn">NULL</span>,</span>
+<span id="cb7-153"><a href="#cb7-153" aria-hidden="true" tabindex="-1"></a>        <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>,</span>
+<span id="cb7-154"><a href="#cb7-154" aria-hidden="true" tabindex="-1"></a>        <span class="at">distance =</span> <span class="fu">min</span>(fine_distances, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb7-155"><a href="#cb7-155" aria-hidden="true" tabindex="-1"></a>        <span class="at">second_best_distance =</span> second_best_dist,</span>
+<span id="cb7-156"><a href="#cb7-156" aria-hidden="true" tabindex="-1"></a>        <span class="at">num_valid =</span> <span class="dv">0</span>L</span>
+<span id="cb7-157"><a href="#cb7-157" aria-hidden="true" tabindex="-1"></a>    ))</span>
+<span id="cb7-158"><a href="#cb7-158" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <hr>
@@ -3048,15 +3063,15 @@ window.Quarto = {
 <td style="text-align: right;">1</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">3863</td>
-<td style="text-align: left;">32.1%</td>
+<td style="text-align: right;">3049</td>
+<td style="text-align: left;">25.3%</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">1</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">5608</td>
-<td style="text-align: left;">46.5%</td>
+<td style="text-align: right;">5270</td>
+<td style="text-align: left;">43.7%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">1</td>
@@ -3066,25 +3081,39 @@ window.Quarto = {
 <td style="text-align: left;">21.4%</td>
 </tr>
 <tr class="even">
-<td style="text-align: right;">2</td>
-<td style="text-align: left;">corrected</td>
-<td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">90993</td>
-<td style="text-align: left;">36.3%</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">1152</td>
+<td style="text-align: left;">9.6%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">2</td>
 <td style="text-align: left;">corrected</td>
-<td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">520</td>
-<td style="text-align: left;">0.2%</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">78311</td>
+<td style="text-align: left;">31.2%</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">510</td>
+<td style="text-align: left;">0.2%</td>
+</tr>
+<tr class="odd">
 <td style="text-align: right;">2</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
 <td style="text-align: right;">159303</td>
 <td style="text-align: left;">63.5%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">12692</td>
+<td style="text-align: left;">5.1%</td>
 </tr>
 </tbody>
 </table>
@@ -3143,13 +3172,18 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">corrected</td>
-<td style="text-align: right;">12678</td>
-<td style="text-align: left;">9.5%</td>
+<td style="text-align: right;">12343</td>
+<td style="text-align: left;">9.2%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">rejected</td>
 <td style="text-align: right;">120985</td>
 <td style="text-align: left;">90.5%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: right;">335</td>
+<td style="text-align: left;">0.3%</td>
 </tr>
 </tbody>
 </table>
@@ -3212,15 +3246,15 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">79</td>
-<td style="text-align: left;">8.8%</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: left;">6.2%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">636</td>
-<td style="text-align: left;">70.6%</td>
+<td style="text-align: right;">619</td>
+<td style="text-align: left;">68.7%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">FALSE</td>
@@ -3237,13 +3271,20 @@ window.Quarto = {
 <td style="text-align: left;">19.8%</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: left;">4.4%</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;">TRUE</td>
 <td style="text-align: left;">exact</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: right;">17</td>
 <td style="text-align: left;">3.9%</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">TRUE</td>
 <td style="text-align: left;">reject (dif meaning)</td>
 <td style="text-align: left;">FALSE</td>
@@ -3312,15 +3353,15 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">10</td>
-<td style="text-align: left;">2.3%</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">1.8%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">349</td>
-<td style="text-align: left;">80.6%</td>
+<td style="text-align: right;">348</td>
+<td style="text-align: left;">80.4%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">FALSE</td>
@@ -3337,13 +3378,20 @@ window.Quarto = {
 <td style="text-align: left;">16.4%</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">0.7%</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;">TRUE</td>
 <td style="text-align: left;">exact</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: left;">2.1%</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">TRUE</td>
 <td style="text-align: left;">reject (dif meaning)</td>
 <td style="text-align: left;">FALSE</td>
@@ -3490,16 +3538,16 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">10</td>
-<td style="text-align: left;">2.3%</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">1.8%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">GitHub Typo Corpus</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">349</td>
-<td style="text-align: left;">80.6%</td>
+<td style="text-align: right;">348</td>
+<td style="text-align: left;">80.4%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">GitHub Typo Corpus</td>
@@ -3519,13 +3567,21 @@ window.Quarto = {
 </tr>
 <tr class="odd">
 <td style="text-align: left;">GitHub Typo Corpus</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">0.7%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">GitHub Typo Corpus</td>
 <td style="text-align: left;">TRUE</td>
 <td style="text-align: left;">exact</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: left;">2.1%</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">GitHub Typo Corpus</td>
 <td style="text-align: left;">TRUE</td>
 <td style="text-align: left;">reject (dif meaning)</td>
@@ -3533,23 +3589,23 @@ window.Quarto = {
 <td style="text-align: right;">185</td>
 <td style="text-align: left;">97.9%</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;">MSR Keystroke Pairs</td>
-<td style="text-align: left;">FALSE</td>
-<td style="text-align: left;">corrected</td>
-<td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">79</td>
-<td style="text-align: left;">8.8%</td>
-</tr>
 <tr class="even">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
-<td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">636</td>
-<td style="text-align: left;">70.6%</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: left;">6.2%</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">619</td>
+<td style="text-align: left;">68.7%</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">exact</td>
@@ -3557,13 +3613,21 @@ window.Quarto = {
 <td style="text-align: right;">8</td>
 <td style="text-align: left;">0.9%</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
 <td style="text-align: right;">178</td>
 <td style="text-align: left;">19.8%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: left;">4.4%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
@@ -3643,7 +3707,7 @@ window.Quarto = {
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: right;">14</td>
-<td style="text-align: left;">0.5%</td>
+<td style="text-align: left;">0.4%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">GitHub Typo Corpus</td>
@@ -3674,39 +3738,53 @@ window.Quarto = {
 <td style="text-align: left;">14.7%</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">MSR Keystroke Pairs</td>
-<td style="text-align: left;">corrected</td>
-<td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">11</td>
-<td style="text-align: left;">2.4%</td>
+<td style="text-align: left;">GitHub Typo Corpus</td>
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">0.1%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">corrected</td>
-<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">FALSE</td>
 <td style="text-align: right;">11</td>
-<td style="text-align: left;">66.0%</td>
+<td style="text-align: left;">2.0%</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">65.6%</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">exact</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: right;">11</td>
 <td style="text-align: left;">0.4%</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">reject (dif meaning)</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: right;">11</td>
 <td style="text-align: left;">17.7%</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
 <td style="text-align: right;">11</td>
 <td style="text-align: left;">13.5%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">0.8%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Multi-Word (nlpaug)</td>
@@ -3753,8 +3831,8 @@ window.Quarto = {
 <tr class="odd">
 <td style="text-align: left;">Archive Collisions (No Veto)</td>
 <td style="text-align: left;">corrected</td>
-<td style="text-align: right;">100984</td>
-<td style="text-align: left;">38.4%</td>
+<td style="text-align: right;">87140</td>
+<td style="text-align: left;">33.2%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Archive Collisions (No Veto)</td>
@@ -3763,16 +3841,28 @@ window.Quarto = {
 <td style="text-align: left;">61.6%</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">OOV OSA &lt;= 2 Near-Misses</td>
-<td style="text-align: left;">corrected</td>
-<td style="text-align: right;">12678</td>
-<td style="text-align: left;">9.5%</td>
+<td style="text-align: left;">Archive Collisions (No Veto)</td>
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: right;">13844</td>
+<td style="text-align: left;">5.3%</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;">OOV OSA &lt;= 2 Near-Misses</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: right;">12343</td>
+<td style="text-align: left;">9.2%</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;">OOV OSA &lt;= 2 Near-Misses</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: right;">120985</td>
 <td style="text-align: left;">90.5%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">OOV OSA &lt;= 2 Near-Misses</td>
+<td style="text-align: left;">rejected (ambiguous)</td>
+<td style="text-align: right;">335</td>
+<td style="text-align: left;">0.3%</td>
 </tr>
 </tbody>
 </table>

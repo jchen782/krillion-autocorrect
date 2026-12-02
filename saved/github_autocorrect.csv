@@ -318,7 +318,7 @@ reseted,reset,3,NA,rejected,2.5313708498984764,2026-10-18 7,NA,0
 sl,slf,3,sl,exact,0,2026-10-18 7,NA,0
 task,future,3,task,reject (dif meaning),0,2026-10-18 7,NA,0
 vecctor,vector,3,vector,corrected,1,2026-10-18 7,NA,1
-vg,vega,3,g,corrected,1,2026-10-18 7,1,3
+vg,vega,3,NA,rejected (ambiguous),1,2026-10-18 7,1,3
 aim,iam,2,aim,reject (dif meaning),0,2026-10-18 7,NA,0
 aoache,apache,2,apache,corrected,0.4,2026-10-18 7,NA,1
 appache,apache,2,apache,corrected,1,2026-10-18 7,NA,1
@@ -531,7 +531,7 @@ lite,light,1,lite,reject (dif meaning),0,2026-10-18 7,NA,0
 log,slf,1,log,reject (dif meaning),0,2026-10-18 7,NA,0
 login,logic,1,login,reject (dif meaning),0,2026-10-18 7,NA,0
 logix,logic,1,logic,corrected,0.4,2026-10-18 7,NA,1
-lok,look,1,loka,corrected,1,2026-10-18 7,1,2
+lok,look,1,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 loogic,logic,1,logic,corrected,1,2026-10-18 7,1.365685424949238,1
 looke,look,1,look,corrected,1,2026-10-18 7,NA,1
 looked,look,1,looked,reject (dif meaning),0,2026-10-18 7,NA,0
@@ -549,7 +549,7 @@ nnot,not,1,not,corrected,1,2026-10-18 7,NA,1
 nod,not,1,nod,reject (dif meaning),0,2026-10-18 7,NA,0
 nog,not,1,nog,exact,0,2026-10-18 7,NA,0
 none,not,1,none,reject (dif meaning),0,2026-10-18 7,NA,0
-nots,not,1,not,corrected,1,2026-10-18 7,1,2
+nots,not,1,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 notw,not,1,not,corrected,1,2026-10-18 7,NA,1
 nv,nav,1,nv,reject (dif meaning),0,2026-10-18 7,NA,0
 oapl,opal,1,opal,corrected,0.5,2026-10-18 7,NA,1
