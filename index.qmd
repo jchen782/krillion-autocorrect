@@ -322,11 +322,26 @@ autocorrect_optimized <- function(
 
     if (length(valid_idx) > 0) {
         best_valid <- valid_idx[which.min(fine_distances[valid_idx])]
+        best_dist  <- unname(fine_distances[best_valid])
+        best_len   <- nchar(shortlist_answers[best_valid])
+        margin     <- if (is.na(second_best_dist)) Inf else second_best_dist - best_dist
+
+        # Reject ambiguous ties on short answers (e.g. "dace" -> "dave" vs "face")
+        if (best_len <= 4 && margin < 0.1) {
+            return(list(
+                matched_answer = NULL,
+                confidence = "rejected (ambiguous)",
+                distance = best_dist,
+                second_best_distance = second_best_dist,
+                num_valid = length(valid_idx)
+            ))
+        }
+
         best_original_idx <- shortlist_original_indices[best_valid]
         return(list(
             matched_answer = clean_answers[best_original_idx],
             confidence = "corrected",
-            distance = unname(fine_distances[best_valid]),
+            distance = best_dist,
             second_best_distance = second_best_dist,
             num_valid = length(valid_idx)
         ))
@@ -818,7 +833,7 @@ bind_rows(
 
 ## Thoughts, Limitations & Future Work
 
-* **Global Distractor Veto vs. Over-Blocking:** Adding high-frequency English words (`wordfreq` top 20k) and dropping `"deep cut"` / `"krillion"` tiers from `clean_other` sharply reduced false corrections on common words (`"full"`, `"none"`, `"hear"`) while recovering real typos previously blocked by niche aliases (`"fae"` → `"face"`). On hard out-of-vocabulary `OSA <= 2` near-misses (`fp_oov_results`), the edit-distance rules alone still rejected **88.8%** (`118,655 / 133,663`), letting only **11.2%** (`15,008`) through.
+* **Global Distractor Veto vs. Over-Blocking:** Adding high-frequency English words (`wordfreq` top 20k) and dropping `"deep cut"` / `"krillion"` tiers from `clean_other` sharply reduced false corrections on common words (`"full"`, `"none"`, `"hear"`) while recovering real typos previously blocked by niche aliases (`"fae"` → `"face"`). On hard out-of-vocabulary `OSA <= 2` near-misses (`fp_oov_results`), the edit-distance rules alone still rejected **90.5%** (`120,985 / 133,663`), letting only **9.5%** (`12,678`) through.
 * **Exact Shortlist & Tie-Breaking in Huge Prompts:** Filtering candidates by the exact `0.4 * OSA <= max_dist(L)` lower bound avoids arbitrary top-15 tie drops in prompts with thousands of short answers, and pre-sorting `clean_answers` by `points` ascending (via `prep_prompt_answers()`) breaks ties in favor of common answers over obscure ones.
 * **Phonetic & Orthographic Errors:** Keyboard distance excels on motor slips (`"s4ephen colbret"` → `"stephen colbert"`) but cannot rescue pronunciation-based misspellings like `"fuschia"` → `"fuchsia"`. Adding Double Metaphone as a secondary discount (guarded by `clean_other` to prevent homophones like `"bear"`/`"bare"`) is a natural next improvement.
 * **Keyboard Layouts & Singular/Plural Variants:** Users on mobile swipe or non-QWERTY layouts (e.g., Dvorak, AZERTY) won't follow QWERTY adjacency weights, and singular/plural pairs (`"dogs"` vs `"dog"`) can still trigger `"reject (dif meaning)"` if the plural appeared in another prompt.
