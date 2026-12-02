@@ -3,33 +3,33 @@ begale,beagle,beagle,corrected,0.5,2026-07-17 7,NA,1
 begle,beagle,beagle,corrected,1,2026-07-17 7,NA,1
 pomerawian,pomeranian,NA,rejected,1.788854381999832,2026-07-17 7,NA,0
 ratatoulle,ratatouille,ratatouille,corrected,1,2026-07-28 7,NA,1
-cal,coal,cal,reject (dif meaning),0,2026-08-17 5,NA,0
+cal,coal,NA,reject (dif meaning),NA,2026-08-17 5,NA,0
 calk,chalk,chalk,corrected,1,2026-08-17 5,NA,1
 chauk,chalk,chalk,corrected,0.894427190999916,2026-08-17 5,NA,1
 dsilver,silver,silver,corrected,1,2026-08-17 5,NA,1
 gild,gold,gold,corrected,0.4,2026-08-17 5,NA,1
 godld,gold,gold,corrected,1,2026-08-17 5,NA,1
 golg,gold,gold,corrected,0.8,2026-08-17 5,NA,1
-good,gold,good,reject (dif meaning),0,2026-08-17 5,NA,0
+good,gold,NA,reject (dif meaning),NA,2026-08-17 5,NA,0
 iler,silver,NA,rejected,NA,2026-08-17 5,NA,0
 ilver,silver,silver,corrected,1,2026-08-17 5,NA,1
 ilver,silver,silver,corrected,1,2026-08-17 5,NA,1
 limetone,limestone,limestone,corrected,1,2026-08-17 5,NA,1
 rube,ruby,NA,rejected,1.2000000000000002,2026-08-17 5,NA,0
-selver,silver,NA,rejected,2,2026-08-17 5,3.6,0
+selver,silver,NA,rejected,2,2026-08-17 5,NA,0
 sivlver,silver,silver,corrected,1,2026-08-17 5,NA,1
 turqouoise,turquoise,turquoise,corrected,1,2026-08-17 5,NA,1
-bts,its,bts,reject (dif meaning),0,2026-08-27 5,NA,0
-bts,its,bts,reject (dif meaning),0,2026-08-27 5,NA,0
+bts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+bts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
 dus,its,NA,rejected,NA,2026-08-27 5,NA,0
 ens,its,NA,rejected,NA,2026-08-27 5,NA,0
-ets,its,NA,rejected,1.788854381999832,2026-08-27 5,2,0
-ets,its,NA,rejected,1.788854381999832,2026-08-27 5,2,0
+ets,its,NA,rejected,1.788854381999832,2026-08-27 5,NA,0
+ets,its,NA,rejected,1.788854381999832,2026-08-27 5,NA,0
 fedore,fedora,fedora,corrected,0.894427190999916,2026-08-27 5,NA,1
-fts,its,NA,rejected,1.264911064067352,2026-08-27 5,1.6492422502470643,0
+fts,its,NA,rejected,1.264911064067352,2026-08-27 5,NA,0
 haits,its,NA,rejected,NA,2026-08-27 5,NA,0
-his,its,his,reject (dif meaning),0,2026-08-27 5,NA,0
-hits,its,hits,reject (dif meaning),0,2026-08-27 5,NA,0
+his,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+hits,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
 hts,its,mts,corrected,0.5656854249492381,2026-08-27 5,0.894427190999916,2
 hts,its,mts,corrected,0.5656854249492381,2026-08-27 5,0.894427190999916,2
 hts,its,mts,corrected,0.5656854249492381,2026-08-27 5,0.894427190999916,2
@@ -40,21 +40,21 @@ hts,its,mts,corrected,0.5656854249492381,2026-08-27 5,0.894427190999916,2
 hts,its,mts,corrected,0.5656854249492381,2026-08-27 5,0.894427190999916,2
 iis,its,NA,rejected,1.2000000000000002,2026-08-27 5,NA,0
 iks,its,NA,rejected,1.264911064067352,2026-08-27 5,NA,0
-ins,its,ins,reject (dif meaning),0,2026-08-27 5,NA,0
-ins,its,ins,reject (dif meaning),0,2026-08-27 5,NA,0
-irs,its,irs,reject (dif meaning),0,2026-08-27 5,NA,0
-irs,its,irs,reject (dif meaning),0,2026-08-27 5,NA,0
-irs,its,irs,reject (dif meaning),0,2026-08-27 5,NA,0
-is,its,is,reject (dif meaning),0,2026-08-27 5,NA,0
-is,its,is,reject (dif meaning),0,2026-08-27 5,NA,0
-is,its,is,reject (dif meaning),0,2026-08-27 5,NA,0
-is,its,is,reject (dif meaning),0,2026-08-27 5,NA,0
-is,its,is,reject (dif meaning),0,2026-08-27 5,NA,0
-is,its,is,reject (dif meaning),0,2026-08-27 5,NA,0
-is,its,is,reject (dif meaning),0,2026-08-27 5,NA,0
-is,its,is,reject (dif meaning),0,2026-08-27 5,NA,0
-is,its,is,reject (dif meaning),0,2026-08-27 5,NA,0
-iss,its,iss,reject (dif meaning),0,2026-08-27 5,NA,0
+ins,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ins,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+irs,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+irs,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+irs,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+is,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+is,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+is,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+is,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+is,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+is,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+is,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+is,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+is,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+iss,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
 ists,its,its,corrected,1,2026-08-27 5,NA,1
 itw,its,its,corrected,0.4,2026-08-27 5,NA,1
 it s,its,its,corrected,1,2026-08-27 5,NA,1
@@ -70,38 +70,38 @@ its2,its,its,corrected,1,2026-08-27 5,NA,1
 itsc,its,its,corrected,1,2026-08-27 5,NA,1
 itw,its,its,corrected,0.4,2026-08-27 5,NA,1
 iys,its,its,corrected,0.4,2026-08-27 5,NA,1
-kits,its,kits,reject (dif meaning),0,2026-08-27 5,NA,0
+kits,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
 oits,its,its,corrected,1,2026-08-27 5,NA,1
 ots,its,its,corrected,0.4,2026-08-27 5,1.1313708498984762,2
 pivs,its,NA,rejected,NA,2026-08-27 5,NA,0
-sts,its,NA,rejected,2,2026-08-27 5,2,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
-tis,its,tis,reject (dif meaning),0,2026-08-27 5,NA,0
-tits,its,tits,reject (dif meaning),0,2026-08-27 5,NA,0
-tits,its,tits,reject (dif meaning),0,2026-08-27 5,NA,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
-ts,its,ts,reject (dif meaning),0,2026-08-27 5,NA,0
+sts,its,NA,rejected,2,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+tis,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+tits,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+tits,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
+ts,its,NA,reject (dif meaning),NA,2026-08-27 5,NA,0
 uits,its,its,corrected,1,2026-08-27 5,NA,1
 ves,its,NA,rejected,1.788854381999832,2026-08-27 5,NA,0
-vts,its,NA,rejected (ambiguous),1.1313708498984762,2026-08-27 5,1.2000000000000002,1
-wts,its,NA,rejected,2,2026-08-27 5,2,0
-wts,its,NA,rejected,2,2026-08-27 5,2,0
-wts,its,NA,rejected,2,2026-08-27 5,2,0
+vts,its,vms,corrected,1.1313708498984762,2026-08-27 5,NA,1
+wts,its,NA,rejected,2,2026-08-27 5,NA,0
+wts,its,NA,rejected,2,2026-08-27 5,NA,0
+wts,its,NA,rejected,2,2026-08-27 5,NA,0
 yts,its,NA,rejected (ambiguous),0.8,2026-08-27 5,0.894427190999916,2
 yts,its,NA,rejected (ambiguous),0.8,2026-08-27 5,0.894427190999916,2
 euba,cuba,cuba,corrected,0.8,2026-09-04 5,NA,1
-i8eland,iceland,NA,rejected,2,2026-09-04 5,2.365685424949238,0
-icland,iceland,iceland,corrected,1,2026-09-04 5,2.2,1
+i8eland,iceland,NA,rejected,2,2026-09-04 5,NA,0
+icland,iceland,iceland,corrected,1,2026-09-04 5,NA,1
 itaaly,italy,italy,corrected,1,2026-09-04 5,NA,1
-iundia,india,india,corrected,1,2026-09-04 5,2.6,1
+iundia,india,india,corrected,1,2026-09-04 5,NA,1
 mecico,mexico,mexico,corrected,0.4,2026-09-04 5,NA,1
 mexic,mexico,mexico,corrected,1,2026-09-04 5,NA,1
 seden,sweden,sweden,corrected,1,2026-09-04 5,NA,1
@@ -109,19 +109,19 @@ taly,italy,italy,corrected,1,2026-09-04 5,NA,1
 vietmam,vietnam,vietnam,corrected,0.4,2026-09-04 5,NA,1
 viewnam,vietnam,vietnam,corrected,1.2000000000000002,2026-09-04 5,NA,1
 auro,aura,NA,rejected,2,2026-09-07 3,NA,0
-bae,bare,bae,reject (dif meaning),0,2026-09-07 3,NA,0
-bear,bare,bear,reject (dif meaning),0,2026-09-07 3,NA,0
+bae,bare,NA,reject (dif meaning),NA,2026-09-07 3,NA,0
+bear,bare,NA,reject (dif meaning),NA,2026-09-07 3,NA,0
 beare,bare,bare,corrected,1,2026-09-07 3,NA,1
 beare,bare,bare,corrected,1,2026-09-07 3,NA,1
 bere,bare,bare,corrected,0.894427190999916,2026-09-07 3,NA,1
 geea,geez,geez,corrected,0.4,2026-09-07 3,NA,1
 nham,nam,nam,corrected,1,2026-09-07 3,NA,1
-waking,waling,waking,reject (dif meaning),0,2026-09-07 3,NA,0
+waking,waling,NA,reject (dif meaning),NA,2026-09-07 3,NA,0
 aduck,duck,duck,corrected,1,2026-09-13 2,NA,1
 aog,dog,dog,corrected,0.8,2026-09-13 2,NA,1
-at,bat,at,reject (dif meaning),0,2026-09-13 2,NA,0
+at,bat,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 bubbit,rabbit,NA,rejected,2.8944271909999157,2026-09-13 2,NA,0
-came,camel,came,reject (dif meaning),0,2026-09-13 2,NA,0
+came,camel,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 camer,camel,NA,rejected,2,2026-09-13 2,NA,0
 camml,camel,NA,rejected,1.788854381999832,2026-09-13 2,NA,0
 canel,camel,camel,corrected,0.4,2026-09-13 2,NA,1
@@ -130,29 +130,29 @@ cmel,camel,camel,corrected,1,2026-09-13 2,NA,1
 cog,dog,dog,corrected,0.4,2026-09-13 2,NA,1
 cuck,duck,duck,corrected,0.4,2026-09-13 2,NA,1
 dag,dog,NA,rejected,2,2026-09-13 2,NA,0
-dear,deer,dear,reject (dif meaning),0,2026-09-13 2,NA,0
+dear,deer,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 deeri,deer,deer,corrected,1,2026-09-13 2,NA,1
 deetr,deer,deer,corrected,1,2026-09-13 2,NA,1
 dg,dog,dog,corrected,1,2026-09-13 2,NA,1
 dgog,dog,dog,corrected,1,2026-09-13 2,NA,1
-dod,dog,dod,reject (dif meaning),0,2026-09-13 2,NA,0
-dod,dog,dod,reject (dif meaning),0,2026-09-13 2,NA,0
-dod,dog,dod,reject (dif meaning),0,2026-09-13 2,NA,0
-doe,dog,doe,reject (dif meaning),0,2026-09-13 2,NA,0
+dod,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+dod,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+dod,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+doe,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 dof,dog,dog,corrected,0.4,2026-09-13 2,NA,1
 dof g,dog,NA,rejected,NA,2026-09-13 2,NA,0
-dogs,dog,dogs,reject (dif meaning),0,2026-09-13 2,NA,0
+dogs,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 dogwa,dog,NA,rejected,NA,2026-09-13 2,NA,0
 doig,dog,dog,corrected,1,2026-09-13 2,NA,1
-don,dog,don,reject (dif meaning),0,2026-09-13 2,NA,0
+don,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 dorse,horse,horse,corrected,1.2000000000000002,2026-09-13 2,NA,1
-dos,dog,dos,reject (dif meaning),0,2026-09-13 2,NA,0
-dos,dog,dos,reject (dif meaning),0,2026-09-13 2,NA,0
-dot,dog,dot,reject (dif meaning),0,2026-09-13 2,NA,0
-dow,dog,dow,reject (dif meaning),0,2026-09-13 2,NA,0
-dow,dog,dow,reject (dif meaning),0,2026-09-13 2,NA,0
+dos,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+dos,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+dot,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+dow,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+dow,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 doy,dog,dog,corrected,0.5656854249492381,2026-09-13 2,NA,1
-ducks,duck,ducks,reject (dif meaning),0,2026-09-13 2,NA,0
+ducks,duck,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 dur,dog,NA,rejected,NA,2026-09-13 2,NA,0
 eaagle,eagle,eagle,corrected,1,2026-09-13 2,NA,1
 eacle,eagle,eagle,corrected,0.894427190999916,2026-09-13 2,NA,1
@@ -161,7 +161,7 @@ earle,eagle,eagle,corrected,0.5656854249492381,2026-09-13 2,NA,1
 egle,eagle,eagle,corrected,1,2026-09-13 2,NA,1
 facon,falcon,falcon,corrected,1,2026-09-13 2,NA,1
 flalcon,falcon,falcon,corrected,1,2026-09-13 2,NA,1
-fog,dog,fog,reject (dif meaning),0,2026-09-13 2,NA,0
+fog,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 goer,deer,NA,rejected,NA,2026-09-13 2,NA,0
 gog,dog,dog,corrected,0.8,2026-09-13 2,NA,1
 gog,dog,dog,corrected,0.8,2026-09-13 2,NA,1
@@ -182,12 +182,12 @@ hirse,horse,horse,corrected,0.4,2026-09-13 2,NA,1
 hoese,horse,horse,corrected,0.4,2026-09-13 2,NA,1
 hoese,horse,horse,corrected,0.4,2026-09-13 2,NA,1
 hoorce,horse,NA,rejected,NA,2026-09-13 2,NA,0
-hore,horse,horse,corrected,1,2026-09-13 2,2,1
-hore,horse,horse,corrected,1,2026-09-13 2,2,1
+hore,horse,horse,corrected,1,2026-09-13 2,NA,1
+hore,horse,horse,corrected,1,2026-09-13 2,NA,1
 horst,horse,horse,corrected,0.8,2026-09-13 2,NA,1
 horze,horse,horse,corrected,0.5656854249492381,2026-09-13 2,NA,1
-hose,horse,hose,reject (dif meaning),0,2026-09-13 2,NA,0
-hose,horse,hose,reject (dif meaning),0,2026-09-13 2,NA,0
+hose,horse,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+hose,horse,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 hourse,horse,horse,corrected,1,2026-09-13 2,NA,1
 hourse,horse,horse,corrected,1,2026-09-13 2,NA,1
 hourse,horse,horse,corrected,1,2026-09-13 2,NA,1
@@ -197,16 +197,16 @@ hummingbid,hummingbird,hummingbird,corrected,1,2026-09-13 2,NA,1
 hummingburd,hummingbird,hummingbird,corrected,0.4,2026-09-13 2,NA,1
 iger,tiger,tiger,corrected,1,2026-09-13 2,NA,1
 juck,duck,NA,rejected,1.6,2026-09-13 2,NA,0
-liger,tiger,liger,reject (dif meaning),0,2026-09-13 2,NA,0
+liger,tiger,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 lioer,tiger,NA,rejected,NA,2026-09-13 2,NA,0
-log,dog,log,reject (dif meaning),0,2026-09-13 2,NA,0
+log,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 lon,lion,lion,corrected,1,2026-09-13 2,NA,1
 lon,lion,lion,corrected,1,2026-09-13 2,NA,1
 lon,lion,lion,corrected,1,2026-09-13 2,NA,1
-lyon,lion,lyon,reject (dif meaning),0,2026-09-13 2,NA,0
-og,dog,og,reject (dif meaning),0,2026-09-13 2,NA,0
-og,dog,og,reject (dif meaning),0,2026-09-13 2,NA,0
-og,dog,og,reject (dif meaning),0,2026-09-13 2,NA,0
+lyon,lion,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+og,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+og,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+og,dog,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 orse,horse,horse,corrected,1,2026-09-13 2,NA,1
 orse,horse,horse,corrected,1,2026-09-13 2,NA,1
 pamel,camel,NA,rejected,2,2026-09-13 2,NA,0
@@ -218,7 +218,7 @@ rabit,rabbit,rabbit,corrected,1,2026-09-13 2,NA,1
 rabit,rabbit,rabbit,corrected,1,2026-09-13 2,NA,1
 rabit,rabbit,rabbit,corrected,1,2026-09-13 2,NA,1
 sawn,swan,swan,corrected,0.5,2026-09-13 2,NA,1
-sean,swan,sean,reject (dif meaning),0,2026-09-13 2,NA,0
+sean,swan,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 shakrk,shark,shark,corrected,1,2026-09-13 2,NA,1
 sian,swan,NA,rejected,2,2026-09-13 2,NA,0
 skark,shark,shark,corrected,0.8,2026-09-13 2,NA,1
@@ -228,24 +228,24 @@ sog,dog,dog,corrected,0.4,2026-09-13 2,NA,1
 sog,dog,dog,corrected,0.4,2026-09-13 2,NA,1
 sog,dog,dog,corrected,0.4,2026-09-13 2,NA,1
 sog,dog,dog,corrected,0.4,2026-09-13 2,NA,1
-swam,swan,swam,reject (dif meaning),0,2026-09-13 2,NA,0
+swam,swan,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
 tger,tiger,tiger,corrected,1,2026-09-13 2,NA,1
-tiager,tiger,tiger,corrected,1,2026-09-13 2,2.4,1
-tiager,tiger,tiger,corrected,1,2026-09-13 2,2.4,1
+tiager,tiger,tiger,corrected,1,2026-09-13 2,NA,1
+tiager,tiger,tiger,corrected,1,2026-09-13 2,NA,1
 tifer,tiger,tiger,corrected,0.4,2026-09-13 2,NA,1
-tigerp,tiger,tiger,corrected,1,2026-09-13 2,4.4,1
+tigerp,tiger,tiger,corrected,1,2026-09-13 2,NA,1
 tighr,tiger,NA,rejected,1.264911064067352,2026-09-13 2,NA,0
 tion,lion,NA,rejected,1.6492422502470643,2026-09-13 2,NA,0
 tog,dog,dog,corrected,0.894427190999916,2026-09-13 2,NA,1
 tog,dog,dog,corrected,0.894427190999916,2026-09-13 2,NA,1
 toger,tiger,tiger,corrected,0.4,2026-09-13 2,NA,1
-wan,swan,wan,reject (dif meaning),0,2026-09-13 2,NA,0
-wan,swan,wan,reject (dif meaning),0,2026-09-13 2,NA,0
-wan,swan,wan,reject (dif meaning),0,2026-09-13 2,NA,0
-wan,swan,wan,reject (dif meaning),0,2026-09-13 2,NA,0
-worse,horse,worse,reject (dif meaning),0,2026-09-13 2,NA,0
-worse,horse,worse,reject (dif meaning),0,2026-09-13 2,NA,0
-aint,paint,aint,reject (dif meaning),0,2026-09-29 1,NA,0
+wan,swan,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+wan,swan,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+wan,swan,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+wan,swan,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+worse,horse,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+worse,horse,NA,reject (dif meaning),NA,2026-09-13 2,NA,0
+aint,paint,NA,reject (dif meaning),NA,2026-09-29 1,NA,0
 b bbles,bubbles,NA,rejected,2,2026-09-29 1,NA,0
 bbbles,bubbles,bubbles,corrected,1,2026-09-29 1,NA,1
 beables,bubbles,NA,rejected,3.1313708498984765,2026-09-29 1,NA,0
@@ -265,10 +265,10 @@ bubbls,bubbles,bubbles,corrected,1,2026-09-29 1,NA,1
 bubblws,bubbles,bubbles,corrected,0.4,2026-09-29 1,NA,1
 bubeles,bubbles,bubbles,corrected,1.1313708498984762,2026-09-29 1,NA,1
 bubl bles,bubbles,NA,rejected,2,2026-09-29 1,NA,0
-bubles,bubbles,bubbles,corrected,1,2026-09-29 1,3.3436694412469805,1
-bubles,bubbles,bubbles,corrected,1,2026-09-29 1,3.3436694412469805,1
-bubles,bubbles,bubbles,corrected,1,2026-09-29 1,3.3436694412469805,1
-bubles,bubbles,bubbles,corrected,1,2026-09-29 1,3.3436694412469805,1
+bubles,bubbles,bubbles,corrected,1,2026-09-29 1,NA,1
+bubles,bubbles,bubbles,corrected,1,2026-09-29 1,NA,1
+bubles,bubbles,bubbles,corrected,1,2026-09-29 1,NA,1
+bubles,bubbles,bubbles,corrected,1,2026-09-29 1,NA,1
 bublles,bubbles,NA,rejected,1.6492422502470643,2026-09-29 1,NA,0
 bubnles,bubbles,bubbles,corrected,0.4,2026-09-29 1,NA,1
 buggles,bubbles,bubbles,corrected,0.8,2026-09-29 1,NA,1
@@ -296,11 +296,11 @@ firewqorks,fireworks,fireworks,corrected,1,2026-09-29 1,NA,1
 firworks,fireworks,fireworks,corrected,1,2026-09-29 1,NA,1
 fream,cream,cream,corrected,0.5656854249492381,2026-09-29 1,NA,1
 frireworks,fireworks,fireworks,corrected,1,2026-09-29 1,NA,1
-ham,jam,ham,reject (dif meaning),0,2026-09-29 1,NA,0
+ham,jam,NA,reject (dif meaning),NA,2026-09-29 1,NA,0
 hibey,honey,NA,rejected,NA,2026-09-29 1,NA,0
 hiney,honey,honey,corrected,0.4,2026-09-29 1,NA,1
 hney,honey,honey,corrected,1,2026-09-29 1,NA,1
-homey,honey,homey,reject (dif meaning),0,2026-09-29 1,NA,0
+homey,honey,NA,reject (dif meaning),NA,2026-09-29 1,NA,0
 honeu,honey,honey,corrected,0.4,2026-09-29 1,NA,1
 honey1,honey,honey,corrected,1,2026-09-29 1,NA,1
 honeyt,honey,honey,corrected,1,2026-09-29 1,NA,1
@@ -315,7 +315,7 @@ iubbles,bubbles,NA,rejected,1.4422205101855958,2026-09-29 1,NA,0
 jamm,jam,jam,corrected,1,2026-09-29 1,NA,1
 koney,honey,honey,corrected,0.8,2026-09-29 1,NA,1
 koney,honey,honey,corrected,0.8,2026-09-29 1,NA,1
-lea,gel,lea,reject (dif meaning),0,2026-09-29 1,NA,0
+lea,gel,NA,reject (dif meaning),NA,2026-09-29 1,NA,0
 likstick,lipstick,lipstick,corrected,0.894427190999916,2026-09-29 1,NA,1
 lipsick,lipstick,lipstick,corrected,1,2026-09-29 1,NA,1
 mhoney,honey,honey,corrected,1,2026-09-29 1,NA,1
@@ -328,7 +328,7 @@ paiot,paint,NA,rejected,1.4422205101855958,2026-09-29 1,NA,0
 pait,paint,paint,corrected,1,2026-09-29 1,NA,1
 paitnt,paint,paint,corrected,1,2026-09-29 1,NA,1
 pant,paint,paint,corrected,1,2026-09-29 1,NA,1
-paoint,paint,paint,corrected,1,2026-09-29 1,3.2,1
+paoint,paint,paint,corrected,1,2026-09-29 1,NA,1
 paont,paint,paint,corrected,0.4,2026-09-29 1,NA,1
 prireworks,fireworks,fireworks,corrected,1.4,2026-09-29 1,NA,1
 pubbles,bubbles,NA,rejected,2,2026-09-29 1,NA,0
@@ -342,123 +342,123 @@ waint,paint,NA,rejected,2,2026-09-29 1,NA,0
 whoney,honey,honey,corrected,1,2026-09-29 1,NA,1
 wsney,honey,NA,rejected,NA,2026-09-29 1,NA,0
 wubbles,bubbles,NA,rejected,1.4422205101855958,2026-09-29 1,NA,0
-accordian,accordion,accordina,corrected,0.5,2026-10-10 1,2,1
-accordian,accordion,accordina,corrected,0.5,2026-10-10 1,2,1
-an,so,an,reject (dif meaning),0,2026-10-10 1,NA,0
-ao,so,ao,reject (dif meaning),0,2026-10-10 1,NA,0
-ao,so,ao,reject (dif meaning),0,2026-10-10 1,NA,0
-ao,so,ao,reject (dif meaning),0,2026-10-10 1,NA,0
-ao,so,ao,reject (dif meaning),0,2026-10-10 1,NA,0
+accordian,accordion,accordina,corrected,0.5,2026-10-10 1,NA,1
+accordian,accordion,accordina,corrected,0.5,2026-10-10 1,NA,1
+an,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+ao,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+ao,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+ao,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+ao,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 aso,so,sao,corrected,0.5,2026-10-10 1,1,3
 beel,bell,NA,rejected,2,2026-10-10 1,NA,0
-bi,bu,bi,reject (dif meaning),0,2026-10-10 1,NA,0
+bi,bu,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 bo,so,bo,exact,0,2026-10-10 1,NA,0
 bo,so,bo,exact,0,2026-10-10 1,NA,0
-calarinet,clarinet,clarinet,corrected,1,2026-10-10 1,1.8,1
+calarinet,clarinet,clarinet,corrected,1,2026-10-10 1,NA,1
 cella,cello,NA,rejected,2,2026-10-10 1,NA,0
 celo,cello,celo,exact,0,2026-10-10 1,NA,0
-ciolin,violin,violin,corrected,0.4,2026-10-10 1,1.8,1
+ciolin,violin,violin,corrected,0.4,2026-10-10 1,NA,1
 clatinet,clarinet,clarinet,corrected,0.4,2026-10-10 1,0.894427190999916,2
-co,so,co,reject (dif meaning),0,2026-10-10 1,NA,0
-co,so,co,reject (dif meaning),0,2026-10-10 1,NA,0
-cuitar,guitar,guitar,corrected,0.894427190999916,2026-10-10 1,1.4,1
-do,so,do,reject (dif meaning),0,2026-10-10 1,NA,0
-do,so,do,reject (dif meaning),0,2026-10-10 1,NA,0
-do,so,do,reject (dif meaning),0,2026-10-10 1,NA,0
-do,so,do,reject (dif meaning),0,2026-10-10 1,NA,0
-do,so,do,reject (dif meaning),0,2026-10-10 1,NA,0
-do,so,do,reject (dif meaning),0,2026-10-10 1,NA,0
+co,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+co,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+cuitar,guitar,guitar,corrected,0.894427190999916,2026-10-10 1,NA,1
+do,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+do,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+do,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+do,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+do,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+do,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 dones,bones,bones,corrected,0.894427190999916,2026-10-10 1,NA,1
 drims,drums,drums,corrected,0.4,2026-10-10 1,NA,1
 druis,drums,drums,corrected,0.894427190999916,2026-10-10 1,NA,1
 drum s,drums,drums,corrected,1,2026-10-10 1,NA,1
 duitar,guitar,guitar,corrected,0.8,2026-10-10 1,1,3
-eyboard,keyboard,keyboard,corrected,1,2026-10-10 1,3.4,1
+eyboard,keyboard,keyboard,corrected,1,2026-10-10 1,NA,1
 flkte,flute,flute,corrected,0.5656854249492381,2026-10-10 1,NA,1
 flooe,flute,NA,rejected,NA,2026-10-10 1,NA,0
-fuitar,guitar,guitar,corrected,0.4,2026-10-10 1,1.4,1
+fuitar,guitar,guitar,corrected,0.4,2026-10-10 1,NA,1
 gitar,guitar,guitar,corrected,1,2026-10-10 1,1.2000000000000002,2
 gitar,guitar,guitar,corrected,1,2026-10-10 1,1.2000000000000002,2
 gitar,guitar,guitar,corrected,1,2026-10-10 1,1.2000000000000002,2
 gitar,guitar,guitar,corrected,1,2026-10-10 1,1.2000000000000002,2
 gitar,guitar,guitar,corrected,1,2026-10-10 1,1.2000000000000002,2
-gr,so,gr,reject (dif meaning),0,2026-10-10 1,NA,0
-guidar,guitar,guitar,corrected,0.894427190999916,2026-10-10 1,1.894427190999916,1
-guital,guitar,NA,rejected,1.4,2026-10-10 1,1.860112615949154,0
-guitear,guitar,guitar,corrected,1,2026-10-10 1,2,1
-guiter,guitar,guitar,corrected,0.894427190999916,2026-10-10 1,1.894427190999916,1
+gr,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+guidar,guitar,guitar,corrected,0.894427190999916,2026-10-10 1,NA,1
+guital,guitar,NA,rejected,1.4,2026-10-10 1,NA,0
+guitear,guitar,guitar,corrected,1,2026-10-10 1,NA,1
+guiter,guitar,guitar,corrected,0.894427190999916,2026-10-10 1,NA,1
 gutar,guitar,dutar,corrected,0.8,2026-10-10 1,1,2
-gutiar,guitar,guitar,corrected,0.5,2026-10-10 1,1.5,1
-ho,so,ho,reject (dif meaning),0,2026-10-10 1,NA,0
-how,so,how,reject (dif meaning),0,2026-10-10 1,NA,0
-hug,jug,hug,reject (dif meaning),0,2026-10-10 1,NA,0
-huitar,guitar,guitar,corrected,0.4,2026-10-10 1,1.4,1
-ib,so,ib,reject (dif meaning),0,2026-10-10 1,NA,0
-in,so,in,reject (dif meaning),0,2026-10-10 1,NA,0
-io,so,io,reject (dif meaning),0,2026-10-10 1,NA,0
-it,so,it,reject (dif meaning),0,2026-10-10 1,NA,0
+gutiar,guitar,guitar,corrected,0.5,2026-10-10 1,NA,1
+ho,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+how,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+hug,jug,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+huitar,guitar,guitar,corrected,0.4,2026-10-10 1,NA,1
+ib,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+in,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+io,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+it,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 iuitar,guitar,guitar,corrected,1.264911064067352,2026-10-10 1,1.294427190999916,2
-kepboard,keyboard,NA,rejected,1.6,2026-10-10 1,2.1593382550672677,0
+kepboard,keyboard,NA,rejected,1.6,2026-10-10 1,NA,0
 keyborard,keyboard,keyboard,corrected,1,2026-10-10 1,NA,1
-lo,so,lo,reject (dif meaning),0,2026-10-10 1,NA,0
-lo,so,lo,reject (dif meaning),0,2026-10-10 1,NA,0
+lo,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+lo,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 lones,bones,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
-mma,mama,mma,reject (dif meaning),0,2026-10-10 1,NA,0
+mma,mama,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 mmama,mama,mama,corrected,1,2026-10-10 1,NA,1
-moma,mama,loma,corrected,0.894427190999916,2026-10-10 1,2,1
-muma,mama,luma,corrected,0.894427190999916,2026-10-10 1,2,1
-o,so,o,reject (dif meaning),0,2026-10-10 1,NA,0
-o,so,o,reject (dif meaning),0,2026-10-10 1,NA,0
-o,so,o,reject (dif meaning),0,2026-10-10 1,NA,0
-ones,bones,ones,reject (dif meaning),0,2026-10-10 1,NA,0
+moma,mama,loma,corrected,0.894427190999916,2026-10-10 1,NA,1
+muma,mama,luma,corrected,0.894427190999916,2026-10-10 1,NA,1
+o,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+o,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+o,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+ones,bones,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 oso,so,so,corrected,1,2026-10-10 1,NA,1
 oso,so,so,corrected,1,2026-10-10 1,NA,1
-paiano,piano,piano,corrected,1,2026-10-10 1,2,1
+paiano,piano,piano,corrected,1,2026-10-10 1,NA,1
 paino,piano,piano,corrected,0.5,2026-10-10 1,NA,1
 paino,piano,piano,corrected,0.5,2026-10-10 1,NA,1
-pano,piano,piano,corrected,1,2026-10-10 1,1.6492422502470643,1
-pano,piano,piano,corrected,1,2026-10-10 1,1.6492422502470643,1
-piao,piano,piano,corrected,1,2026-10-10 1,1.6492422502470643,1
+pano,piano,piano,corrected,1,2026-10-10 1,NA,1
+pano,piano,piano,corrected,1,2026-10-10 1,NA,1
+piao,piano,piano,corrected,1,2026-10-10 1,NA,1
 pibr,pi,NA,rejected,NA,2026-10-10 1,NA,0
 pibt,pi,NA,rejected,NA,2026-10-10 1,NA,0
 piono,piano,NA,rejected,2,2026-10-10 1,NA,0
 piono,piano,NA,rejected,2,2026-10-10 1,NA,0
 pir,pi,NA,rejected (ambiguous),1,2026-10-10 1,1,2
-piyano,piano,piano,corrected,1,2026-10-10 1,2.8944271909999157,1
-pot,bot,pot,reject (dif meaning),0,2026-10-10 1,NA,0
-sa,so,sa,reject (dif meaning),0,2026-10-10 1,NA,0
-see,se,see,reject (dif meaning),0,2026-10-10 1,NA,0
-see,so,see,reject (dif meaning),0,2026-10-10 1,NA,0
-set,se,set,reject (dif meaning),0,2026-10-10 1,NA,0
-sharer,shaker,NA,rejected,1.6492422502470643,2026-10-10 1,1.894427190999916,0
-show,sho,show,reject (dif meaning),0,2026-10-10 1,NA,0
+piyano,piano,piano,corrected,1,2026-10-10 1,NA,1
+pot,bot,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+sa,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+see,se,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+see,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+set,se,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+sharer,shaker,NA,rejected,1.6492422502470643,2026-10-10 1,NA,0
+show,sho,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 sob,so,dob,corrected,0.4,2026-10-10 1,1,2
-som,so,som,reject (dif meaning),0,2026-10-10 1,NA,0
-som,so,som,reject (dif meaning),0,2026-10-10 1,NA,0
-som,so,som,reject (dif meaning),0,2026-10-10 1,NA,0
-som,so,som,reject (dif meaning),0,2026-10-10 1,NA,0
+som,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+som,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+som,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+som,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 somo,so,sogo,corrected,0.894427190999916,2026-10-10 1,NA,1
-soo,so,soo,reject (dif meaning),0,2026-10-10 1,NA,0
-soo,so,soo,reject (dif meaning),0,2026-10-10 1,NA,0
-soo,so,soo,reject (dif meaning),0,2026-10-10 1,NA,0
-soo,so,soo,reject (dif meaning),0,2026-10-10 1,NA,0
-sos,so,sos,reject (dif meaning),0,2026-10-10 1,NA,0
-sp,so,sp,reject (dif meaning),0,2026-10-10 1,NA,0
-sp,so,sp,reject (dif meaning),0,2026-10-10 1,NA,0
-sp,so,sp,reject (dif meaning),0,2026-10-10 1,NA,0
-spo,so,so,corrected,1,2026-10-10 1,1.6492422502470643,1
-spoots,spoons,spoons,corrected,0.894427190999916,2026-10-10 1,3.2,1
-sppons,spoons,spoons,corrected,0.4,2026-10-10 1,3.8422205101855957,1
-ss,so,ss,reject (dif meaning),0,2026-10-10 1,NA,0
+soo,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+soo,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+soo,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+soo,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+sos,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+sp,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+sp,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+sp,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+spo,so,so,corrected,1,2026-10-10 1,NA,1
+spoots,spoons,spoons,corrected,0.894427190999916,2026-10-10 1,NA,1
+sppons,spoons,spoons,corrected,0.4,2026-10-10 1,NA,1
+ss,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 str,so,NA,rejected,NA,2026-10-10 1,NA,0
-su,so,su,reject (dif meaning),0,2026-10-10 1,NA,0
-to,so,to,reject (dif meaning),0,2026-10-10 1,NA,0
-to,so,to,reject (dif meaning),0,2026-10-10 1,NA,0
-to,so,to,reject (dif meaning),0,2026-10-10 1,NA,0
-trumper,trumpet,trumpet,corrected,0.4,2026-10-10 1,2.2,1
-trumper,trumpet,trumpet,corrected,0.4,2026-10-10 1,2.2,1
-trunmpet,trumpet,trumpet,corrected,1,2026-10-10 1,2.8,1
-trupet,trumpet,trumpet,corrected,1,2026-10-10 1,2.8,1
+su,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+to,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+to,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+to,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+trumper,trumpet,trumpet,corrected,0.4,2026-10-10 1,NA,1
+trumper,trumpet,trumpet,corrected,0.4,2026-10-10 1,NA,1
+trunmpet,trumpet,trumpet,corrected,1,2026-10-10 1,NA,1
+trupet,trumpet,trumpet,corrected,1,2026-10-10 1,NA,1
 uitar,guitar,guitar,corrected,1,2026-10-10 1,1,2
 vioin,violin,violin,corrected,1,2026-10-10 1,NA,1
 violing,violin,violin,corrected,1,2026-10-10 1,1.294427190999916,2
@@ -467,125 +467,125 @@ volin,violin,violin,corrected,1,2026-10-10 1,NA,1
 volin,violin,violin,corrected,1,2026-10-10 1,NA,1
 volin,violin,violin,corrected,1,2026-10-10 1,NA,1
 volin,violin,violin,corrected,1,2026-10-10 1,NA,1
-we,se,we,reject (dif meaning),0,2026-10-10 1,NA,0
+we,se,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
 whi,wa,chi,corrected,0.894427190999916,2026-10-10 1,NA,1
-wo,so,wo,reject (dif meaning),0,2026-10-10 1,NA,0
-wo,so,wo,reject (dif meaning),0,2026-10-10 1,NA,0
-3e,3d,3d,corrected,0.4,2026-10-18 7,1.788854381999832,1
+wo,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+wo,so,NA,reject (dif meaning),NA,2026-10-10 1,NA,0
+3e,3d,3d,corrected,0.4,2026-10-18 7,NA,1
 ook,look,look,corrected,1,2026-10-18 7,NA,1
-d,3d,d,reject (dif meaning),0,2026-10-18 7,NA,0
-a,s,a,reject (dif meaning),0,2026-10-18 7,NA,0
-a,s,a,reject (dif meaning),0,2026-10-18 7,NA,0
-a,s,a,reject (dif meaning),0,2026-10-18 7,NA,0
-a,s,a,reject (dif meaning),0,2026-10-18 7,NA,0
-a,s,a,reject (dif meaning),0,2026-10-18 7,NA,0
+d,3d,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+a,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+a,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+a,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+a,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+a,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 aby,baby,ary,corrected,0.894427190999916,2026-10-18 7,1,2
 aby,baby,ary,corrected,0.894427190999916,2026-10-18 7,1,2
 aby,baby,ary,corrected,0.894427190999916,2026-10-18 7,1,2
-acarface,scarface,scarface,corrected,0.4,2026-10-18 7,1.694427190999916,1
-ace,face,ace,reject (dif meaning),0,2026-10-18 7,NA,0
-ace,face,ace,reject (dif meaning),0,2026-10-18 7,NA,0
-ace,face,ace,reject (dif meaning),0,2026-10-18 7,NA,0
+acarface,scarface,scarface,corrected,0.4,2026-10-18 7,NA,1
+ace,face,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ace,face,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ace,face,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 adter,after,after,corrected,0.4,2026-10-18 7,NA,1
 adter,after,after,corrected,0.4,2026-10-18 7,NA,1
-aea,sea,sea,corrected,0.4,2026-10-18 7,2,1
-aea,sea,sea,corrected,0.4,2026-10-18 7,2,1
-aea,sea,sea,corrected,0.4,2026-10-18 7,2,1
-aea,sea,sea,corrected,0.4,2026-10-18 7,2,1
-aea,sea,sea,corrected,0.4,2026-10-18 7,2,1
-aea,sea,sea,corrected,0.4,2026-10-18 7,2,1
-aea,sea,sea,corrected,0.4,2026-10-18 7,2,1
-aed,red,aed,reject (dif meaning),0,2026-10-18 7,NA,0
+aea,sea,sea,corrected,0.4,2026-10-18 7,NA,1
+aea,sea,sea,corrected,0.4,2026-10-18 7,NA,1
+aea,sea,sea,corrected,0.4,2026-10-18 7,NA,1
+aea,sea,sea,corrected,0.4,2026-10-18 7,NA,1
+aea,sea,sea,corrected,0.4,2026-10-18 7,NA,1
+aea,sea,sea,corrected,0.4,2026-10-18 7,NA,1
+aea,sea,sea,corrected,0.4,2026-10-18 7,NA,1
+aed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 aes,sea,NA,rejected (ambiguous),1,2026-10-18 7,1,2
-afer,after,after,corrected,1,2026-10-18 7,1.264911064067352,1
-afeter,after,after,corrected,1,2026-10-18 7,1.365685424949238,1
+afer,after,after,corrected,1,2026-10-18 7,NA,1
+afeter,after,after,corrected,1,2026-10-18 7,NA,1
 afogr,after,NA,rejected,NA,2026-10-18 7,NA,0
-after3,after,after,corrected,1,2026-10-18 7,2.8,1
+after3,after,after,corrected,1,2026-10-18 7,NA,1
 afterwa,after,NA,rejected,3.4,2026-10-18 7,NA,0
-aftter,after,after,corrected,1,2026-10-18 7,2.064911064067352,1
+aftter,after,after,corrected,1,2026-10-18 7,NA,1
 agter,after,after,corrected,0.4,2026-10-18 7,NA,1
 agter,after,after,corrected,0.4,2026-10-18 7,NA,1
-aim,iam,aim,reject (dif meaning),0,2026-10-18 7,NA,0
+aim,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 ait,art,NA,rejected,1.6,2026-10-18 7,NA,0
 al er,after,NA,rejected,NA,2026-10-18 7,NA,0
-alack,black,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
-alack,black,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
-alack,black,NA,rejected,1.6492422502470643,2026-10-18 7,2,0
-alt,art,alt,reject (dif meaning),0,2026-10-18 7,NA,0
-alter,after,alter,reject (dif meaning),0,2026-10-18 7,NA,0
-am,iam,am,reject (dif meaning),0,2026-10-18 7,NA,0
-am,iam,am,reject (dif meaning),0,2026-10-18 7,NA,0
-am,iam,am,reject (dif meaning),0,2026-10-18 7,NA,0
+alack,black,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
+alack,black,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
+alack,black,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
+alt,art,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+alter,after,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+am,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+am,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+am,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 amde,made,made,corrected,0.5,2026-10-18 7,NA,1
 anow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 anow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 anow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 aook,look,NA,rejected,2,2026-10-18 7,NA,0
-aot,not,NA,rejected,2,2026-10-18 7,2,0
-aot,not,NA,rejected,2,2026-10-18 7,2,0
-are,art,are,reject (dif meaning),0,2026-10-18 7,NA,0
-are,art,are,reject (dif meaning),0,2026-10-18 7,NA,0
-are,art,are,reject (dif meaning),0,2026-10-18 7,NA,0
+aot,not,NA,rejected,2,2026-10-18 7,NA,0
+aot,not,NA,rejected,2,2026-10-18 7,NA,0
+are,art,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+are,art,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+are,art,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 aref,ar,ares,corrected,0.8,2026-10-18 7,NA,1
-aret,art,art,corrected,1,2026-10-18 7,1.264911064067352,1
-aret,art,art,corrected,1,2026-10-18 7,1.264911064067352,1
+aret,art,art,corrected,1,2026-10-18 7,NA,1
+aret,art,art,corrected,1,2026-10-18 7,NA,1
 arter,after,after,corrected,0.4,2026-10-18 7,NA,1
-arts,art,arts,reject (dif meaning),0,2026-10-18 7,NA,0
+arts,art,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 artwo,art,NA,rejected,NA,2026-10-18 7,NA,0
 arty,art,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 ary,art,ary,exact,0,2026-10-18 7,NA,0
 ascause,because,NA,rejected,2.2149276751963023,2026-10-18 7,NA,0
-at,art,at,reject (dif meaning),0,2026-10-18 7,NA,0
+at,art,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 att,art,art,corrected,0.4,2026-10-18 7,NA,1
 atumn,autumn,autumn,corrected,1,2026-10-18 7,NA,1
 autmn,autumn,autumn,corrected,1,2026-10-18 7,NA,1
-automn,autumn,autumn,corrected,0.8,2026-10-18 7,2.664911064067352,1
+automn,autumn,autumn,corrected,0.8,2026-10-18 7,NA,1
 autuamn,autumn,autumn,corrected,1,2026-10-18 7,NA,1
-b ack,black,b jack,corrected,1,2026-10-18 7,2,1
-baba,baby,baba,reject (dif meaning),0,2026-10-18 7,NA,0
-baba,baby,baba,reject (dif meaning),0,2026-10-18 7,NA,0
-baba,baby,baba,reject (dif meaning),0,2026-10-18 7,NA,0
+b ack,black,b jack,corrected,1,2026-10-18 7,NA,1
+baba,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+baba,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+baba,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 babay,baby,baby,corrected,1,2026-10-18 7,NA,1
 babay,baby,baby,corrected,1,2026-10-18 7,NA,1
 babay,baby,baby,corrected,1,2026-10-18 7,NA,1
 babay,baby,baby,corrected,1,2026-10-18 7,NA,1
 babay,baby,baby,corrected,1,2026-10-18 7,NA,1
 babby,baby,baby,corrected,1,2026-10-18 7,NA,1
-babe,baby,babe,reject (dif meaning),0,2026-10-18 7,NA,0
-babu,baby,babu,reject (dif meaning),0,2026-10-18 7,NA,0
-babu,baby,babu,reject (dif meaning),0,2026-10-18 7,NA,0
+babe,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+babu,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+babu,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 babuy,baby,baby,corrected,1,2026-10-18 7,NA,1
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
-back,black,back,reject (dif meaning),0,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+back,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 bady,baby,baby,corrected,0.894427190999916,2026-10-18 7,NA,1
 bakck,black,NA,rejected,NA,2026-10-18 7,NA,0
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
-balack,black,black,corrected,1,2026-10-18 7,1.7656854249492384,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
+balack,black,black,corrected,1,2026-10-18 7,NA,1
 balck,black,black,corrected,0.5,2026-10-18 7,NA,1
 balck,black,black,corrected,0.5,2026-10-18 7,NA,1
 balck,black,black,corrected,0.5,2026-10-18 7,NA,1
@@ -596,57 +596,57 @@ balck,black,black,corrected,0.5,2026-10-18 7,NA,1
 balck,black,black,corrected,0.5,2026-10-18 7,NA,1
 balck,black,black,corrected,0.5,2026-10-18 7,NA,1
 balck,black,black,corrected,0.5,2026-10-18 7,NA,1
-balnck,black,blanco,corrected,1.0656854249492382,2026-10-18 7,3.6944271909999156,1
+balnck,black,blanco,corrected,1.0656854249492382,2026-10-18 7,NA,1
 banby,baby,baby,corrected,1,2026-10-18 7,NA,1
-bank,black,bank,reject (dif meaning),0,2026-10-18 7,NA,0
+bank,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 bany,baby,baby,corrected,0.4,2026-10-18 7,1,2
-basy,baby,bas,corrected,1,2026-10-18 7,1.264911064067352,1
-bay,baby,bay,reject (dif meaning),0,2026-10-18 7,NA,0
-bay,baby,bay,reject (dif meaning),0,2026-10-18 7,NA,0
-bay,baby,bay,reject (dif meaning),0,2026-10-18 7,NA,0
-bay,baby,bay,reject (dif meaning),0,2026-10-18 7,NA,0
+basy,baby,bas,corrected,1,2026-10-18 7,NA,1
+bay,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bay,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bay,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bay,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 bbaby,baby,baby,corrected,1,2026-10-18 7,NA,1
 bbaby,baby,baby,corrected,1,2026-10-18 7,NA,1
 bby,baby,baby,corrected,1,2026-10-18 7,NA,1
 bby,baby,baby,corrected,1,2026-10-18 7,NA,1
-bea,sea,bea,reject (dif meaning),0,2026-10-18 7,NA,0
+bea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 beacause,because,because,corrected,1,2026-10-18 7,NA,1
-beat,best,beat,reject (dif meaning),0,2026-10-18 7,NA,0
-beause,because,because,corrected,1,2026-10-18 7,2.4000000000000004,1
-beause,because,because,corrected,1,2026-10-18 7,2.4000000000000004,1
-beause,because,because,corrected,1,2026-10-18 7,2.4000000000000004,1
-beause,because,because,corrected,1,2026-10-18 7,2.4000000000000004,1
-beause,because,because,corrected,1,2026-10-18 7,2.4000000000000004,1
-beause,because,because,corrected,1,2026-10-18 7,2.4000000000000004,1
-beause,because,because,corrected,1,2026-10-18 7,2.4000000000000004,1
-beause,because,because,corrected,1,2026-10-18 7,2.4000000000000004,1
-beause,because,because,corrected,1,2026-10-18 7,2.4000000000000004,1
-becaue,because,because,corrected,1,2026-10-18 7,3.649242250247064,1
+beat,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+beause,because,because,corrected,1,2026-10-18 7,NA,1
+beause,because,because,corrected,1,2026-10-18 7,NA,1
+beause,because,because,corrected,1,2026-10-18 7,NA,1
+beause,because,because,corrected,1,2026-10-18 7,NA,1
+beause,because,because,corrected,1,2026-10-18 7,NA,1
+beause,because,because,corrected,1,2026-10-18 7,NA,1
+beause,because,because,corrected,1,2026-10-18 7,NA,1
+beause,because,because,corrected,1,2026-10-18 7,NA,1
+beause,because,because,corrected,1,2026-10-18 7,NA,1
+becaue,because,because,corrected,1,2026-10-18 7,NA,1
 becaust,because,because,corrected,0.8,2026-10-18 7,NA,1
-becayse,because,because,corrected,0.4,2026-10-18 7,2.7,1
+becayse,because,because,corrected,0.4,2026-10-18 7,NA,1
 becsuse,because,because,corrected,0.4,2026-10-18 7,NA,1
-becuse,because,because,corrected,1,2026-10-18 7,3.249242250247064,1
-becuse,because,because,corrected,1,2026-10-18 7,3.249242250247064,1
-bed,red,bed,reject (dif meaning),0,2026-10-18 7,NA,0
-bed,red,bed,reject (dif meaning),0,2026-10-18 7,NA,0
-bed,red,bed,reject (dif meaning),0,2026-10-18 7,NA,0
-bed,red,bed,reject (dif meaning),0,2026-10-18 7,NA,0
-bed,red,bed,reject (dif meaning),0,2026-10-18 7,NA,0
-behond,beyond,beyond,corrected,0.4,2026-10-18 7,2.4,1
-bella,belly,bella,reject (dif meaning),0,2026-10-18 7,NA,0
+becuse,because,because,corrected,1,2026-10-18 7,NA,1
+becuse,because,because,corrected,1,2026-10-18 7,NA,1
+bed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+behond,beyond,beyond,corrected,0.4,2026-10-18 7,NA,1
+bella,belly,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 best 1,best,NA,rejected,NA,2026-10-18 7,NA,0
 beste,best,best,corrected,1,2026-10-18 7,NA,1
 bestt,best,best,corrected,1,2026-10-18 7,NA,1
-bet,best,bet,reject (dif meaning),0,2026-10-18 7,NA,0
-bet,best,bet,reject (dif meaning),0,2026-10-18 7,NA,0
-bet,best,bet,reject (dif meaning),0,2026-10-18 7,NA,0
-bet,best,bet,reject (dif meaning),0,2026-10-18 7,NA,0
-bet,best,bet,reject (dif meaning),0,2026-10-18 7,NA,0
-bevause,because,because,corrected,0.4,2026-10-18 7,3.4000000000000004,1
-bevause,because,because,corrected,0.4,2026-10-18 7,3.4000000000000004,1
+bet,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bet,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bet,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bet,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bet,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bevause,because,because,corrected,0.4,2026-10-18 7,NA,1
+bevause,because,because,corrected,0.4,2026-10-18 7,NA,1
 beyong,beyond,beyond,corrected,0.8,2026-10-18 7,1.3,2
 bgst,best,best,corrected,0.894427190999916,2026-10-18 7,NA,1
-biby,baby,NA,rejected,2,2026-10-18 7,2,0
+biby,baby,NA,rejected,2,2026-10-18 7,NA,0
 bight,light,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 bight,light,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 biok,look,NA,rejected,NA,2026-10-18 7,NA,0
@@ -662,14 +662,14 @@ blacj,black,black,corrected,0.4,2026-10-18 7,NA,1
 blacj,black,black,corrected,0.4,2026-10-18 7,NA,1
 blacj,black,black,corrected,0.4,2026-10-18 7,NA,1
 blacj,black,black,corrected,0.4,2026-10-18 7,NA,1
-blacka,black,black,corrected,1,2026-10-18 7,2,1
-blackan,black,NA,rejected,1.8,2026-10-18 7,2.4,0
-blackc,black,black,corrected,1,2026-10-18 7,2.3656854249492385,1
-blackiw,black,blxckie,corrected,0.9656854249492381,2026-10-18 7,2.8944271909999157,1
-blacks,black,blacks,reject (dif meaning),0,2026-10-18 7,NA,0
+blacka,black,black,corrected,1,2026-10-18 7,NA,1
+blackan,black,NA,rejected,1.8,2026-10-18 7,NA,0
+blackc,black,black,corrected,1,2026-10-18 7,NA,1
+blackiw,black,blxckie,corrected,0.9656854249492381,2026-10-18 7,NA,1
+blacks,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 blacl,black,black,corrected,0.4,2026-10-18 7,NA,1
-blacxk,black,black,corrected,1,2026-10-18 7,2.1656854249492383,1
-bladck,black,black,corrected,1,2026-10-18 7,1.8305964890165902,1
+blacxk,black,black,corrected,1,2026-10-18 7,NA,1
+bladck,black,black,corrected,1,2026-10-18 7,NA,1
 blak,black,black,corrected,1,2026-10-18 7,NA,1
 blak,black,black,corrected,1,2026-10-18 7,NA,1
 blak,black,black,corrected,1,2026-10-18 7,NA,1
@@ -677,112 +677,112 @@ blak,black,black,corrected,1,2026-10-18 7,NA,1
 blak,black,black,corrected,1,2026-10-18 7,NA,1
 blak,black,black,corrected,1,2026-10-18 7,NA,1
 blak,black,black,corrected,1,2026-10-18 7,NA,1
-blakck,black,black,corrected,1,2026-10-18 7,1.460112615949154,1
+blakck,black,black,corrected,1,2026-10-18 7,NA,1
 blalk,black,NA,rejected,2,2026-10-18 7,NA,0
 blanck,black,blanco,corrected,0.5656854249492381,2026-10-18 7,1,2
-blank,black,blank,reject (dif meaning),0,2026-10-18 7,NA,0
-blank,black,blank,reject (dif meaning),0,2026-10-18 7,NA,0
+blank,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+blank,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 blavk,black,black,corrected,0.4,2026-10-18 7,NA,1
 blavk,black,black,corrected,0.4,2026-10-18 7,NA,1
 blaxk,black,black,corrected,0.4,2026-10-18 7,NA,1
 blck,black,black,corrected,1,2026-10-18 7,NA,1
 blck,black,black,corrected,1,2026-10-18 7,NA,1
-blkack,black,black,corrected,1,2026-10-18 7,2.4,1
-bloack,black,black,corrected,1,2026-10-18 7,2.4,1
-block,black,block,reject (dif meaning),0,2026-10-18 7,NA,0
+blkack,black,black,corrected,1,2026-10-18 7,NA,1
+bloack,black,black,corrected,1,2026-10-18 7,NA,1
+block,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 bnot,not,not,corrected,1,2026-10-18 7,NA,1
 bnot,not,not,corrected,1,2026-10-18 7,NA,1
-bocause,because,NA,rejected,2,2026-10-18 7,3.1999999999999997,0
-bommon,common,common,corrected,0.8,2026-10-18 7,2.8,1
+bocause,because,NA,rejected,2,2026-10-18 7,NA,0
+bommon,common,common,corrected,0.8,2026-10-18 7,NA,1
 boock,black,NA,rejected,NA,2026-10-18 7,NA,0
-bot,hot,bot,reject (dif meaning),0,2026-10-18 7,NA,0
-bot,not,bot,reject (dif meaning),0,2026-10-18 7,NA,0
-bot,not,bot,reject (dif meaning),0,2026-10-18 7,NA,0
-bot,not,bot,reject (dif meaning),0,2026-10-18 7,NA,0
-boy,baby,boy,reject (dif meaning),0,2026-10-18 7,NA,0
-brack,black,rack,corrected,1,2026-10-18 7,2,1
+bot,hot,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+bot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+boy,baby,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+brack,black,rack,corrected,1,2026-10-18 7,NA,1
 bsest,best,best,corrected,1,2026-10-18 7,NA,1
 bst,best,best,corrected,1,2026-10-18 7,NA,1
 bst,best,best,corrected,1,2026-10-18 7,NA,1
 buack,black,black,corrected,0.894427190999916,2026-10-18 7,NA,1
 buby,baby,NA,rejected,2,2026-10-18 7,NA,0
 bugdy,buddy,buddy,corrected,0.8,2026-10-18 7,NA,1
-butause,because,NA,rejected,2.4601126159491544,2026-10-18 7,2.731370849898476,0
+butause,because,NA,rejected,2.4601126159491544,2026-10-18 7,NA,0
 buudy,buddy,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 bvack,black,NA,rejected,2,2026-10-18 7,NA,0
-bvlack,black,black,corrected,1,2026-10-18 7,2.5313708498984764,1
-caby,baby,baby,corrected,0.8,2026-10-18 7,2,1
-caby,baby,baby,corrected,0.8,2026-10-18 7,2,1
+bvlack,black,black,corrected,1,2026-10-18 7,NA,1
+caby,baby,baby,corrected,0.8,2026-10-18 7,NA,1
+caby,baby,baby,corrected,0.8,2026-10-18 7,NA,1
 cace,face,cave,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 cace,face,cave,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 cace,face,cave,corrected,0.4,2026-10-18 7,0.5656854249492381,2
-cared,red,cared,reject (dif meaning),0,2026-10-18 7,NA,0
+cared,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 cea,sea,sea,corrected,0.5656854249492381,2026-10-18 7,1,2
-ceason,reason,reason,corrected,0.894427190999916,2026-10-18 7,2.8,1
+ceason,reason,reason,corrected,0.894427190999916,2026-10-18 7,NA,1
 ced,red,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,3
 ced,red,NA,rejected (ambiguous),0.8,2026-10-18 7,0.8,3
-choicve,choice,choice,corrected,1,2026-10-18 7,4.149242250247064,1
-clack,black,clack,reject (dif meaning),0,2026-10-18 7,NA,0
-clack,black,clack,reject (dif meaning),0,2026-10-18 7,NA,0
-clack,black,clack,reject (dif meaning),0,2026-10-18 7,NA,0
-clack,black,clack,reject (dif meaning),0,2026-10-18 7,NA,0
+choicve,choice,choice,corrected,1,2026-10-18 7,NA,1
+clack,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+clack,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+clack,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+clack,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 colight,light,NA,rejected,NA,2026-10-18 7,NA,0
-commom,common,common,corrected,0.4,2026-10-18 7,3.2257980408983924,1
-commom,common,common,corrected,0.4,2026-10-18 7,3.2257980408983924,1
-commond,common,common,corrected,1,2026-10-18 7,2.8,1
+commom,common,common,corrected,0.4,2026-10-18 7,NA,1
+commom,common,common,corrected,0.4,2026-10-18 7,NA,1
+commond,common,common,corrected,1,2026-10-18 7,NA,1
 cve,cave,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,3
-d,g,d,reject (dif meaning),0,2026-10-18 7,NA,0
-d,3d,d,reject (dif meaning),0,2026-10-18 7,NA,0
+d,g,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+d,3d,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 dace,face,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,2
-dea,sea,dea,reject (dif meaning),0,2026-10-18 7,NA,0
-dea,sea,dea,reject (dif meaning),0,2026-10-18 7,NA,0
+dea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 ded,red,red,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
 ded,red,red,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
 ded,red,red,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
 dest,best,desh,corrected,0.5656854249492381,2026-10-18 7,0.894427190999916,2
-dfn,don,den,corrected,0.5656854249492381,2026-10-18 7,2,1
-diamong,diamond,diamond,corrected,0.8,2026-10-18 7,3.788854381999832,1
+dfn,don,den,corrected,0.5656854249492381,2026-10-18 7,NA,1
+diamong,diamond,diamond,corrected,0.8,2026-10-18 7,NA,1
 dianmond,diamond,diamond,corrected,1,2026-10-18 7,NA,1
-din,don,din,reject (dif meaning),0,2026-10-18 7,NA,0
-din,don,din,reject (dif meaning),0,2026-10-18 7,NA,0
-dlack,black,black,corrected,0.894427190999916,2026-10-18 7,1.4422205101855958,1
+din,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+din,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dlack,black,black,corrected,0.894427190999916,2026-10-18 7,NA,1
 dnow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
-dom,don,dom,reject (dif meaning),0,2026-10-18 7,NA,0
-done,don,done,reject (dif meaning),0,2026-10-18 7,NA,0
-done,don,done,reject (dif meaning),0,2026-10-18 7,NA,0
+dom,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+done,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+done,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 dones,bones,bones,corrected,0.894427190999916,2026-10-18 7,NA,1
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dont,don,dont,reject (dif meaning),0,2026-10-18 7,NA,0
-dow,don,dow,reject (dif meaning),0,2026-10-18 7,NA,0
-dpn,don,don,corrected,0.4,2026-10-18 7,2,1
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dont,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dow,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+dpn,don,don,corrected,0.4,2026-10-18 7,NA,1
 dred,red,red,corrected,1,2026-10-18 7,NA,1
-ea,sea,ea,reject (dif meaning),0,2026-10-18 7,NA,0
-ea,sea,ea,reject (dif meaning),0,2026-10-18 7,NA,0
-ea,sea,ea,reject (dif meaning),0,2026-10-18 7,NA,0
-ea,sea,ea,reject (dif meaning),0,2026-10-18 7,NA,0
-ecause,because,because,corrected,1,2026-10-18 7,2.1,1
-ecause,because,because,corrected,1,2026-10-18 7,2.1,1
-ed,red,ed,reject (dif meaning),0,2026-10-18 7,NA,0
-ed,red,ed,reject (dif meaning),0,2026-10-18 7,NA,0
-ed,red,ed,reject (dif meaning),0,2026-10-18 7,NA,0
-ed,red,ed,reject (dif meaning),0,2026-10-18 7,NA,0
-ed,red,ed,reject (dif meaning),0,2026-10-18 7,NA,0
+ea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ecause,because,because,corrected,1,2026-10-18 7,NA,1
+ecause,because,because,corrected,1,2026-10-18 7,NA,1
+ed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 esa,sea,sea,corrected,0.5,2026-10-18 7,1,2
-examle,example,example,corrected,1,2026-10-18 7,3.649242250247064,1
-f,g,f,reject (dif meaning),0,2026-10-18 7,NA,0
+examle,example,example,corrected,1,2026-10-18 7,NA,1
+f,g,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 face1,face,face,corrected,1,2026-10-18 7,NA,1
 facen,face,face,corrected,1,2026-10-18 7,NA,1
 fae,face,NA,rejected (ambiguous),1,2026-10-18 7,1,2
@@ -800,104 +800,104 @@ fave,face,fave,exact,0,2026-10-18 7,NA,0
 fave,face,fave,exact,0,2026-10-18 7,NA,0
 fave,face,fave,exact,0,2026-10-18 7,NA,0
 fave,face,fave,exact,0,2026-10-18 7,NA,0
-fce,face,face,corrected,1,2026-10-18 7,1.4422205101855958,1
-fce,face,face,corrected,1,2026-10-18 7,1.4422205101855958,1
-fce,face,face,corrected,1,2026-10-18 7,1.4422205101855958,1
+fce,face,face,corrected,1,2026-10-18 7,NA,1
+fce,face,face,corrected,1,2026-10-18 7,NA,1
+fce,face,face,corrected,1,2026-10-18 7,NA,1
 fdace,face,face,corrected,1,2026-10-18 7,NA,1
-fed,red,fed,reject (dif meaning),0,2026-10-18 7,NA,0
-fed,red,fed,reject (dif meaning),0,2026-10-18 7,NA,0
-fee,sea,fee,reject (dif meaning),0,2026-10-18 7,NA,0
+fed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+fed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+fee,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 fesh,fresh,NA,rejected (ambiguous),0.4,2026-10-18 7,0.4,3
-fgrest,forest,NA,rejected,1.6492422502470643,2026-10-18 7,2.4,0
-filest,forest,NA,rejected,2.4,2026-10-18 7,2.4,0
-fision,vision,vision,corrected,0.4,2026-10-18 7,2.8,1
+fgrest,forest,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
+filest,forest,NA,rejected,2.4,2026-10-18 7,NA,0
+fision,vision,vision,corrected,0.4,2026-10-18 7,NA,1
 fiture,future,future,corrected,0.4,2026-10-18 7,NA,1
-flack,black,flack,reject (dif meaning),0,2026-10-18 7,NA,0
-flack,black,flack,reject (dif meaning),0,2026-10-18 7,NA,0
+flack,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+flack,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 fnow,snow,snow,corrected,0.8,2026-10-18 7,NA,1
 fnow,snow,snow,corrected,0.8,2026-10-18 7,NA,1
 fon,don,don,corrected,0.4,2026-10-18 7,NA,1
 fon,don,don,corrected,0.4,2026-10-18 7,NA,1
-forect,forest,forest,corrected,0.5656854249492381,2026-10-18 7,1.7999999999999998,1
-forect,forest,forest,corrected,0.5656854249492381,2026-10-18 7,1.7999999999999998,1
-foreest,forest,forest,corrected,1,2026-10-18 7,2.365685424949238,1
-forent,forest,NA,rejected,1.6492422502470643,2026-10-18 7,2.8944271909999157,0
+forect,forest,forest,corrected,0.5656854249492381,2026-10-18 7,NA,1
+forect,forest,forest,corrected,0.5656854249492381,2026-10-18 7,NA,1
+foreest,forest,forest,corrected,1,2026-10-18 7,NA,1
+forent,forest,NA,rejected,1.6492422502470643,2026-10-18 7,NA,0
 foresrt,forest,forest,corrected,1,2026-10-18 7,NA,1
-forr t,forest,NA,rejected,2.4,2026-10-18 7,2.8,0
-forrest,forest,forrest,reject (dif meaning),0,2026-10-18 7,NA,0
-forrst,forest,forest,corrected,0.4,2026-10-18 7,2.064911064067352,1
-foture,future,future,corrected,0.8,2026-10-18 7,2.3313708498984766,1
-frce,face,NA,rejected,1.2000000000000002,2026-10-18 7,1.264911064067352,0
+forr t,forest,NA,rejected,2.4,2026-10-18 7,NA,0
+forrest,forest,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+forrst,forest,forest,corrected,0.4,2026-10-18 7,NA,1
+foture,future,future,corrected,0.8,2026-10-18 7,NA,1
+frce,face,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
 freeh,fresh,fresh,corrected,0.5656854249492381,2026-10-18 7,NA,1
 fress,fresh,NA,rejected,1.6,2026-10-18 7,NA,0
-freswh,fresh,fresh,corrected,1,2026-10-18 7,1.9656854249492381,1
-frresh,fresh,fresh,corrected,1,2026-10-18 7,2.5656854249492382,1
+freswh,fresh,fresh,corrected,1,2026-10-18 7,NA,1
+frresh,fresh,fresh,corrected,1,2026-10-18 7,NA,1
 frrsh,fresh,fresh,corrected,0.4,2026-10-18 7,1,2
-fugure,future,future,corrected,0.4,2026-10-18 7,2.4,1
+fugure,future,future,corrected,0.4,2026-10-18 7,NA,1
 furture,future,future,corrected,1,2026-10-18 7,NA,1
-furure,future,future,corrected,0.4,2026-10-18 7,3.414153314314416,1
+furure,future,future,corrected,0.4,2026-10-18 7,NA,1
 futre,future,future,corrected,1,2026-10-18 7,NA,1
 futuere,future,future,corrected,1,2026-10-18 7,NA,1
-futumn,autumn,autumn,corrected,1.2000000000000002,2026-10-18 7,2.8844410203711917,1
+futumn,autumn,autumn,corrected,1.2000000000000002,2026-10-18 7,NA,1
 futurei,future,future,corrected,1,2026-10-18 7,NA,1
-futures,future,futures,reject (dif meaning),0,2026-10-18 7,NA,0
+futures,future,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 futurestic,futuristic,NA,rejected,2,2026-10-18 7,NA,0
 fyture,future,future,corrected,0.4,2026-10-18 7,NA,1
 gace,face,face,corrected,0.4,2026-10-18 7,0.8,2
-gea,sea,NA,rejected (ambiguous),1.1313708498984762,2026-10-18 7,1.2000000000000002,1
-ged,red,ged,reject (dif meaning),0,2026-10-18 7,NA,0
-get,not,get,reject (dif meaning),0,2026-10-18 7,NA,0
-get,not,get,reject (dif meaning),0,2026-10-18 7,NA,0
-grim,trim,grim,reject (dif meaning),0,2026-10-18 7,NA,0
+gea,sea,gza,corrected,1.1313708498984762,2026-10-18 7,NA,1
+ged,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+get,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+get,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+grim,trim,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 haby,baby,baby,corrected,0.5656854249492381,2026-10-18 7,NA,1
-ham,iam,ham,reject (dif meaning),0,2026-10-18 7,NA,0
-ham,iam,ham,reject (dif meaning),0,2026-10-18 7,NA,0
+ham,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ham,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 haot,hot,haon,corrected,0.894427190999916,2026-10-18 7,1,2
 har,omar,ar,corrected,1,2026-10-18 7,1.1313708498984762,2
-hat,hot,hat,reject (dif meaning),0,2026-10-18 7,NA,0
-hea,sea,khea,corrected,1,2026-10-18 7,1.2000000000000002,1
-hit,hot,hit,reject (dif meaning),0,2026-10-18 7,NA,0
+hat,hot,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+hea,sea,khea,corrected,1,2026-10-18 7,NA,1
+hit,hot,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 hnow,snow,NA,rejected,1.6,2026-10-18 7,NA,0
-hook,look,hook,reject (dif meaning),0,2026-10-18 7,NA,0
-hook,look,hook,reject (dif meaning),0,2026-10-18 7,NA,0
-hoot,hot,hoot,reject (dif meaning),0,2026-10-18 7,NA,0
+hook,look,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+hook,look,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+hoot,hot,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 hot,not,hot,exact,0,2026-10-18 7,NA,0
 hota,hot,rota,corrected,0.894427190999916,2026-10-18 7,1,2
 hoyt,hot,hot,corrected,1,2026-10-18 7,NA,1
 htot,hot,hot,corrected,1,2026-10-18 7,NA,1
-hunger,hunter,hunger,reject (dif meaning),0,2026-10-18 7,NA,0
-i,s,i,reject (dif meaning),0,2026-10-18 7,NA,0
-i,s,i,reject (dif meaning),0,2026-10-18 7,NA,0
-ia,iam,ia,reject (dif meaning),0,2026-10-18 7,NA,0
+hunger,hunter,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+i,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+i,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ia,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 iaam,iam,iam,corrected,1,2026-10-18 7,NA,1
 iai,iam,izi,corrected,0.4,2026-10-18 7,0.5656854249492381,4
-iama,iam,iam,corrected,1,2026-10-18 7,2,1
+iama,iam,iam,corrected,1,2026-10-18 7,NA,1
 ian,iam,ian,exact,0,2026-10-18 7,NA,0
 ian,iam,ian,exact,0,2026-10-18 7,NA,0
 ian,iam,ian,exact,0,2026-10-18 7,NA,0
 icow,snow,NA,rejected,NA,2026-10-18 7,NA,0
-id,s,id,reject (dif meaning),0,2026-10-18 7,NA,0
-ied,red,NA,rejected,1.6,2026-10-18 7,2,0
+id,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ied,red,NA,rejected,1.6,2026-10-18 7,NA,0
 ight,light,light,corrected,1,2026-10-18 7,NA,1
 iim,iam,NA,rejected,2,2026-10-18 7,NA,0
 illght,light,NA,rejected,NA,2026-10-18 7,NA,0
-im,iam,im,reject (dif meaning),0,2026-10-18 7,NA,0
-im,iam,im,reject (dif meaning),0,2026-10-18 7,NA,0
-im,iam,im,reject (dif meaning),0,2026-10-18 7,NA,0
-im,iam,im,reject (dif meaning),0,2026-10-18 7,NA,0
+im,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+im,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+im,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+im,iam,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 inack,black,NA,rejected,NA,2026-10-18 7,NA,0
 ioam,iam,iam,corrected,1,2026-10-18 7,NA,1
-ion,don,ion,reject (dif meaning),0,2026-10-18 7,NA,0
+ion,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 iook,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
 iook,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
 iook,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
 iook,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
 isd,iss,NA,rejected (ambiguous),0.4,2026-10-18 7,0.5,3
-ist,mist,ist,reject (dif meaning),0,2026-10-18 7,NA,0
+ist,mist,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 jellt,jelly,jelly,corrected,0.4,2026-10-18 7,NA,1
-jellyf,jelly,jelly,corrected,1,2026-10-18 7,3.664911064067352,1
+jellyf,jelly,jelly,corrected,1,2026-10-18 7,NA,1
 jing,king,king,corrected,0.4,2026-10-18 7,NA,1
-jon,john,jon,reject (dif meaning),0,2026-10-18 7,NA,0
+jon,john,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 jot,not,hot,corrected,0.4,2026-10-18 7,0.5656854249492381,3
 jot,not,hot,corrected,0.4,2026-10-18 7,0.5656854249492381,3
 juvinile,juvenile,NA,rejected,2,2026-10-18 7,NA,0
@@ -906,33 +906,33 @@ kam,iam,iam,corrected,0.4,2026-10-18 7,0.894427190999916,3
 kight,light,light,corrected,0.4,2026-10-18 7,NA,1
 kight,light,light,corrected,0.4,2026-10-18 7,NA,1
 kin g,king,king,corrected,1,2026-10-18 7,NA,1
-kind,king,kind,reject (dif meaning),0,2026-10-18 7,NA,0
-kinf,king,king,corrected,0.4,2026-10-18 7,2,1
-kng,king,king,corrected,1,2026-10-18 7,1.2000000000000002,1
-know,snow,know,reject (dif meaning),0,2026-10-18 7,NA,0
-kook,look,kook,reject (dif meaning),0,2026-10-18 7,NA,0
-kook,look,kook,reject (dif meaning),0,2026-10-18 7,NA,0
+kind,king,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+kinf,king,king,corrected,0.4,2026-10-18 7,NA,1
+kng,king,king,corrected,1,2026-10-18 7,NA,1
+know,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+kook,look,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+kook,look,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 l ok,look,NA,rejected,2,2026-10-18 7,NA,0
-l8ight,light,light,corrected,1,2026-10-18 7,3.264911064067352,1
-lace,face,lace,reject (dif meaning),0,2026-10-18 7,NA,0
-lack,black,lack,reject (dif meaning),0,2026-10-18 7,NA,0
-larest,forest,NA,rejected,2.4,2026-10-18 7,2.8,0
-lblack,black,black,corrected,1,2026-10-18 7,1.4,1
-led,red,led,reject (dif meaning),0,2026-10-18 7,NA,0
+l8ight,light,light,corrected,1,2026-10-18 7,NA,1
+lace,face,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+lack,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+larest,forest,NA,rejected,2.4,2026-10-18 7,NA,0
+lblack,black,black,corrected,1,2026-10-18 7,NA,1
+led,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 lgitht,light,NA,rejected,NA,2026-10-18 7,NA,0
-lia,lisa,lisa,corrected,1,2026-10-18 7,1.6492422502470643,1
+lia,lisa,lisa,corrected,1,2026-10-18 7,NA,1
 lifgt,light,NA,rejected,NA,2026-10-18 7,NA,0
 lighr,light,light,corrected,0.4,2026-10-18 7,NA,1
-lights,light,lights,reject (dif meaning),0,2026-10-18 7,NA,0
-lights,light,lights,reject (dif meaning),0,2026-10-18 7,NA,0
+lights,light,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+lights,light,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 ligit,light,light,corrected,0.894427190999916,2026-10-18 7,NA,1
 lignt,light,light,corrected,0.4,2026-10-18 7,NA,1
 ligt,light,light,corrected,1,2026-10-18 7,NA,1
 ligt,light,light,corrected,1,2026-10-18 7,NA,1
 ligt,light,light,corrected,1,2026-10-18 7,NA,1
 ligt,light,light,corrected,1,2026-10-18 7,NA,1
-ligtht,light,light,corrected,1,2026-10-18 7,2.7250236800165064,1
-ligtht,light,light,corrected,1,2026-10-18 7,2.7250236800165064,1
+ligtht,light,light,corrected,1,2026-10-18 7,NA,1
+ligtht,light,light,corrected,1,2026-10-18 7,NA,1
 liik,look,NA,rejected,NA,2026-10-18 7,NA,0
 liik,look,NA,rejected,NA,2026-10-18 7,NA,0
 liik,look,NA,rejected,NA,2026-10-18 7,NA,0
@@ -962,10 +962,10 @@ lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 lok,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
-lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,2,1
-lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,2,1
-lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,2,1
-lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,2,1
+lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
+lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
+lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
+lokk,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
 lokke,look,NA,rejected,NA,2026-10-18 7,NA,0
 lokkh,look,NA,rejected,NA,2026-10-18 7,NA,0
 lokok,look,look,corrected,1,2026-10-18 7,NA,1
@@ -975,59 +975,59 @@ lood,look,NA,rejected,2,2026-10-18 7,NA,0
 loog,look,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
 looh,look,look,corrected,0.8,2026-10-18 7,NA,1
 looj,look,look,corrected,0.4,2026-10-18 7,NA,1
-look i,look,NA,rejected,2.8944271909999157,2026-10-18 7,4.0492422502470635,0
+look i,look,NA,rejected,2.8944271909999157,2026-10-18 7,NA,0
 looka,look,NA,rejected (ambiguous),1,2026-10-18 7,1,2
-looked,look,looked,reject (dif meaning),0,2026-10-18 7,NA,0
+looked,look,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 lookk,look,look,corrected,1,2026-10-18 7,NA,1
 lookk,look,look,corrected,1,2026-10-18 7,NA,1
-looks,look,looks,reject (dif meaning),0,2026-10-18 7,NA,0
-looo,look,look,corrected,0.5656854249492381,2026-10-18 7,2,1
+looks,look,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+looo,look,look,corrected,0.5656854249492381,2026-10-18 7,NA,1
 loook,look,look,corrected,1,2026-10-18 7,NA,1
 loook,look,look,corrected,1,2026-10-18 7,NA,1
 lught,light,light,corrected,0.4,2026-10-18 7,NA,1
 maade,made,made,corrected,1,2026-10-18 7,NA,1
-mad,made,mad,reject (dif meaning),0,2026-10-18 7,NA,0
-madeit,made,NA,rejected,1.8601126159491541,2026-10-18 7,2.094427190999916,0
-mae,made,mae,reject (dif meaning),0,2026-10-18 7,NA,0
+mad,made,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+madeit,made,NA,rejected,1.8601126159491541,2026-10-18 7,NA,0
+mae,made,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 mafe,made,made,corrected,0.4,2026-10-18 7,0.8,2
 makde,made,made,corrected,1,2026-10-18 7,NA,1
-make,made,make,reject (dif meaning),0,2026-10-18 7,NA,0
-make,made,make,reject (dif meaning),0,2026-10-18 7,NA,0
-make,made,make,reject (dif meaning),0,2026-10-18 7,NA,0
-make,made,make,reject (dif meaning),0,2026-10-18 7,NA,0
-make,made,make,reject (dif meaning),0,2026-10-18 7,NA,0
-make,made,make,reject (dif meaning),0,2026-10-18 7,NA,0
+make,made,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+make,made,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+make,made,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+make,made,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+make,made,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+make,made,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 meade,made,made,corrected,1,2026-10-18 7,NA,1
 mede,made,made,corrected,0.894427190999916,2026-10-18 7,1.1313708498984762,2
 mest,best,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
-mile,mike,mile,reject (dif meaning),0,2026-10-18 7,NA,0
-mists,mist,mists,reject (dif meaning),0,2026-10-18 7,NA,0
-mlack,black,black,corrected,0.8,2026-10-18 7,1.264911064067352,1
+mile,mike,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+mists,mist,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+mlack,black,black,corrected,0.8,2026-10-18 7,NA,1
 mnot,not,mhot,corrected,0.4,2026-10-18 7,1,2
 mnow,snow,NA,rejected,2,2026-10-18 7,NA,0
 monnk,monk,monk,corrected,1,2026-10-18 7,NA,1
 moonk,monk,monk,corrected,1,2026-10-18 7,NA,1
-most,mist,most,reject (dif meaning),0,2026-10-18 7,NA,0
+most,mist,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 mouk,monk,monk,corrected,0.894427190999916,2026-10-18 7,NA,1
 munk,monk,monk,corrected,0.8,2026-10-18 7,1,2
-my,s,my,reject (dif meaning),0,2026-10-18 7,NA,0
+my,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 na y,baby,NA,rejected,NA,2026-10-18 7,NA,0
 naby,baby,baby,corrected,0.4,2026-10-18 7,0.8,2
-nade,made,made,corrected,0.4,2026-10-18 7,2,1
-nade,made,made,corrected,0.4,2026-10-18 7,2,1
-nade,made,made,corrected,0.4,2026-10-18 7,2,1
-nade,made,made,corrected,0.4,2026-10-18 7,2,1
+nade,made,made,corrected,0.4,2026-10-18 7,NA,1
+nade,made,made,corrected,0.4,2026-10-18 7,NA,1
+nade,made,made,corrected,0.4,2026-10-18 7,NA,1
+nade,made,made,corrected,0.4,2026-10-18 7,NA,1
 napss,naps,naps,corrected,1,2026-10-18 7,NA,1
 nart,art,nayt,corrected,0.8,2026-10-18 7,1,2
-nat,not,nat,reject (dif meaning),0,2026-10-18 7,NA,0
-nbalack,black,NA,rejected,2.6,2026-10-18 7,2.8944271909999157,0
-nblack,black,black,corrected,1,2026-10-18 7,1.894427190999916,1
+nat,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+nbalack,black,NA,rejected,2.6,2026-10-18 7,NA,0
+nblack,black,black,corrected,1,2026-10-18 7,NA,1
 nbt,not,NA,rejected,1.788854381999832,2026-10-18 7,NA,0
-necause,because,because,corrected,0.4,2026-10-18 7,3.1,1
-necause,because,because,corrected,0.4,2026-10-18 7,3.1,1
-nest,best,nest,reject (dif meaning),0,2026-10-18 7,NA,0
-nest,best,nest,reject (dif meaning),0,2026-10-18 7,NA,0
-nest,best,nest,reject (dif meaning),0,2026-10-18 7,NA,0
+necause,because,because,corrected,0.4,2026-10-18 7,NA,1
+necause,because,because,corrected,0.4,2026-10-18 7,NA,1
+nest,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+nest,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+nest,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 nit,not,not,corrected,0.4,2026-10-18 7,1,2
 nit,not,not,corrected,0.4,2026-10-18 7,1,2
 nit,not,not,corrected,0.4,2026-10-18 7,1,2
@@ -1035,44 +1035,44 @@ nit,not,not,corrected,0.4,2026-10-18 7,1,2
 nlack,black,black,corrected,0.4,2026-10-18 7,1.2000000000000002,2
 nmade,made,made,corrected,1,2026-10-18 7,NA,1
 nnt,not,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
-nor,not,nor,reject (dif meaning),0,2026-10-18 7,NA,0
-nor,not,nor,reject (dif meaning),0,2026-10-18 7,NA,0
+nor,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+nor,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 not,hot,not,exact,0,2026-10-18 7,NA,0
-note,not,note,reject (dif meaning),0,2026-10-18 7,NA,0
+note,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 nots,not,NA,rejected (ambiguous),1,2026-10-18 7,1,2
 notso,not,NA,rejected,NA,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,not,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
-now,snow,now,reject (dif meaning),0,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+now,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 noy,not,not,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 noy,not,not,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 noy,not,not,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 noy,not,not,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 noy,not,not,corrected,0.4,2026-10-18 7,0.5656854249492381,2
-noyt,not,not,corrected,1,2026-10-18 7,2,1
+noyt,not,not,corrected,1,2026-10-18 7,NA,1
 npaps,naps,naps,corrected,1,2026-10-18 7,NA,1
 nred,red,red,corrected,1,2026-10-18 7,NA,1
 nsnow,snow,snow,corrected,1,2026-10-18 7,NA,1
-nt,not,nt,reject (dif meaning),0,2026-10-18 7,NA,0
-nt,not,nt,reject (dif meaning),0,2026-10-18 7,NA,0
-nt,not,nt,reject (dif meaning),0,2026-10-18 7,NA,0
-nt,not,nt,reject (dif meaning),0,2026-10-18 7,NA,0
-nt,not,nt,reject (dif meaning),0,2026-10-18 7,NA,0
+nt,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+nt,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+nt,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+nt,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+nt,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 ntot,not,not,corrected,1,2026-10-18 7,NA,1
 oaby,baby,NA,rejected,1.788854381999832,2026-10-18 7,NA,0
-oam,iam,iam,corrected,0.4,2026-10-18 7,2,1
+oam,iam,iam,corrected,0.4,2026-10-18 7,NA,1
 odon,don,don,corrected,1,2026-10-18 7,NA,1
 oea,sea,NA,rejected,2,2026-10-18 7,NA,0
 ofter,after,NA,rejected,2,2026-10-18 7,NA,0
@@ -1080,9 +1080,9 @@ ofter,after,NA,rejected,2,2026-10-18 7,NA,0
 ollok,look,NA,rejected,NA,2026-10-18 7,NA,0
 olook,look,look,corrected,1,2026-10-18 7,NA,1
 ommon,common,common,corrected,1,2026-10-18 7,NA,1
-on,don,on,reject (dif meaning),0,2026-10-18 7,NA,0
+on,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 oncause,because,NA,rejected,2.4,2026-10-18 7,NA,0
-ones,bones,ones,reject (dif meaning),0,2026-10-18 7,NA,0
+ones,bones,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 onot,not,not,corrected,1,2026-10-18 7,NA,1
 onow,snow,NA,rejected,2,2026-10-18 7,NA,0
 ook,look,look,corrected,1,2026-10-18 7,NA,1
@@ -1091,23 +1091,23 @@ ook,look,look,corrected,1,2026-10-18 7,NA,1
 orest,forest,forest,corrected,1,2026-10-18 7,NA,1
 orest,forest,forest,corrected,1,2026-10-18 7,NA,1
 orest,forest,forest,corrected,1,2026-10-18 7,NA,1
-ot,not,ot,reject (dif meaning),0,2026-10-18 7,NA,0
-ot,not,ot,reject (dif meaning),0,2026-10-18 7,NA,0
-ot,not,ot,reject (dif meaning),0,2026-10-18 7,NA,0
-ot,not,ot,reject (dif meaning),0,2026-10-18 7,NA,0
-ot,not,ot,reject (dif meaning),0,2026-10-18 7,NA,0
-ot,not,ot,reject (dif meaning),0,2026-10-18 7,NA,0
-ot,not,ot,reject (dif meaning),0,2026-10-18 7,NA,0
+ot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 owng,king,NA,rejected,NA,2026-10-18 7,NA,0
 oyack,black,NA,rejected,NA,2026-10-18 7,NA,0
-paby,baby,NA,rejected,1.264911064067352,2026-10-18 7,2,0
-pace,face,pace,reject (dif meaning),0,2026-10-18 7,NA,0
-pad,red,pad,reject (dif meaning),0,2026-10-18 7,NA,0
-ped,red,NA,rejected,2,2026-10-18 7,2,0
+paby,baby,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
+pace,face,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+pad,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ped,red,NA,rejected,2,2026-10-18 7,NA,0
 peft,best,NA,rejected,NA,2026-10-18 7,NA,0
-pin,bin,pin,reject (dif meaning),0,2026-10-18 7,NA,0
+pin,bin,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 porotect,protect,protect,corrected,1,2026-10-18 7,NA,1
-protct,protect,protect,corrected,1,2026-10-18 7,3.8944271909999157,1
+protct,protect,protect,corrected,1,2026-10-18 7,NA,1
 protecti,protect,protect,corrected,1,2026-10-18 7,NA,1
 protectme,protect,NA,rejected,2,2026-10-18 7,NA,0
 prt,art,NA,rejected,2,2026-10-18 7,NA,0
@@ -1117,45 +1117,45 @@ puooy,puppy,NA,rejected,NA,2026-10-18 7,NA,0
 pupy,puppy,puppy,corrected,1,2026-10-18 7,NA,1
 pupy,puppy,puppy,corrected,1,2026-10-18 7,NA,1
 racj,rack,rack,corrected,0.4,2026-10-18 7,NA,1
-rad,red,rad,reject (dif meaning),0,2026-10-18 7,NA,0
-rad,red,rad,reject (dif meaning),0,2026-10-18 7,NA,0
-rad,red,rad,reject (dif meaning),0,2026-10-18 7,NA,0
-rash,fresh,rash,reject (dif meaning),0,2026-10-18 7,NA,0
-rd,red,rd,reject (dif meaning),0,2026-10-18 7,NA,0
-rd,red,rd,reject (dif meaning),0,2026-10-18 7,NA,0
-rd,red,rd,reject (dif meaning),0,2026-10-18 7,NA,0
-rea,red,rea,reject (dif meaning),0,2026-10-18 7,NA,0
-rea,red,rea,reject (dif meaning),0,2026-10-18 7,NA,0
-rea,red,rea,reject (dif meaning),0,2026-10-18 7,NA,0
-rea,red,rea,reject (dif meaning),0,2026-10-18 7,NA,0
-rea,red,rea,reject (dif meaning),0,2026-10-18 7,NA,0
-rea,red,rea,reject (dif meaning),0,2026-10-18 7,NA,0
-rea,red,rea,reject (dif meaning),0,2026-10-18 7,NA,0
-rea,red,rea,reject (dif meaning),0,2026-10-18 7,NA,0
-rea,red,rea,reject (dif meaning),0,2026-10-18 7,NA,0
-read,red,read,reject (dif meaning),0,2026-10-18 7,NA,0
-read,red,read,reject (dif meaning),0,2026-10-18 7,NA,0
-read,red,read,reject (dif meaning),0,2026-10-18 7,NA,0
-read,red,read,reject (dif meaning),0,2026-10-18 7,NA,0
-read,red,read,reject (dif meaning),0,2026-10-18 7,NA,0
+rad,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rad,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rad,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rash,fresh,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rd,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rd,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rd,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rea,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rea,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rea,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rea,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rea,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rea,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rea,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rea,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rea,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+read,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+read,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+read,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+read,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+read,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 realyty,reality,reality,corrected,0.8,2026-10-18 7,NA,1
-reasoons,reason,NA,rejected,2,2026-10-18 7,4,0
+reasoons,reason,NA,rejected,2,2026-10-18 7,NA,0
 redi,red,reid,corrected,0.5,2026-10-18 7,1,3
 redt,red,red,corrected,1,2026-10-18 7,NA,1
 ree,red,red,corrected,0.4,2026-10-18 7,0.894427190999916,3
-res,red,res,reject (dif meaning),0,2026-10-18 7,NA,0
-res,red,res,reject (dif meaning),0,2026-10-18 7,NA,0
+res,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+res,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 ret,not,NA,rejected (ambiguous),0.894427190999916,2026-10-18 7,0.894427190999916,3
-rew,red,red,corrected,0.5656854249492381,2026-10-18 7,1.788854381999832,1
-ria,sea,ria,reject (dif meaning),0,2026-10-18 7,NA,0
-rid,red,rid,reject (dif meaning),0,2026-10-18 7,NA,0
-rid,red,rid,reject (dif meaning),0,2026-10-18 7,NA,0
-rid,red,rid,reject (dif meaning),0,2026-10-18 7,NA,0
-roc,red,roc,reject (dif meaning),0,2026-10-18 7,NA,0
-roo,red,woo,corrected,0.8,2026-10-18 7,1.2000000000000002,1
-rorest,forest,forest,corrected,0.4,2026-10-18 7,1.765685424949238,1
-rorest,forest,forest,corrected,0.4,2026-10-18 7,1.765685424949238,1
-rotect,protect,protect,corrected,1,2026-10-18 7,1.365685424949238,1
+rew,red,red,corrected,0.5656854249492381,2026-10-18 7,NA,1
+ria,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rid,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rid,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+rid,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+roc,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+roo,red,woo,corrected,0.8,2026-10-18 7,NA,1
+rorest,forest,forest,corrected,0.4,2026-10-18 7,NA,1
+rorest,forest,forest,corrected,0.4,2026-10-18 7,NA,1
+rotect,protect,protect,corrected,1,2026-10-18 7,NA,1
 rove,cave,rhove,corrected,1,2026-10-18 7,NA,1
 rud,red,NA,rejected,1.6,2026-10-18 7,NA,0
 sa,sea,sa,exact,0,2026-10-18 7,NA,0
@@ -1168,61 +1168,61 @@ sa,sea,sa,exact,0,2026-10-18 7,NA,0
 sa,sea,sa,exact,0,2026-10-18 7,NA,0
 sa,sea,sa,exact,0,2026-10-18 7,NA,0
 sa,sea,sa,exact,0,2026-10-18 7,NA,0
-saby,baby,NA,rejected,1.264911064067352,2026-10-18 7,2,0
-sades,shades,shades,corrected,1,2026-10-18 7,2,1
+saby,baby,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
+sades,shades,shades,corrected,1,2026-10-18 7,NA,1
 saea,sea,sea,corrected,1,2026-10-18 7,1.1313708498984762,2
-san,don,san,reject (dif meaning),0,2026-10-18 7,NA,0
+san,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 sbow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 scow,snow,NA,rejected,1.2000000000000002,2026-10-18 7,NA,0
 seac,sea,sea,corrected,1,2026-10-18 7,NA,1
 seack,black,NA,rejected,NA,2026-10-18 7,NA,0
 seagu,sea,NA,rejected,NA,2026-10-18 7,NA,0
 seak,sea,sea,corrected,1,2026-10-18 7,NA,1
-seam,sea,seam,reject (dif meaning),0,2026-10-18 7,NA,0
+seam,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 sear,sea,NA,rejected (ambiguous),1,2026-10-18 7,1,2
-seas,sea,seas,reject (dif meaning),0,2026-10-18 7,NA,0
-seas,sea,seas,reject (dif meaning),0,2026-10-18 7,NA,0
-seas,sea,seas,reject (dif meaning),0,2026-10-18 7,NA,0
-seas,sea,seas,reject (dif meaning),0,2026-10-18 7,NA,0
-secause,because,because,corrected,1.264911064067352,2026-10-18 7,3.1,1
+seas,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+seas,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+seas,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+seas,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+secause,because,because,corrected,1.264911064067352,2026-10-18 7,NA,1
 sece,face,NA,rejected,NA,2026-10-18 7,NA,0
 sed,red,zed,corrected,0.5656854249492381,2026-10-18 7,0.8,3
-see,sea,see,reject (dif meaning),0,2026-10-18 7,NA,0
-see,sea,see,reject (dif meaning),0,2026-10-18 7,NA,0
-see,sea,see,reject (dif meaning),0,2026-10-18 7,NA,0
-see,sea,see,reject (dif meaning),0,2026-10-18 7,NA,0
-see,sea,see,reject (dif meaning),0,2026-10-18 7,NA,0
+see,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+see,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+see,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+see,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+see,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 ses,sea,sea,corrected,0.4,2026-10-18 7,NA,1
 ses,sea,sea,corrected,0.4,2026-10-18 7,NA,1
 ses,sea,sea,corrected,0.4,2026-10-18 7,NA,1
 sesa,sea,sea,corrected,1,2026-10-18 7,NA,1
-sf,s,sf,reject (dif meaning),0,2026-10-18 7,NA,0
-sh,s,sh,reject (dif meaning),0,2026-10-18 7,NA,0
-sh,s,sh,reject (dif meaning),0,2026-10-18 7,NA,0
-sha,sea,sha,reject (dif meaning),0,2026-10-18 7,NA,0
-sha,sea,sha,reject (dif meaning),0,2026-10-18 7,NA,0
-sha,sea,sha,reject (dif meaning),0,2026-10-18 7,NA,0
-sha,sea,sha,reject (dif meaning),0,2026-10-18 7,NA,0
-shaded,shades,shades,corrected,0.4,2026-10-18 7,2.63059648901659,1
-shaedes,shades,shades,corrected,1,2026-10-18 7,2.6,1
-shea,sea,shea,reject (dif meaning),0,2026-10-18 7,NA,0
-shea,sea,shea,reject (dif meaning),0,2026-10-18 7,NA,0
-shea,sea,shea,reject (dif meaning),0,2026-10-18 7,NA,0
-shea,sea,shea,reject (dif meaning),0,2026-10-18 7,NA,0
+sf,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+sh,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+sh,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+sha,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+sha,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+sha,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+sha,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+shaded,shades,shades,corrected,0.4,2026-10-18 7,NA,1
+shaedes,shades,shades,corrected,1,2026-10-18 7,NA,1
+shea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+shea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+shea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+shea,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 sho,sea,cho,corrected,0.5656854249492381,2026-10-18 7,NA,1
-show,snow,show,reject (dif meaning),0,2026-10-18 7,NA,0
-show,snow,show,reject (dif meaning),0,2026-10-18 7,NA,0
-show,snow,show,reject (dif meaning),0,2026-10-18 7,NA,0
-show,snow,show,reject (dif meaning),0,2026-10-18 7,NA,0
-show,snow,show,reject (dif meaning),0,2026-10-18 7,NA,0
-sia,sea,sia,reject (dif meaning),0,2026-10-18 7,NA,0
+show,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+show,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+show,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+show,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+show,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+sia,sea,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 sicause,because,NA,rejected,2.5656854249492382,2026-10-18 7,NA,0
 skght,light,NA,rejected,NA,2026-10-18 7,NA,0
 sknow,snow,snow,corrected,1,2026-10-18 7,NA,1
-slack,black,slack,reject (dif meaning),0,2026-10-18 7,NA,0
-slack,black,slack,reject (dif meaning),0,2026-10-18 7,NA,0
-slow,snow,slow,reject (dif meaning),0,2026-10-18 7,NA,0
-slow,snow,slow,reject (dif meaning),0,2026-10-18 7,NA,0
+slack,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+slack,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+slow,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+slow,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 smow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 smow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 smow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
@@ -1232,7 +1232,7 @@ smow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 smow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 smow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 sn,s,NA,rejected (ambiguous),1,2026-10-18 7,1,2
-snaw,snow,shaw,corrected,0.4,2026-10-18 7,2,1
+snaw,snow,shaw,corrected,0.4,2026-10-18 7,NA,1
 snbow,snow,snow,corrected,1,2026-10-18 7,NA,1
 snlw,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 snlw,snow,snow,corrected,0.4,2026-10-18 7,NA,1
@@ -1248,90 +1248,90 @@ snoe,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 snoe,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 snoe,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 snoe,snow,snow,corrected,0.4,2026-10-18 7,NA,1
-snows,snow,snows,reject (dif meaning),0,2026-10-18 7,NA,0
+snows,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 snpw,snow,snow,corrected,0.4,2026-10-18 7,NA,1
 snw,snow,snow,corrected,1,2026-10-18 7,NA,1
 snw,snow,snow,corrected,1,2026-10-18 7,NA,1
 snw,snow,snow,corrected,1,2026-10-18 7,NA,1
 snwow,snow,snow,corrected,1,2026-10-18 7,NA,1
-so,s,so,reject (dif meaning),0,2026-10-18 7,NA,0
-son,don,son,reject (dif meaning),0,2026-10-18 7,NA,0
+so,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+son,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 sook,look,NA,rejected,2,2026-10-18 7,NA,0
 sook,look,NA,rejected,2,2026-10-18 7,NA,0
 sook,look,NA,rejected,2,2026-10-18 7,NA,0
-sot,hot,sott,corrected,1,2026-10-18 7,1.6,1
-sot,hot,sott,corrected,1,2026-10-18 7,1.6,1
-sot,not,sott,corrected,1,2026-10-18 7,1.6,1
-sow,snow,sow,reject (dif meaning),0,2026-10-18 7,NA,0
-sow,snow,sow,reject (dif meaning),0,2026-10-18 7,NA,0
-sow,snow,sow,reject (dif meaning),0,2026-10-18 7,NA,0
-spiper,sniper,NA,rejected,1.788854381999832,2026-10-18 7,2.8079059351348343,0
+sot,hot,sott,corrected,1,2026-10-18 7,NA,1
+sot,hot,sott,corrected,1,2026-10-18 7,NA,1
+sot,not,sott,corrected,1,2026-10-18 7,NA,1
+sow,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+sow,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+sow,snow,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+spiper,sniper,NA,rejected,1.788854381999832,2026-10-18 7,NA,0
 sra,sea,sea,corrected,0.4,2026-10-18 7,1,3
 srt,art,art,corrected,0.4,2026-10-18 7,1,2
-ss,s,ss,reject (dif meaning),0,2026-10-18 7,NA,0
+ss,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 ssea,sea,sea,corrected,1,2026-10-18 7,NA,1
-stack,black,stack,reject (dif meaning),0,2026-10-18 7,NA,0
+stack,black,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 stby,baby,NA,rejected,NA,2026-10-18 7,NA,0
-su,s,su,reject (dif meaning),0,2026-10-18 7,NA,0
+su,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 swa,sea,sea,corrected,0.4,2026-10-18 7,1,2
 swea,sea,sea,corrected,1,2026-10-18 7,NA,1
 swea,sea,sea,corrected,1,2026-10-18 7,NA,1
-td,3d,td,reject (dif meaning),0,2026-10-18 7,NA,0
-tecause,because,because,corrected,0.8,2026-10-18 7,2.2,1
-ted,red,ted,reject (dif meaning),0,2026-10-18 7,NA,0
-ted,red,ted,reject (dif meaning),0,2026-10-18 7,NA,0
-ted,red,ted,reject (dif meaning),0,2026-10-18 7,NA,0
-tel,red,tel,reject (dif meaning),0,2026-10-18 7,NA,0
+td,3d,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+tecause,because,because,corrected,0.8,2026-10-18 7,NA,1
+ted,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ted,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ted,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+tel,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 thet,hot,NA,rejected,NA,2026-10-18 7,NA,0
-tight,light,tight,reject (dif meaning),0,2026-10-18 7,NA,0
+tight,light,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 tnow,snow,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
-ton,don,ton,reject (dif meaning),0,2026-10-18 7,NA,0
-ton,don,ton,reject (dif meaning),0,2026-10-18 7,NA,0
+ton,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+ton,don,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 tost,best,NA,rejected,NA,2026-10-18 7,NA,0
-tot,not,tot,reject (dif meaning),0,2026-10-18 7,NA,0
-tot,not,tot,reject (dif meaning),0,2026-10-18 7,NA,0
+tot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+tot,not,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 tred,red,red,corrected,1,2026-10-18 7,NA,1
 tred,red,red,corrected,1,2026-10-18 7,NA,1
 tricvky,tricky,tricky,corrected,1,2026-10-18 7,NA,1
 tricy,tricky,tricky,corrected,1,2026-10-18 7,NA,1
-trip,trim,trip,reject (dif meaning),0,2026-10-18 7,NA,0
-troble,trouble,trouble,corrected,1,2026-10-18 7,1.9313708498984763,1
-troubke,trouble,trouble,corrected,0.4,2026-10-18 7,1.9656854249492381,1
+trip,trim,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+troble,trouble,trouble,corrected,1,2026-10-18 7,NA,1
+troubke,trouble,trouble,corrected,0.4,2026-10-18 7,NA,1
 troulbe,trouble,trouble,corrected,0.5,2026-10-18 7,NA,1
 trouple,trouble,NA,rejected,2,2026-10-18 7,NA,0
-trynks,trunks,trunks,corrected,0.4,2026-10-18 7,2.365685424949238,1
+trynks,trunks,trunks,corrected,0.4,2026-10-18 7,NA,1
 turunks,trunks,trunks,corrected,1,2026-10-18 7,NA,1
 tutut,tutu,tutu,corrected,1,2026-10-18 7,NA,1
 vaby,baby,baby,corrected,0.4,2026-10-18 7,NA,1
-vblack,black,black,corrected,1,2026-10-18 7,1.894427190999916,1
-vecause,because,because,corrected,0.4,2026-10-18 7,3,1
-vecause,because,because,corrected,0.4,2026-10-18 7,3,1
-vest,best,vest,reject (dif meaning),0,2026-10-18 7,NA,0
-vest,best,vest,reject (dif meaning),0,2026-10-18 7,NA,0
-vlack,black,black,corrected,0.4,2026-10-18 7,1.4422205101855958,1
-vlack,black,black,corrected,0.4,2026-10-18 7,1.4422205101855958,1
-vlack,black,black,corrected,0.4,2026-10-18 7,1.4422205101855958,1
-vlack,black,black,corrected,0.4,2026-10-18 7,1.4422205101855958,1
+vblack,black,black,corrected,1,2026-10-18 7,NA,1
+vecause,because,because,corrected,0.4,2026-10-18 7,NA,1
+vecause,because,because,corrected,0.4,2026-10-18 7,NA,1
+vest,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+vest,best,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
+vlack,black,black,corrected,0.4,2026-10-18 7,NA,1
+vlack,black,black,corrected,0.4,2026-10-18 7,NA,1
+vlack,black,black,corrected,0.4,2026-10-18 7,NA,1
+vlack,black,black,corrected,0.4,2026-10-18 7,NA,1
 vook,look,NA,rejected,2,2026-10-18 7,NA,0
 vot,not,NA,rejected (ambiguous),0.8,2026-10-18 7,0.894427190999916,2
-w,s,w,reject (dif meaning),0,2026-10-18 7,NA,0
+w,s,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 wam,iam,sam,corrected,0.4,2026-10-18 7,0.5656854249492381,2
 waok,look,NA,rejected,NA,2026-10-18 7,NA,0
 wea,sea,sea,corrected,0.4,2026-10-18 7,1,2
 wea,sea,sea,corrected,0.4,2026-10-18 7,1,2
 wea,sea,sea,corrected,0.4,2026-10-18 7,1,2
 wea,sea,sea,corrected,0.4,2026-10-18 7,1,2
-wed,red,wed,reject (dif meaning),0,2026-10-18 7,NA,0
+wed,red,NA,reject (dif meaning),NA,2026-10-18 7,NA,0
 wfter,after,after,corrected,0.5656854249492381,2026-10-18 7,NA,1
 wfter,after,after,corrected,0.5656854249492381,2026-10-18 7,NA,1
 whght,light,NA,rejected,NA,2026-10-18 7,NA,0
-wlack,black,NA,rejected,1.4422205101855958,2026-10-18 7,1.6492422502470643,0
-wlack,black,NA,rejected,1.4422205101855958,2026-10-18 7,1.6492422502470643,0
-wlack,black,NA,rejected,1.4422205101855958,2026-10-18 7,1.6492422502470643,0
+wlack,black,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
+wlack,black,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
+wlack,black,NA,rejected,1.4422205101855958,2026-10-18 7,NA,0
 wnow,snow,snow,corrected,0.4,2026-10-18 7,NA,1
-wook,look,woo,corrected,1,2026-10-18 7,2,1
-wook,look,woo,corrected,1,2026-10-18 7,2,1
-wook,look,woo,corrected,1,2026-10-18 7,2,1
-wot,not,NA,rejected,1.264911064067352,2026-10-18 7,1.6,0
+wook,look,woo,corrected,1,2026-10-18 7,NA,1
+wook,look,woo,corrected,1,2026-10-18 7,NA,1
+wook,look,woo,corrected,1,2026-10-18 7,NA,1
+wot,not,NA,rejected,1.264911064067352,2026-10-18 7,NA,0
 yaby,baby,baby,corrected,0.894427190999916,2026-10-18 7,NA,1
 unif,uni,uni,corrected,1,2026-10-25 2,NA,1

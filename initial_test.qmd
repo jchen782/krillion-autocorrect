@@ -19,6 +19,8 @@ execute:
     message: false
 ---
 
+This notebook records the earlier experiments. The current matcher and report are in [index.qmd](index.qmd).
+
 ```{r}
 #| message: false
 #| label: loading-packages
@@ -469,7 +471,6 @@ msr_test <- map(test_set, function(x) {
 }) |>
     bind_rows()
 
-write_csv(msr_test, "saved/msr_autocorrect.csv")
 ```
 
 
@@ -497,7 +498,6 @@ github_test <- map(test_set, function(x) {
 }) |>
     bind_rows()
 
-write_csv(github_test, "saved/github_autocorrect.csv")
 ```
 
 ### Tesing Against Multi-Typos
@@ -524,5 +524,4 @@ multi_test <- map(test_set, function(x) {
 }) |>
     bind_rows()
 
-write_csv(multi_test, "saved/nlpaug_multi_autocorrect.csv")
 ```

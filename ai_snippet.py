@@ -1,5 +1,4 @@
-# used ai to generate snippet based on my crappy incoherent code in archive_test
-# also because i lwk only have real-world experience with R (not a cs major at all lmao)
+"""Python example of the autocorrect pipeline evaluated in index.qmd."""
 
 import math
 import re
@@ -99,28 +98,41 @@ def autocorrect(
     intercept: float = 0.957,
     slope: float = 0.059,
     max_candidates: int = 100,
+    answer_ids: dict[str, str] | None = None,
 ) -> dict:
+    """Match normalized answers or aliases. Supply their canonical IDs for scoring."""
     clean_input = normalize_str(guess)
     total_len = len(clean_input)
+    result = {
+        "matched_answer": None,
+        "matched_answer_id": None,
+        "vetoed_input": None,
+        "confidence": "rejected",
+        "distance": None,
+        "second_best_distance": None,
+        "num_valid": 0,
+    }
     if total_len == 0:
-        return {"matched_answer": None, "confidence": "rejected", "distance": None, "second_best_distance": None, "num_valid": 0}
+        return result
 
-    prompt_set = prompt_answers if isinstance(prompt_answers, set) else set(prompt_answers)
+    if isinstance(prompt_answers, set):
+        prompt_answers = sorted(prompt_answers)
+
+    def answer_id(answer: str) -> str:
+        return answer if answer_ids is None else answer_ids[answer]
 
     # 1. Exact match against today's prompt
-    if clean_input in prompt_set:
-        return {"matched_answer": clean_input, "confidence": "exact", "distance": 0.0, "second_best_distance": None, "num_valid": 0}
+    if clean_input in prompt_answers:
+        return dict(result, matched_answer=clean_input, matched_answer_id=answer_id(clean_input),
+                    confidence="exact", distance=0.0)
 
     # 2. Veto if the guess is an exact match for a different known concept
     if clean_input in global_distractors:
-        return {"matched_answer": clean_input, "confidence": "reject (dif meaning)", "distance": 0.0, "second_best_distance": None, "num_valid": 0}
+        return dict(result, vetoed_input=clean_input, confidence="reject (dif meaning)")
 
     # 3. Generous length pruning + exact 0.4 * OSA lower-bound filter
     prune_dist = math.ceil(max(1.0, intercept + slope * (total_len + 2)))
     candidates = [ans for ans in prompt_answers if abs(len(ans) - total_len) <= prune_dist]
-    if not candidates:
-        return {"matched_answer": None, "confidence": "rejected", "distance": None, "second_best_distance": None, "num_valid": 0}
-
     shortlist = []
     for ans in candidates:
         pair_len = min(total_len, len(ans))
@@ -128,10 +140,10 @@ def autocorrect(
         max_osa = 1 if pair_len <= 5 else math.floor(max_dist / 0.4)
         osa_dist = OSA.distance(clean_input, ans)
         if osa_dist <= max_osa:
-            shortlist.append((osa_dist, ans, pair_len, max_dist))
+            shortlist.append((osa_dist, ans, max_dist))
 
     if not shortlist:
-        return {"matched_answer": None, "confidence": "rejected", "distance": None, "second_best_distance": None, "num_valid": 0}
+        return result
 
     if len(shortlist) > max_candidates:
         shortlist = sorted(shortlist, key=lambda x: x[0])[:max_candidates]
@@ -139,44 +151,36 @@ def autocorrect(
     # 4. Keyboard-weighted DP + multi-word check + tie-breaking by prompt_answers order
     fine_distances = []
     valid = []
-    for osa_dist, ans, pair_len, max_dist in shortlist:
+    for _, ans, max_dist in shortlist:
         kb_dist = kb_edit_distance(clean_input, ans, key_cost)
         fine_distances.append(kb_dist)
-        max_osa_final = 1 if pair_len <= 5 else float("inf")
-        if kb_dist <= max_dist and osa_dist <= max_osa_final:
-            if passes_word_check(clean_input, ans, key_cost, intercept, slope):
-                valid.append((kb_dist, ans))
+        if kb_dist <= max_dist and passes_word_check(clean_input, ans, key_cost, intercept, slope):
+            valid.append((kb_dist, ans))
 
-    sorted_dists = sorted(fine_distances)
-    second_best_dist = sorted_dists[1] if len(sorted_dists) >= 2 else None
+    if not valid:
+        return dict(result, distance=min(fine_distances))
 
-    if valid:
-        best_dist, best_match = min(valid, key=lambda x: x[0])
-        return {
-            "matched_answer": best_match,
-            "confidence": "corrected",
-            "distance": best_dist,
-            "second_best_distance": second_best_dist,
-            "num_valid": len(valid),
-        }
-
-    return {
-        "matched_answer": None,
-        "confidence": "rejected",
-        "distance": sorted_dists[0] if sorted_dists else None,
-        "second_best_distance": second_best_dist,
-        "num_valid": 0,
-    }
+    # Several eligible aliases can lead to the same scored answer.
+    eligible_by_id = {}
+    for distance, answer in sorted(valid, key=lambda candidate: candidate[0]):
+        eligible_by_id.setdefault(answer_id(answer), (distance, answer))
+    eligible = list(eligible_by_id.values())
+    best_dist, best_match = eligible[0]
+    runner_up_dist = eligible[1][0] if len(eligible) > 1 else None
+    result = dict(result, distance=best_dist, second_best_distance=runner_up_dist,
+                  num_valid=len(eligible))
+    if len(best_match) <= 4 and runner_up_dist is not None and runner_up_dist - best_dist < 0.1:
+        return dict(result, confidence="rejected (ambiguous)")
+    return dict(result, matched_answer=best_match, matched_answer_id=answer_id(best_match),
+                confidence="corrected")
 
 
 if __name__ == "__main__":
     key_cost = build_key_costs("qwerty")
-    # Order prompt_answers from most common (lowest points) to rarest to break ties
-    prompt_answers = ["sea donkey", "threebanded sheephead", "spade toothed whale", "yellow tea"]
-    archive_non_niche = ["sea monkey", "guitar", "sitar"]
-    global_distractors = build_global_distractors(archive_non_niche, prompt_answers)
-
-    print(autocorrect("sea monkey", prompt_answers, global_distractors, key_cost))
-    print(autocorrect("sade tppthed whale", prompt_answers, global_distractors, key_cost))
-    print(autocorrect("yellow red", prompt_answers, global_distractors, key_cost))
-    print(autocorrect("full", prompt_answers, global_distractors, key_cost))
+    prompt_answers = ["gold"]
+    distractors = build_global_distractors([], prompt_answers)
+    for guess in ("golf", "good"):
+        print(guess, "without veto", autocorrect(guess, prompt_answers, set(), key_cost))
+        print(guess, "with veto", autocorrect(guess, prompt_answers, distractors, key_cost))
+    print(autocorrect("sea donkey", ["sea donkey"], set(), key_cost,
+                      answer_ids={"sea donkey": "threebanded-sheephead"}))
