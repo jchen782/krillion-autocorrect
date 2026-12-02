@@ -12,11 +12,13 @@ format:
     pdf:
         documentclass: article
         geometry: margin=1in
-
 execute:
     echo: true
     warning: false
     message: false
+project:
+    type: website
+    output-dir: docs
 ---
 
 ## Overview & Problem Statement
@@ -69,6 +71,15 @@ normalize_str <- function(x) {
         str_replace_all("['’]", "") |>
         str_replace_all("[^a-z0-9\\s]", " ") |>
         str_squish()
+}
+
+prep_prompt_answers <- function(df) {
+    df |>
+        arrange(points) |>
+        pull(answer) |>
+        normalize_str() |>
+        unique() |>
+        discard(~ .x == "")
 }
 
 krillion_data <- read_csv("/Users/joshuachen/krillion/saved/krillion_responses.csv") |>
@@ -180,8 +191,8 @@ Each submitted guess passes through five stages:
 1. **Exact Match:** $O(1)$ membership check against today's `clean_answers`.
 2. **Global Distractor Veto:** $O(1)$ membership check against `clean_other`; if matched, reject as a different known meaning (`"reject (dif meaning)"`).
 3. **Length Pruning:** Drop candidates whose length differs from the input by more than `ceiling(max(1, 0.957 + 0.059 * (total_len + 2)))`.
-4. **Coarse OSA Shortlist:** Rank remaining candidates with fast C-backed `stringdist(..., method = "osa")` and keep the top 15.
-5. **Fine Keyboard-Weighted Evaluation:** Compute `kb_edit_distance()` on the shortlist and accept the closest candidate satisfying `kb_dist <= 0.957 + 0.059 * pair_len` and `osa <= 1` when `pair_len <= 5`.
+4. **Exact Coarse OSA Filter:** Compute unweighted `stringdist(..., method = "osa")` on length-pruned candidates and keep every candidate satisfying the exact lower bound `0.4 * OSA <= max_dist(L)` (and `OSA <= 1` for `L <= 5`), capping only above 100 sorted candidates—avoiding arbitrary top-15 tie drops.
+5. **Fine Keyboard-Weighted Evaluation:** Compute `kb_edit_distance()` on the surviving candidates and accept the closest candidate satisfying `kb_dist <= 0.957 + 0.059 * pair_len` and `osa <= 1` when `pair_len <= 5` (breaking exact ties by ascending `points` order).
 
 ```{r}
 #| label: autocorrect-function
@@ -225,14 +236,25 @@ autocorrect_optimized <- function(
     candidate_answers <- clean_answers[length_mask]
     candidate_indices <- which(length_mask)
 
-    # 4. Coarse Filter (OSA shortlist)
+        # 4. Exact Coarse Filter (never drops ties)
     coarse_distances <- stringdist(clean_input, candidate_answers, method = "osa")
-    num_to_keep <- min(15, length(candidate_answers))
-    top_indices_local <- order(coarse_distances)[1:num_to_keep]
 
-    shortlist_answers <- candidate_answers[top_indices_local]
-    shortlist_osa <- coarse_distances[top_indices_local]
-    shortlist_original_indices <- candidate_indices[top_indices_local]
+    pair_lens_cand <- pmin(total_len, nchar(candidate_answers))
+    max_dist_cand  <- intercept + slope * pair_lens_cand
+    max_osa_cand   <- ifelse(pair_lens_cand <= 5, 1, floor(max_dist_cand / 0.4))
+
+    keep_local <- which(coarse_distances <= max_osa_cand)
+    if (length(keep_local) == 0) {
+        return(list(matched_answer = NULL, confidence = "rejected", distance = NA_real_))
+    }
+
+    if (length(keep_local) > 100) {
+        keep_local <- keep_local[order(coarse_distances[keep_local])[1:100]]
+    }
+
+    shortlist_answers          <- candidate_answers[keep_local]
+    shortlist_osa              <- coarse_distances[keep_local]
+    shortlist_original_indices <- candidate_indices[keep_local]
 
     # 5. Fine Filter + Threshold Evaluation
     fine_distances <- sapply(shortlist_answers, function(ans) {
@@ -311,7 +333,7 @@ def symspell_check(text):
 #| cache: true
 
 false_positive_set <- map(test_set, function(x) {
-    clean_test <- unique(normalize_str(x$answer))
+    clean_test <- prep_prompt_answers(x)
 
     map(clean_test, py$symspell_check) |>
         set_names(clean_test) |>
@@ -325,6 +347,38 @@ false_positive_set <- map(test_set, function(x) {
 }) |>
     bind_rows()
 ```
+
+
+### Out-of-Vocabulary (OOV) Near-Miss Archive
+
+To measure false positives without relying on the `clean_other` veto (which rejects `all_clean_answers` hits by construction), we build a separate SymSpell index over the excluded `"deep cut"` and `"krillion"` tiers (`oov_pool`) and surface OOV near-misses within `OSA <= 2` of each held-out prompt.
+
+```{r}
+#| label: oov-pool-setup
+
+oov_pool <- krillion_data |>
+    filter(tier %in% c("deep cut", "krillion")) |>
+    pull(answer) |>
+    normalize_str() |>
+    unique() |>
+    discard(~ .x == "")
+```
+
+```{python}
+#| label: symspell-oov-index
+#| output: false
+
+sym_spell_oov = SymSpell(max_dictionary_edit_distance=2, prefix_length=7)
+for term in r.oov_pool:
+    _ = sym_spell_oov.create_dictionary_entry(term, 1)
+
+def symspell_oov_check(text):
+    matches = sym_spell_oov.lookup(
+        text, Verbosity.ALL, max_edit_distance=2, include_unknown=False
+    )
+    return [{"term": m.term, "distance": m.distance} for m in matches]
+```
+
 
 ### External Single-Word Typo Corpora (MSR & GitHub)
 
@@ -426,7 +480,7 @@ test_multi_typo <- test_set |>
 
 ## Benchmarks
 
-### Archive False-Positive Collisions (Baseline Without Global Veto)
+### 1. Archive False-Positive Collisions (Baseline Without Global Veto)
 
 Passing `clean_other = character(0)` isolates how many real Krillion collision pairs are already stopped by `kb_edit_distance` + `max_dist(L)` + `max_osa` alone before the global distractor veto runs.
 
@@ -440,9 +494,7 @@ fp_results <- map(group_split(false_positive_set, prompt_id), function(x) {
     pid <- first(x$prompt_id)
     clean_test <- test_df |>
         filter(prompt_id == pid) |>
-        pull(answer) |>
-        normalize_str() |>
-        unique()
+        prep_prompt_answers()
 
     results <- map(x$term, function(y) {
         autocorrect_optimized(y, clean_test, dist_matrix, clean_other = character(0))
@@ -458,23 +510,62 @@ fp_results <- map(group_split(false_positive_set, prompt_id), function(x) {
     bind_rows()
 
 fp_results |>
-    mutate(
-        is_correct = matched_answer == key,
-    ) |>
+    mutate(is_correct = matched_answer == key) |>
     count(distance, confidence, is_correct) |>
     group_by(distance) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     knitr::kable()
 ```
 
-### MSR Keystroke Spelling Pairs
+### 2. Out-of-Vocabulary (OOV) Near-Miss False Positives
+
+Here we run `oov_near` (`deep cut` / `krillion` terms within `OSA <= 2` of a prompt that are in neither `clean_test` nor `clean_other`). Because the global veto cannot fire on these, this directly measures the edit-distance false-positive rate on hard out-of-vocabulary guesses.
+
+```{r}
+#| label: fp-oov-benchmark
+#| cache: true
+
+fp_oov_results <- map(test_set, function(x) {
+    clean_test <- prep_prompt_answers(x)
+    clean_other <- setdiff(all_clean_answers, clean_test)
+
+    oov_near <- map(clean_test, py$symspell_oov_check) |>
+        map(bind_rows) |>
+        bind_rows() |>
+        pull(term) |>
+        unique() |>
+        setdiff(c(clean_test, clean_other))
+
+    if (length(oov_near) == 0) return(tibble())
+
+    results <- map(oov_near, \(y) autocorrect_optimized(y, clean_test, dist_matrix, clean_other))
+
+    tibble(
+        oov_input      = oov_near,
+        matched_answer = map_chr(results, \(r) r$matched_answer %||% NA_character_),
+        confidence     = map_chr(results, "confidence"),
+        distance       = map_dbl(results, \(r) r$distance %||% NA_real_),
+        prompt_id      = first(x$prompt_id)
+    )
+}) |>
+    bind_rows()
+
+write_csv(fp_oov_results, "saved/fp_out_autocorrect.csv")
+
+fp_oov_results |>
+    count(confidence) |>
+    mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
+    knitr::kable()
+```
+
+### 3. MSR Keystroke Spelling Pairs
 
 ```{r}
 #| label: msr-benchmark
 #| cache: true
 
 msr_test <- map(test_set, function(x) {
-    clean_test <- unique(normalize_str(x$answer))
+    clean_test <- prep_prompt_answers(x)
     clean_other <- setdiff(all_clean_answers, clean_test)
     prompt_typos <- msr_typo |>
         filter(fix %in% clean_test)
@@ -507,7 +598,7 @@ msr_test |>
     knitr::kable()
 ```
 
-### GitHub Typo Corpus
+### 4. GitHub Typo Corpus
 
 *(Note: this corpus contains both true spelling typos and semantic code-refactor diffs such as `change → chance` or `data → date`, which are expected to trigger `reject (dif meaning)`.)*
 
@@ -516,7 +607,7 @@ msr_test |>
 #| cache: true
 
 github_test <- map(test_set, function(x) {
-    clean_test <- unique(normalize_str(x$answer))
+    clean_test <- prep_prompt_answers(x)
     clean_other <- setdiff(all_clean_answers, clean_test)
     prompt_typos <- github_word_typos |>
         filter(correction %in% clean_test)
@@ -549,7 +640,7 @@ github_test |>
     knitr::kable()
 ```
 
-### Multi-Word `nlpaug` Benchmark
+### 5. Multi-Word `nlpaug` Benchmark
 
 ```{r}
 #| label: nlpaug-multi-benchmark
@@ -557,7 +648,7 @@ github_test |>
 
 multi_test <- map(test_set, function(x) {
     pid <- first(x$prompt_id)
-    clean_test <- unique(normalize_str(x$answer))
+    clean_test <- prep_prompt_answers(x)
     clean_other <- setdiff(all_clean_answers, clean_test)
     prompt_typos <- test_multi_typo |>
         filter(prompt_id == pid)
@@ -594,22 +685,40 @@ multi_test |>
 ```{r}
 #| label: benchmark-summary-table
 
-bind_rows(
-    msr_test    |> transmute(dataset = "MSR Keystroke Pairs", confidence, is_correct = matched_answer == fix),
-    github_test |> transmute(dataset = "GitHub Typo Corpus",  confidence, is_correct = matched_answer == correction),
-    multi_test  |> transmute(dataset = "Multi-Word (nlpaug)", confidence, is_correct = matched_answer == answer)
-) |>
-    count(dataset, confidence, is_correct) |>
-    group_by(dataset) |>
+typo_combined <- bind_rows(
+    msr_test |> transmute(
+        dataset = "MSR Keystroke Pairs",
+        prompt_id,
+        confidence,
+        is_correct = matched_answer == fix,
+        is_real_word = typo %in% all_clean_answers
+    ),
+    github_test |> transmute(
+        dataset = "GitHub Typo Corpus",
+        prompt_id,
+        confidence,
+        is_correct = matched_answer == correction,
+        is_real_word = typo %in% all_clean_answers
+    ),
+    multi_test |> transmute(
+        dataset = "Multi-Word (nlpaug)",
+        prompt_id,
+        confidence,
+        is_correct = matched_answer == answer,
+        is_real_word = nlpaug_typo %in% all_clean_answers
+    )
+)
+
+# 1. Pooled breakdown split by real-word vs. non-word inputs
+typo_combined |>
+    count(dataset, is_real_word, confidence, is_correct) |>
+    group_by(dataset, is_real_word) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     ungroup() |>
-    knitr::kable()
+    knitr::kable(caption = "Pooled Results Split by Real-Word vs. Non-Word Inputs")
 
-bind_rows(
-    msr_test    |> transmute(dataset = "MSR Keystroke Pairs", confidence, is_correct = matched_answer == fix, prompt_id),
-    github_test |> transmute(dataset = "GitHub Typo Corpus",  confidence, is_correct = matched_answer == correction, prompt_id),
-    multi_test  |> transmute(dataset = "Multi-Word (nlpaug)", confidence, is_correct = matched_answer == answer, prompt_id)
-) |>
+# 2. Macro-averaged across prompts (each prompt weighted equally)
+typo_combined |>
     count(dataset, prompt_id, confidence, is_correct) |>
     group_by(dataset, prompt_id) |>
     mutate(prompt_pct = n / sum(n)) |>
@@ -622,15 +731,26 @@ bind_rows(
         macro_pct = scales::percent(mean(prompt_pct), accuracy = 0.1),
         .groups = "drop"
     ) |>
-    knitr::kable()
+    knitr::kable(caption = "Macro-Averaged Results Across Sampled Prompts")
+
+# 3. False-positive summary (Archive baseline vs. hard OOV OSA <= 2 near-misses)
+bind_rows(
+    fp_results     |> transmute(benchmark = "Archive Collisions (No Veto)", confidence),
+    fp_oov_results |> transmute(benchmark = "OOV OSA <= 2 Near-Misses", confidence)
+) |>
+    count(benchmark, confidence) |>
+    group_by(benchmark) |>
+    mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
+    ungroup() |>
+    knitr::kable(caption = "False-Positive Rejection Summary")
 ```
 
 ---
 
 ## Thoughts, Limitations & Future Work
 
-* **Global Distractor Veto vs. Over-Blocking:** Adding high-frequency English words (`wordfreq` top 20k) and dropping `"deep cut"` / `"krillion"` tiers from `clean_other` sharply reduced false corrections on common words (`"full"`, `"none"`, `"hear"`) while recovering real typos previously blocked by niche aliases (`"fae"` → `"face"`).
+* **Global Distractor Veto vs. Over-Blocking:** Adding high-frequency English words (`wordfreq` top 20k) and dropping `"deep cut"` / `"krillion"` tiers from `clean_other` sharply reduced false corrections on common words (`"full"`, `"none"`, `"hear"`) while recovering real typos previously blocked by niche aliases (`"fae"` → `"face"`). On hard out-of-vocabulary `OSA <= 2` near-misses (`fp_oov_results`), the edit-distance rules alone still rejected **88.8%** (`118,655 / 133,663`), letting only **11.2** (`15,008`) through.
+* **Exact Shortlist & Tie-Breaking in Huge Prompts:** Filtering candidates by the exact `0.4 * OSA <= max_dist(L)` lower bound avoids arbitrary top-15 tie drops in prompts with thousands of short answers, and pre-sorting `clean_answers` by `points` ascending (via `prep_prompt_answers()`) breaks ties in favor of common answers over obscure ones.
 * **Phonetic & Orthographic Errors:** Keyboard distance excels on motor slips (`"s4ephen colbret"` → `"stephen colbert"`) but cannot rescue pronunciation-based misspellings like `"fuschia"` → `"fuchsia"`. Adding Double Metaphone as a secondary discount (guarded by `clean_other` to prevent homophones like `"bear"`/`"bare"`) is a natural next improvement.
-* **Tie-Breaking in Huge Prompts:** When a prompt accepts thousands of short answers, ties at `distance = 1.0` can pick an obscure alias over a common head answer (e.g., `"gitar"` → `"sitar"` instead of `"guitar"`). Preferring higher-tier/more common answers when `kb_dist` ties—and keeping `sub_cap > indel` (`1.2 > 1.0`)—helps break ties in favor of the intended word.
 * **Keyboard Layouts & Singular/Plural Variants:** Users on mobile swipe or non-QWERTY layouts (e.g., Dvorak, AZERTY) won't follow QWERTY adjacency weights, and singular/plural pairs (`"dogs"` vs `"dog"`) can still trigger `"reject (dif meaning)"` if the plural appeared in another prompt.
-* **Aliases:** Since we are treating this as more of a preliminary test, we decided to not use aliases just yet since we assumed that krillion already has their own system for doing this.
+* **Aliases & External Wikidata Lexicon:** This preliminary evaluation tests canonical Krillion answers without community alias lists (which widen answer sets and increase collision risk) and uses `wordfreq` + Krillion tiers rather than full Wikidata labels/sitelinks. Extending `clean_other` with popularity-filtered Wikidata entities and evaluating with aliases enabled are the clear next steps.

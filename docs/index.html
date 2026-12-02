@@ -2357,20 +2357,22 @@ window.Quarto = {
   <li><a href="#held-out-evaluation-datasets-20-prompts" id="toc-held-out-evaluation-datasets-20-prompts" class="nav-link" data-scroll-target="#held-out-evaluation-datasets-20-prompts"><span class="header-section-number">6</span> Held-Out Evaluation Datasets (20 Prompts)</a>
   <ul class="collapse">
   <li><a href="#archive-collision-pairs-symspell" id="toc-archive-collision-pairs-symspell" class="nav-link" data-scroll-target="#archive-collision-pairs-symspell"><span class="header-section-number">6.1</span> Archive Collision Pairs (SymSpell)</a></li>
-  <li><a href="#external-single-word-typo-corpora-msr-github" id="toc-external-single-word-typo-corpora-msr-github" class="nav-link" data-scroll-target="#external-single-word-typo-corpora-msr-github"><span class="header-section-number">6.2</span> External Single-Word Typo Corpora (MSR &amp; GitHub)</a></li>
-  <li><a href="#synthetic-multi-word-typos-nlpaug" id="toc-synthetic-multi-word-typos-nlpaug" class="nav-link" data-scroll-target="#synthetic-multi-word-typos-nlpaug"><span class="header-section-number">6.3</span> Synthetic Multi-Word Typos (<code>nlpaug</code>)</a></li>
+  <li><a href="#out-of-vocabulary-oov-near-miss-archive" id="toc-out-of-vocabulary-oov-near-miss-archive" class="nav-link" data-scroll-target="#out-of-vocabulary-oov-near-miss-archive"><span class="header-section-number">6.2</span> Out-of-Vocabulary (OOV) Near-Miss Archive</a></li>
+  <li><a href="#external-single-word-typo-corpora-msr-github" id="toc-external-single-word-typo-corpora-msr-github" class="nav-link" data-scroll-target="#external-single-word-typo-corpora-msr-github"><span class="header-section-number">6.3</span> External Single-Word Typo Corpora (MSR &amp; GitHub)</a></li>
+  <li><a href="#synthetic-multi-word-typos-nlpaug" id="toc-synthetic-multi-word-typos-nlpaug" class="nav-link" data-scroll-target="#synthetic-multi-word-typos-nlpaug"><span class="header-section-number">6.4</span> Synthetic Multi-Word Typos (<code>nlpaug</code>)</a></li>
   </ul></li>
   <li><a href="#benchmarks" id="toc-benchmarks" class="nav-link" data-scroll-target="#benchmarks"><span class="header-section-number">7</span> Benchmarks</a>
   <ul class="collapse">
   <li><a href="#archive-false-positive-collisions-baseline-without-global-veto" id="toc-archive-false-positive-collisions-baseline-without-global-veto" class="nav-link" data-scroll-target="#archive-false-positive-collisions-baseline-without-global-veto"><span class="header-section-number">7.1</span> 1. Archive False-Positive Collisions (Baseline Without Global Veto)</a></li>
-  <li><a href="#msr-keystroke-spelling-pairs" id="toc-msr-keystroke-spelling-pairs" class="nav-link" data-scroll-target="#msr-keystroke-spelling-pairs"><span class="header-section-number">7.2</span> 2. MSR Keystroke Spelling Pairs</a></li>
-  <li><a href="#github-typo-corpus" id="toc-github-typo-corpus" class="nav-link" data-scroll-target="#github-typo-corpus"><span class="header-section-number">7.3</span> 3. GitHub Typo Corpus</a></li>
-  <li><a href="#multi-word-nlpaug-benchmark" id="toc-multi-word-nlpaug-benchmark" class="nav-link" data-scroll-target="#multi-word-nlpaug-benchmark"><span class="header-section-number">7.4</span> 4. Multi-Word <code>nlpaug</code> Benchmark</a></li>
-  <li><a href="#combined-summary" id="toc-combined-summary" class="nav-link" data-scroll-target="#combined-summary"><span class="header-section-number">7.5</span> Combined Summary</a></li>
+  <li><a href="#out-of-vocabulary-oov-near-miss-false-positives" id="toc-out-of-vocabulary-oov-near-miss-false-positives" class="nav-link" data-scroll-target="#out-of-vocabulary-oov-near-miss-false-positives"><span class="header-section-number">7.2</span> 2. Out-of-Vocabulary (OOV) Near-Miss False Positives</a></li>
+  <li><a href="#msr-keystroke-spelling-pairs" id="toc-msr-keystroke-spelling-pairs" class="nav-link" data-scroll-target="#msr-keystroke-spelling-pairs"><span class="header-section-number">7.3</span> 3. MSR Keystroke Spelling Pairs</a></li>
+  <li><a href="#github-typo-corpus" id="toc-github-typo-corpus" class="nav-link" data-scroll-target="#github-typo-corpus"><span class="header-section-number">7.4</span> 4. GitHub Typo Corpus</a></li>
+  <li><a href="#multi-word-nlpaug-benchmark" id="toc-multi-word-nlpaug-benchmark" class="nav-link" data-scroll-target="#multi-word-nlpaug-benchmark"><span class="header-section-number">7.5</span> 5. Multi-Word <code>nlpaug</code> Benchmark</a></li>
+  <li><a href="#combined-summary" id="toc-combined-summary" class="nav-link" data-scroll-target="#combined-summary"><span class="header-section-number">7.6</span> Combined Summary</a></li>
   </ul></li>
   <li><a href="#thoughts-limitations-future-work" id="toc-thoughts-limitations-future-work" class="nav-link" data-scroll-target="#thoughts-limitations-future-work"><span class="header-section-number">8</span> Thoughts, Limitations &amp; Future Work</a></li>
   </ul>
-<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="index.html"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="index.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
 </div>
 <main class="content" id="quarto-document-content">
 
@@ -2443,21 +2445,30 @@ window.Quarto = {
 <span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>        <span class="fu">str_squish</span>()</span>
 <span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>}</span>
 <span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>krillion_data <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">&quot;/Users/joshuachen/krillion/saved/krillion_responses.csv&quot;</span>) <span class="sc">|&gt;</span></span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>        <span class="at">prompt_id =</span> <span class="fu">paste</span>(date, prompt_num),</span>
-<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>        <span class="at">answer =</span> <span class="fu">normalize_str</span>(answer)</span>
-<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>all_clean_answers <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
-<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>    krillion_data <span class="sc">|&gt;</span></span>
-<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>        <span class="fu">filter</span>(tier <span class="sc">!=</span> <span class="st">&quot;deep cut&quot;</span>, tier <span class="sc">!=</span> <span class="st">&quot;krillion&quot;</span>) <span class="sc">|&gt;</span></span>
-<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>        <span class="fu">pull</span>(answer),</span>
-<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>    py<span class="sc">$</span>common_words</span>
-<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
-<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>    <span class="fu">normalize_str</span>() <span class="sc">|&gt;</span></span>
-<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>    <span class="fu">unique</span>() <span class="sc">|&gt;</span></span>
-<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">discard</span>(<span class="sc">~</span> .x <span class="sc">==</span> <span class="st">&quot;&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>prep_prompt_answers <span class="ot">&lt;-</span> <span class="cf">function</span>(df) {</span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>    df <span class="sc">|&gt;</span></span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>        <span class="fu">arrange</span>(points) <span class="sc">|&gt;</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>        <span class="fu">pull</span>(answer) <span class="sc">|&gt;</span></span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>        <span class="fu">normalize_str</span>() <span class="sc">|&gt;</span></span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>        <span class="fu">unique</span>() <span class="sc">|&gt;</span></span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>        <span class="fu">discard</span>(<span class="sc">~</span> .x <span class="sc">==</span> <span class="st">&quot;&quot;</span>)</span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>krillion_data <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">&quot;/Users/joshuachen/krillion/saved/krillion_responses.csv&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>        <span class="at">prompt_id =</span> <span class="fu">paste</span>(date, prompt_num),</span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>        <span class="at">answer =</span> <span class="fu">normalize_str</span>(answer)</span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>all_clean_answers <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>    krillion_data <span class="sc">|&gt;</span></span>
+<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>        <span class="fu">filter</span>(tier <span class="sc">!=</span> <span class="st">&quot;deep cut&quot;</span>, tier <span class="sc">!=</span> <span class="st">&quot;krillion&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>        <span class="fu">pull</span>(answer),</span>
+<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a>    py<span class="sc">$</span>common_words</span>
+<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>    <span class="fu">normalize_str</span>() <span class="sc">|&gt;</span></span>
+<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>    <span class="fu">unique</span>() <span class="sc">|&gt;</span></span>
+<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>    <span class="fu">discard</span>(<span class="sc">~</span> .x <span class="sc">==</span> <span class="st">&quot;&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <hr>
@@ -2547,8 +2558,8 @@ window.Quarto = {
 <li><strong>Exact Match:</strong> <span class="math inline">\(O(1)\)</span> membership check against today’s <code>clean_answers</code>.</li>
 <li><strong>Global Distractor Veto:</strong> <span class="math inline">\(O(1)\)</span> membership check against <code>clean_other</code>; if matched, reject as a different known meaning (<code>&quot;reject (dif meaning)&quot;</code>).</li>
 <li><strong>Length Pruning:</strong> Drop candidates whose length differs from the input by more than <code>ceiling(max(1, 0.957 + 0.059 * (total_len + 2)))</code>.</li>
-<li><strong>Coarse OSA Shortlist:</strong> Rank remaining candidates with fast C-backed <code>stringdist(..., method = &quot;osa&quot;)</code> and keep the top 15.</li>
-<li><strong>Fine Keyboard-Weighted Evaluation:</strong> Compute <code>kb_edit_distance()</code> on the shortlist and accept the closest candidate satisfying <code>kb_dist &lt;= 0.957 + 0.059 * pair_len</code> and <code>osa &lt;= 1</code> when <code>pair_len &lt;= 5</code>.</li>
+<li><strong>Exact Coarse OSA Filter:</strong> Compute unweighted <code>stringdist(..., method = &quot;osa&quot;)</code> on length-pruned candidates and keep every candidate satisfying the exact lower bound <code>0.4 * OSA &lt;= max_dist(L)</code> (and <code>OSA &lt;= 1</code> for <code>L &lt;= 5</code>), capping only above 100 sorted candidates—avoiding arbitrary top-15 tie drops.</li>
+<li><strong>Fine Keyboard-Weighted Evaluation:</strong> Compute <code>kb_edit_distance()</code> on the surviving candidates and accept the closest candidate satisfying <code>kb_dist &lt;= 0.957 + 0.059 * pair_len</code> and <code>osa &lt;= 1</code> when <code>pair_len &lt;= 5</code> (breaking exact ties by ascending <code>points</code> order).</li>
 </ol>
 <div class="cell">
 <details class="code-fold">
@@ -2592,38 +2603,49 @@ window.Quarto = {
 <span id="cb7-37"><a href="#cb7-37" aria-hidden="true" tabindex="-1"></a>    candidate_answers <span class="ot">&lt;-</span> clean_answers[length_mask]</span>
 <span id="cb7-38"><a href="#cb7-38" aria-hidden="true" tabindex="-1"></a>    candidate_indices <span class="ot">&lt;-</span> <span class="fu">which</span>(length_mask)</span>
 <span id="cb7-39"><a href="#cb7-39" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-40"><a href="#cb7-40" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 4. Coarse Filter (OSA shortlist)</span></span>
+<span id="cb7-40"><a href="#cb7-40" aria-hidden="true" tabindex="-1"></a>        <span class="co"># 4. Exact Coarse Filter (never drops ties)</span></span>
 <span id="cb7-41"><a href="#cb7-41" aria-hidden="true" tabindex="-1"></a>    coarse_distances <span class="ot">&lt;-</span> <span class="fu">stringdist</span>(clean_input, candidate_answers, <span class="at">method =</span> <span class="st">&quot;osa&quot;</span>)</span>
-<span id="cb7-42"><a href="#cb7-42" aria-hidden="true" tabindex="-1"></a>    num_to_keep <span class="ot">&lt;-</span> <span class="fu">min</span>(<span class="dv">15</span>, <span class="fu">length</span>(candidate_answers))</span>
-<span id="cb7-43"><a href="#cb7-43" aria-hidden="true" tabindex="-1"></a>    top_indices_local <span class="ot">&lt;-</span> <span class="fu">order</span>(coarse_distances)[<span class="dv">1</span><span class="sc">:</span>num_to_keep]</span>
-<span id="cb7-44"><a href="#cb7-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-45"><a href="#cb7-45" aria-hidden="true" tabindex="-1"></a>    shortlist_answers <span class="ot">&lt;-</span> candidate_answers[top_indices_local]</span>
-<span id="cb7-46"><a href="#cb7-46" aria-hidden="true" tabindex="-1"></a>    shortlist_osa <span class="ot">&lt;-</span> coarse_distances[top_indices_local]</span>
-<span id="cb7-47"><a href="#cb7-47" aria-hidden="true" tabindex="-1"></a>    shortlist_original_indices <span class="ot">&lt;-</span> candidate_indices[top_indices_local]</span>
-<span id="cb7-48"><a href="#cb7-48" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-49"><a href="#cb7-49" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 5. Fine Filter + Threshold Evaluation</span></span>
-<span id="cb7-50"><a href="#cb7-50" aria-hidden="true" tabindex="-1"></a>    fine_distances <span class="ot">&lt;-</span> <span class="fu">sapply</span>(shortlist_answers, <span class="cf">function</span>(ans) {</span>
-<span id="cb7-51"><a href="#cb7-51" aria-hidden="true" tabindex="-1"></a>        <span class="fu">kb_edit_distance</span>(clean_input, ans, dist_matrix)</span>
-<span id="cb7-52"><a href="#cb7-52" aria-hidden="true" tabindex="-1"></a>    })</span>
-<span id="cb7-53"><a href="#cb7-53" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-54"><a href="#cb7-54" aria-hidden="true" tabindex="-1"></a>    pair_lens <span class="ot">&lt;-</span> <span class="fu">pmin</span>(total_len, <span class="fu">nchar</span>(shortlist_answers))</span>
-<span id="cb7-55"><a href="#cb7-55" aria-hidden="true" tabindex="-1"></a>    max_dist_vec <span class="ot">&lt;-</span> intercept <span class="sc">+</span> slope <span class="sc">*</span> pair_lens</span>
-<span id="cb7-56"><a href="#cb7-56" aria-hidden="true" tabindex="-1"></a>    max_osa_vec  <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(pair_lens <span class="sc">&lt;=</span> <span class="dv">5</span>, <span class="dv">1</span>, <span class="cn">Inf</span>)</span>
-<span id="cb7-57"><a href="#cb7-57" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-58"><a href="#cb7-58" aria-hidden="true" tabindex="-1"></a>    valid_idx <span class="ot">&lt;-</span> <span class="fu">which</span>(fine_distances <span class="sc">&lt;=</span> max_dist_vec <span class="sc">&amp;</span> shortlist_osa <span class="sc">&lt;=</span> max_osa_vec)</span>
+<span id="cb7-42"><a href="#cb7-42" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-43"><a href="#cb7-43" aria-hidden="true" tabindex="-1"></a>    pair_lens_cand <span class="ot">&lt;-</span> <span class="fu">pmin</span>(total_len, <span class="fu">nchar</span>(candidate_answers))</span>
+<span id="cb7-44"><a href="#cb7-44" aria-hidden="true" tabindex="-1"></a>    max_dist_cand  <span class="ot">&lt;-</span> intercept <span class="sc">+</span> slope <span class="sc">*</span> pair_lens_cand</span>
+<span id="cb7-45"><a href="#cb7-45" aria-hidden="true" tabindex="-1"></a>    max_osa_cand   <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(pair_lens_cand <span class="sc">&lt;=</span> <span class="dv">5</span>, <span class="dv">1</span>, <span class="fu">floor</span>(max_dist_cand <span class="sc">/</span> <span class="fl">0.4</span>))</span>
+<span id="cb7-46"><a href="#cb7-46" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-47"><a href="#cb7-47" aria-hidden="true" tabindex="-1"></a>    keep_local <span class="ot">&lt;-</span> <span class="fu">which</span>(coarse_distances <span class="sc">&lt;=</span> max_osa_cand)</span>
+<span id="cb7-48"><a href="#cb7-48" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(keep_local) <span class="sc">==</span> <span class="dv">0</span>) {</span>
+<span id="cb7-49"><a href="#cb7-49" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(<span class="at">matched_answer =</span> <span class="cn">NULL</span>, <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>, <span class="at">distance =</span> <span class="cn">NA_real_</span>))</span>
+<span id="cb7-50"><a href="#cb7-50" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-51"><a href="#cb7-51" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-52"><a href="#cb7-52" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(keep_local) <span class="sc">&gt;</span> <span class="dv">100</span>) {</span>
+<span id="cb7-53"><a href="#cb7-53" aria-hidden="true" tabindex="-1"></a>        keep_local <span class="ot">&lt;-</span> keep_local[<span class="fu">order</span>(coarse_distances[keep_local])[<span class="dv">1</span><span class="sc">:</span><span class="dv">100</span>]]</span>
+<span id="cb7-54"><a href="#cb7-54" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-55"><a href="#cb7-55" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-56"><a href="#cb7-56" aria-hidden="true" tabindex="-1"></a>    shortlist_answers          <span class="ot">&lt;-</span> candidate_answers[keep_local]</span>
+<span id="cb7-57"><a href="#cb7-57" aria-hidden="true" tabindex="-1"></a>    shortlist_osa              <span class="ot">&lt;-</span> coarse_distances[keep_local]</span>
+<span id="cb7-58"><a href="#cb7-58" aria-hidden="true" tabindex="-1"></a>    shortlist_original_indices <span class="ot">&lt;-</span> candidate_indices[keep_local]</span>
 <span id="cb7-59"><a href="#cb7-59" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-60"><a href="#cb7-60" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(valid_idx) <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
-<span id="cb7-61"><a href="#cb7-61" aria-hidden="true" tabindex="-1"></a>        best_valid <span class="ot">&lt;-</span> valid_idx[<span class="fu">which.min</span>(fine_distances[valid_idx])]</span>
-<span id="cb7-62"><a href="#cb7-62" aria-hidden="true" tabindex="-1"></a>        best_original_idx <span class="ot">&lt;-</span> shortlist_original_indices[best_valid]</span>
-<span id="cb7-63"><a href="#cb7-63" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
-<span id="cb7-64"><a href="#cb7-64" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> clean_answers[best_original_idx],</span>
-<span id="cb7-65"><a href="#cb7-65" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;corrected&quot;</span>,</span>
-<span id="cb7-66"><a href="#cb7-66" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">unname</span>(fine_distances[best_valid])</span>
-<span id="cb7-67"><a href="#cb7-67" aria-hidden="true" tabindex="-1"></a>        ))</span>
-<span id="cb7-68"><a href="#cb7-68" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb7-69"><a href="#cb7-69" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-70"><a href="#cb7-70" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">list</span>(<span class="at">matched_answer =</span> <span class="cn">NULL</span>, <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>, <span class="at">distance =</span> <span class="fu">min</span>(fine_distances, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)))</span>
-<span id="cb7-71"><a href="#cb7-71" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb7-60"><a href="#cb7-60" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 5. Fine Filter + Threshold Evaluation</span></span>
+<span id="cb7-61"><a href="#cb7-61" aria-hidden="true" tabindex="-1"></a>    fine_distances <span class="ot">&lt;-</span> <span class="fu">sapply</span>(shortlist_answers, <span class="cf">function</span>(ans) {</span>
+<span id="cb7-62"><a href="#cb7-62" aria-hidden="true" tabindex="-1"></a>        <span class="fu">kb_edit_distance</span>(clean_input, ans, dist_matrix)</span>
+<span id="cb7-63"><a href="#cb7-63" aria-hidden="true" tabindex="-1"></a>    })</span>
+<span id="cb7-64"><a href="#cb7-64" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-65"><a href="#cb7-65" aria-hidden="true" tabindex="-1"></a>    pair_lens <span class="ot">&lt;-</span> <span class="fu">pmin</span>(total_len, <span class="fu">nchar</span>(shortlist_answers))</span>
+<span id="cb7-66"><a href="#cb7-66" aria-hidden="true" tabindex="-1"></a>    max_dist_vec <span class="ot">&lt;-</span> intercept <span class="sc">+</span> slope <span class="sc">*</span> pair_lens</span>
+<span id="cb7-67"><a href="#cb7-67" aria-hidden="true" tabindex="-1"></a>    max_osa_vec  <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(pair_lens <span class="sc">&lt;=</span> <span class="dv">5</span>, <span class="dv">1</span>, <span class="cn">Inf</span>)</span>
+<span id="cb7-68"><a href="#cb7-68" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-69"><a href="#cb7-69" aria-hidden="true" tabindex="-1"></a>    valid_idx <span class="ot">&lt;-</span> <span class="fu">which</span>(fine_distances <span class="sc">&lt;=</span> max_dist_vec <span class="sc">&amp;</span> shortlist_osa <span class="sc">&lt;=</span> max_osa_vec)</span>
+<span id="cb7-70"><a href="#cb7-70" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-71"><a href="#cb7-71" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(valid_idx) <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
+<span id="cb7-72"><a href="#cb7-72" aria-hidden="true" tabindex="-1"></a>        best_valid <span class="ot">&lt;-</span> valid_idx[<span class="fu">which.min</span>(fine_distances[valid_idx])]</span>
+<span id="cb7-73"><a href="#cb7-73" aria-hidden="true" tabindex="-1"></a>        best_original_idx <span class="ot">&lt;-</span> shortlist_original_indices[best_valid]</span>
+<span id="cb7-74"><a href="#cb7-74" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-75"><a href="#cb7-75" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> clean_answers[best_original_idx],</span>
+<span id="cb7-76"><a href="#cb7-76" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;corrected&quot;</span>,</span>
+<span id="cb7-77"><a href="#cb7-77" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">unname</span>(fine_distances[best_valid])</span>
+<span id="cb7-78"><a href="#cb7-78" aria-hidden="true" tabindex="-1"></a>        ))</span>
+<span id="cb7-79"><a href="#cb7-79" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-80"><a href="#cb7-80" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-81"><a href="#cb7-81" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">list</span>(<span class="at">matched_answer =</span> <span class="cn">NULL</span>, <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>, <span class="at">distance =</span> <span class="fu">min</span>(fine_distances, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)))</span>
+<span id="cb7-82"><a href="#cb7-82" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <hr>
@@ -2770,7 +2792,7 @@ window.Quarto = {
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>false_positive_set <span class="ot">&lt;-</span> <span class="fu">map</span>(test_set, <span class="cf">function</span>(x) {</span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> <span class="fu">unique</span>(<span class="fu">normalize_str</span>(x<span class="sc">$</span>answer))</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> <span class="fu">prep_prompt_answers</span>(x)</span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">map</span>(clean_test, py<span class="sc">$</span>symspell_check) <span class="sc">|&gt;</span></span>
 <span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>        <span class="fu">set_names</span>(clean_test) <span class="sc">|&gt;</span></span>
@@ -2786,99 +2808,128 @@ window.Quarto = {
 </details>
 </div>
 </section>
-<section id="external-single-word-typo-corpora-msr-github" class="level3" data-number="6.2">
-<h3 data-number="6.2" class="anchored" data-anchor-id="external-single-word-typo-corpora-msr-github"><span class="header-section-number">6.2</span> External Single-Word Typo Corpora (MSR &amp; GitHub)</h3>
+<section id="out-of-vocabulary-oov-near-miss-archive" class="level3" data-number="6.2">
+<h3 data-number="6.2" class="anchored" data-anchor-id="out-of-vocabulary-oov-near-miss-archive"><span class="header-section-number">6.2</span> Out-of-Vocabulary (OOV) Near-Miss Archive</h3>
+<p>To measure false positives without relying on the <code>clean_other</code> veto (which rejects <code>all_clean_answers</code> hits by construction), we build a separate SymSpell index over the excluded <code>&quot;deep cut&quot;</code> and <code>&quot;krillion&quot;</code> tiers (<code>oov_pool</code>) and surface OOV near-misses within <code>OSA &lt;= 2</code> of each held-out prompt.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>msr_typo <span class="ot">&lt;-</span> <span class="fu">read_tsv</span>(</span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;/Users/joshuachen/Downloads/MSR Spelling Correction Data/en_keystroke_pairs.sorted.txt&quot;</span>,</span>
-<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">col_names =</span> <span class="fu">c</span>(<span class="st">&quot;typo&quot;</span>, <span class="st">&quot;fix&quot;</span>)</span>
-<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
-<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(typo), <span class="sc">!</span><span class="fu">is.na</span>(fix)) <span class="sc">|&gt;</span></span>
-<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
-<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>        <span class="at">typo =</span> <span class="fu">normalize_str</span>(typo),</span>
-<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>        <span class="at">fix =</span> <span class="fu">normalize_str</span>(fix)</span>
-<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
-<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(typo <span class="sc">!=</span> <span class="st">&quot;&quot;</span>, fix <span class="sc">!=</span> <span class="st">&quot;&quot;</span>, typo <span class="sc">!=</span> fix)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>oov_pool <span class="ot">&lt;-</span> krillion_data <span class="sc">|&gt;</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(tier <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;deep cut&quot;</span>, <span class="st">&quot;krillion&quot;</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">pull</span>(answer) <span class="sc">|&gt;</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">normalize_str</span>() <span class="sc">|&gt;</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">unique</span>() <span class="sc">|&gt;</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">discard</span>(<span class="sc">~</span> .x <span class="sc">==</span> <span class="st">&quot;&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>github_typo <span class="ot">&lt;-</span> <span class="fu">read_ndjson_file</span>(<span class="st">&quot;/Users/joshuachen/Documents/github-typo-corpus.v1.0.0.jsonl&quot;</span>) <span class="sc">|&gt;</span></span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">as_tibble</span>()</span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>edits_df <span class="ot">&lt;-</span> github_typo<span class="sc">$</span>edits <span class="sc">|&gt;</span></span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>(<span class="at">.id =</span> <span class="st">&quot;commit_row&quot;</span>) <span class="sc">|&gt;</span></span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">as_tibble</span>()</span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>github_word_typos <span class="ot">&lt;-</span> edits_df <span class="sc">|&gt;</span></span>
-<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(is_typo <span class="sc">==</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
-<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
-<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>        <span class="at">src_text =</span> <span class="fu">map_chr</span>(src, <span class="dv">1</span>),</span>
-<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>        <span class="at">src_path =</span> <span class="fu">map_chr</span>(src, <span class="dv">2</span>),</span>
-<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>        <span class="at">src_lang =</span> <span class="fu">map_chr</span>(src, <span class="dv">3</span>),</span>
-<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a>        <span class="at">tgt_text =</span> <span class="fu">map_chr</span>(tgt, <span class="dv">1</span>)</span>
-<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
-<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(src_lang <span class="sc">==</span> <span class="st">&quot;eng&quot;</span>) <span class="sc">|&gt;</span></span>
-<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
-<span id="cb12-18"><a href="#cb12-18" aria-hidden="true" tabindex="-1"></a>        <span class="at">src_words =</span> <span class="fu">str_extract_all</span>(<span class="fu">str_to_lower</span>(src_text), <span class="st">&quot;[a-z&#39;]+&quot;</span>),</span>
-<span id="cb12-19"><a href="#cb12-19" aria-hidden="true" tabindex="-1"></a>        <span class="at">tgt_words =</span> <span class="fu">str_extract_all</span>(<span class="fu">str_to_lower</span>(tgt_text), <span class="st">&quot;[a-z&#39;]+&quot;</span>)</span>
-<span id="cb12-20"><a href="#cb12-20" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
-<span id="cb12-21"><a href="#cb12-21" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(<span class="fu">lengths</span>(src_words) <span class="sc">==</span> <span class="fu">lengths</span>(tgt_words)) <span class="sc">|&gt;</span></span>
-<span id="cb12-22"><a href="#cb12-22" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">diff_idx =</span> <span class="fu">map2</span>(src_words, tgt_words, <span class="sc">~</span> <span class="fu">which</span>(.x <span class="sc">!=</span> .y))) <span class="sc">|&gt;</span></span>
-<span id="cb12-23"><a href="#cb12-23" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(<span class="fu">lengths</span>(diff_idx) <span class="sc">==</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
-<span id="cb12-24"><a href="#cb12-24" aria-hidden="true" tabindex="-1"></a>    <span class="fu">transmute</span>(</span>
-<span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a>        <span class="at">typo       =</span> <span class="fu">normalize_str</span>(<span class="fu">map2_chr</span>(src_words, diff_idx, <span class="sc">~</span> .x[.y])),</span>
-<span id="cb12-26"><a href="#cb12-26" aria-hidden="true" tabindex="-1"></a>        <span class="at">correction =</span> <span class="fu">normalize_str</span>(<span class="fu">map2_chr</span>(tgt_words, diff_idx, <span class="sc">~</span> .x[.y]))</span>
-<span id="cb12-27"><a href="#cb12-27" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
-<span id="cb12-28"><a href="#cb12-28" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(typo <span class="sc">!=</span> correction, <span class="fu">nchar</span>(typo) <span class="sc">&gt;</span> <span class="dv">1</span>, <span class="fu">nchar</span>(correction) <span class="sc">&gt;</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
-<span id="cb12-29"><a href="#cb12-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(typo, correction, <span class="at">sort =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>sym_spell_oov <span class="op">=</span> SymSpell(max_dictionary_edit_distance<span class="op">=</span><span class="dv">2</span>, prefix_length<span class="op">=</span><span class="dv">7</span>)</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> term <span class="kw">in</span> r.oov_pool:</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    _ <span class="op">=</span> sym_spell_oov.create_dictionary_entry(term, <span class="dv">1</span>)</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> symspell_oov_check(text):</span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>    matches <span class="op">=</span> sym_spell_oov.lookup(</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>        text, Verbosity.ALL, max_edit_distance<span class="op">=</span><span class="dv">2</span>, include_unknown<span class="op">=</span><span class="va">False</span></span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> [{<span class="st">&quot;term&quot;</span>: m.term, <span class="st">&quot;distance&quot;</span>: m.distance} <span class="cf">for</span> m <span class="kw">in</span> matches]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 </section>
-<section id="synthetic-multi-word-typos-nlpaug" class="level3" data-number="6.3">
-<h3 data-number="6.3" class="anchored" data-anchor-id="synthetic-multi-word-typos-nlpaug"><span class="header-section-number">6.3</span> Synthetic Multi-Word Typos (<code>nlpaug</code>)</h3>
+<section id="external-single-word-typo-corpora-msr-github" class="level3" data-number="6.3">
+<h3 data-number="6.3" class="anchored" data-anchor-id="external-single-word-typo-corpora-msr-github"><span class="header-section-number">6.3</span> External Single-Word Typo Corpora (MSR &amp; GitHub)</h3>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>msr_typo <span class="ot">&lt;-</span> <span class="fu">read_tsv</span>(</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;/Users/joshuachen/Downloads/MSR Spelling Correction Data/en_keystroke_pairs.sorted.txt&quot;</span>,</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">col_names =</span> <span class="fu">c</span>(<span class="st">&quot;typo&quot;</span>, <span class="st">&quot;fix&quot;</span>)</span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(typo), <span class="sc">!</span><span class="fu">is.na</span>(fix)) <span class="sc">|&gt;</span></span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>        <span class="at">typo =</span> <span class="fu">normalize_str</span>(typo),</span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>        <span class="at">fix =</span> <span class="fu">normalize_str</span>(fix)</span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(typo <span class="sc">!=</span> <span class="st">&quot;&quot;</span>, fix <span class="sc">!=</span> <span class="st">&quot;&quot;</span>, typo <span class="sc">!=</span> fix)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>github_typo <span class="ot">&lt;-</span> <span class="fu">read_ndjson_file</span>(<span class="st">&quot;/Users/joshuachen/Documents/github-typo-corpus.v1.0.0.jsonl&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">as_tibble</span>()</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>edits_df <span class="ot">&lt;-</span> github_typo<span class="sc">$</span>edits <span class="sc">|&gt;</span></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>(<span class="at">.id =</span> <span class="st">&quot;commit_row&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">as_tibble</span>()</span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>github_word_typos <span class="ot">&lt;-</span> edits_df <span class="sc">|&gt;</span></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(is_typo <span class="sc">==</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>        <span class="at">src_text =</span> <span class="fu">map_chr</span>(src, <span class="dv">1</span>),</span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>        <span class="at">src_path =</span> <span class="fu">map_chr</span>(src, <span class="dv">2</span>),</span>
+<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>        <span class="at">src_lang =</span> <span class="fu">map_chr</span>(src, <span class="dv">3</span>),</span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>        <span class="at">tgt_text =</span> <span class="fu">map_chr</span>(tgt, <span class="dv">1</span>)</span>
+<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(src_lang <span class="sc">==</span> <span class="st">&quot;eng&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a>        <span class="at">src_words =</span> <span class="fu">str_extract_all</span>(<span class="fu">str_to_lower</span>(src_text), <span class="st">&quot;[a-z&#39;]+&quot;</span>),</span>
+<span id="cb14-19"><a href="#cb14-19" aria-hidden="true" tabindex="-1"></a>        <span class="at">tgt_words =</span> <span class="fu">str_extract_all</span>(<span class="fu">str_to_lower</span>(tgt_text), <span class="st">&quot;[a-z&#39;]+&quot;</span>)</span>
+<span id="cb14-20"><a href="#cb14-20" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb14-21"><a href="#cb14-21" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(<span class="fu">lengths</span>(src_words) <span class="sc">==</span> <span class="fu">lengths</span>(tgt_words)) <span class="sc">|&gt;</span></span>
+<span id="cb14-22"><a href="#cb14-22" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">diff_idx =</span> <span class="fu">map2</span>(src_words, tgt_words, <span class="sc">~</span> <span class="fu">which</span>(.x <span class="sc">!=</span> .y))) <span class="sc">|&gt;</span></span>
+<span id="cb14-23"><a href="#cb14-23" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(<span class="fu">lengths</span>(diff_idx) <span class="sc">==</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-24"><a href="#cb14-24" aria-hidden="true" tabindex="-1"></a>    <span class="fu">transmute</span>(</span>
+<span id="cb14-25"><a href="#cb14-25" aria-hidden="true" tabindex="-1"></a>        <span class="at">typo       =</span> <span class="fu">normalize_str</span>(<span class="fu">map2_chr</span>(src_words, diff_idx, <span class="sc">~</span> .x[.y])),</span>
+<span id="cb14-26"><a href="#cb14-26" aria-hidden="true" tabindex="-1"></a>        <span class="at">correction =</span> <span class="fu">normalize_str</span>(<span class="fu">map2_chr</span>(tgt_words, diff_idx, <span class="sc">~</span> .x[.y]))</span>
+<span id="cb14-27"><a href="#cb14-27" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb14-28"><a href="#cb14-28" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(typo <span class="sc">!=</span> correction, <span class="fu">nchar</span>(typo) <span class="sc">&gt;</span> <span class="dv">1</span>, <span class="fu">nchar</span>(correction) <span class="sc">&gt;</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-29"><a href="#cb14-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(typo, correction, <span class="at">sort =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+</section>
+<section id="synthetic-multi-word-typos-nlpaug" class="level3" data-number="6.4">
+<h3 data-number="6.4" class="anchored" data-anchor-id="synthetic-multi-word-typos-nlpaug"><span class="header-section-number">6.4</span> Synthetic Multi-Word Typos (<code>nlpaug</code>)</h3>
 <p>To test multi-word phrases (which MSR and GitHub single-word diffs don’t cover), we apply two controlled character perturbations (<code>KeyboardAug</code> or single-character <code>swap</code>/<code>delete</code>/<code>insert</code>) across 400 sampled multi-word answers.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> nlpaug.augmenter.char <span class="im">as</span> nac</span>
-<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>random.seed(<span class="dv">42</span>)</span>
-<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">42</span>)</span>
-<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>augmenters <span class="op">=</span> [</span>
-<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>    nac.KeyboardAug(aug_char_min<span class="op">=</span><span class="dv">1</span>, aug_char_max<span class="op">=</span><span class="dv">1</span>, aug_word_min<span class="op">=</span><span class="dv">1</span>, aug_word_max<span class="op">=</span><span class="dv">1</span>, include_special_char<span class="op">=</span><span class="va">False</span>),</span>
-<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>    nac.RandomCharAug(action<span class="op">=</span><span class="st">&quot;swap&quot;</span>,   aug_char_min<span class="op">=</span><span class="dv">1</span>, aug_char_max<span class="op">=</span><span class="dv">1</span>, aug_word_min<span class="op">=</span><span class="dv">1</span>, aug_word_max<span class="op">=</span><span class="dv">1</span>),</span>
-<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>    nac.RandomCharAug(action<span class="op">=</span><span class="st">&quot;delete&quot;</span>, aug_char_min<span class="op">=</span><span class="dv">1</span>, aug_char_max<span class="op">=</span><span class="dv">1</span>, aug_word_min<span class="op">=</span><span class="dv">1</span>, aug_word_max<span class="op">=</span><span class="dv">1</span>),</span>
-<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>    nac.RandomCharAug(action<span class="op">=</span><span class="st">&quot;insert&quot;</span>, aug_char_min<span class="op">=</span><span class="dv">1</span>, aug_char_max<span class="op">=</span><span class="dv">1</span>, aug_word_min<span class="op">=</span><span class="dv">1</span>, aug_word_max<span class="op">=</span><span class="dv">1</span>),</span>
-<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>]</span>
-<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> typo_gen(text):</span>
-<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>    aug <span class="op">=</span> random.choice(augmenters)</span>
-<span id="cb13-17"><a href="#cb13-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> aug.augment(text)[<span class="dv">0</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> nlpaug.augmenter.char <span class="im">as</span> nac</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>random.seed(<span class="dv">42</span>)</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>np.random.seed(<span class="dv">42</span>)</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>augmenters <span class="op">=</span> [</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>    nac.KeyboardAug(aug_char_min<span class="op">=</span><span class="dv">1</span>, aug_char_max<span class="op">=</span><span class="dv">1</span>, aug_word_min<span class="op">=</span><span class="dv">1</span>, aug_word_max<span class="op">=</span><span class="dv">1</span>, include_special_char<span class="op">=</span><span class="va">False</span>),</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>    nac.RandomCharAug(action<span class="op">=</span><span class="st">&quot;swap&quot;</span>,   aug_char_min<span class="op">=</span><span class="dv">1</span>, aug_char_max<span class="op">=</span><span class="dv">1</span>, aug_word_min<span class="op">=</span><span class="dv">1</span>, aug_word_max<span class="op">=</span><span class="dv">1</span>),</span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>    nac.RandomCharAug(action<span class="op">=</span><span class="st">&quot;delete&quot;</span>, aug_char_min<span class="op">=</span><span class="dv">1</span>, aug_char_max<span class="op">=</span><span class="dv">1</span>, aug_word_min<span class="op">=</span><span class="dv">1</span>, aug_word_max<span class="op">=</span><span class="dv">1</span>),</span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>    nac.RandomCharAug(action<span class="op">=</span><span class="st">&quot;insert&quot;</span>, aug_char_min<span class="op">=</span><span class="dv">1</span>, aug_char_max<span class="op">=</span><span class="dv">1</span>, aug_word_min<span class="op">=</span><span class="dv">1</span>, aug_word_max<span class="op">=</span><span class="dv">1</span>),</span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>]</span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> typo_gen(text):</span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>    aug <span class="op">=</span> random.choice(augmenters)</span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> aug.augment(text)[<span class="dv">0</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">123</span>)</span>
-<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>test_multi_typo <span class="ot">&lt;-</span> test_set <span class="sc">|&gt;</span></span>
-<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>() <span class="sc">|&gt;</span></span>
-<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(<span class="fu">grepl</span>(<span class="st">&quot; &quot;</span>, answer)) <span class="sc">|&gt;</span></span>
-<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">slice_sample</span>(<span class="at">n =</span> <span class="dv">400</span>) <span class="sc">|&gt;</span></span>
-<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">rowwise</span>() <span class="sc">|&gt;</span></span>
-<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
-<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>        <span class="at">nlpaug_typo =</span> py<span class="sc">$</span><span class="fu">typo_gen</span>(py<span class="sc">$</span><span class="fu">typo_gen</span>(answer)) <span class="sc">|&gt;</span></span>
-<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>            <span class="fu">normalize_str</span>()</span>
-<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
-<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">ungroup</span>() <span class="sc">|&gt;</span></span>
-<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(nlpaug_typo <span class="sc">!=</span> answer)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">123</span>)</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>test_multi_typo <span class="ot">&lt;-</span> test_set <span class="sc">|&gt;</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>() <span class="sc">|&gt;</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(<span class="fu">grepl</span>(<span class="st">&quot; &quot;</span>, answer)) <span class="sc">|&gt;</span></span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">slice_sample</span>(<span class="at">n =</span> <span class="dv">400</span>) <span class="sc">|&gt;</span></span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">rowwise</span>() <span class="sc">|&gt;</span></span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a>        <span class="at">nlpaug_typo =</span> py<span class="sc">$</span><span class="fu">typo_gen</span>(py<span class="sc">$</span><span class="fu">typo_gen</span>(answer)) <span class="sc">|&gt;</span></span>
+<span id="cb16-10"><a href="#cb16-10" aria-hidden="true" tabindex="-1"></a>            <span class="fu">normalize_str</span>()</span>
+<span id="cb16-11"><a href="#cb16-11" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb16-12"><a href="#cb16-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">ungroup</span>() <span class="sc">|&gt;</span></span>
+<span id="cb16-13"><a href="#cb16-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(nlpaug_typo <span class="sc">!=</span> answer)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <hr>
@@ -2892,174 +2943,31 @@ window.Quarto = {
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>test_df <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(test_set)</span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>fp_results <span class="ot">&lt;-</span> <span class="fu">map</span>(<span class="fu">group_split</span>(false_positive_set, prompt_id), <span class="cf">function</span>(x) {</span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>    pid <span class="ot">&lt;-</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> test_df <span class="sc">|&gt;</span></span>
-<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>        <span class="fu">filter</span>(prompt_id <span class="sc">==</span> pid) <span class="sc">|&gt;</span></span>
-<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>        <span class="fu">pull</span>(answer) <span class="sc">|&gt;</span></span>
-<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>        <span class="fu">normalize_str</span>() <span class="sc">|&gt;</span></span>
-<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>        <span class="fu">unique</span>()</span>
-<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>    results <span class="ot">&lt;-</span> <span class="fu">map</span>(x<span class="sc">$</span>term, <span class="cf">function</span>(y) {</span>
-<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>        <span class="fu">autocorrect_optimized</span>(y, clean_test, dist_matrix, <span class="at">clean_other =</span> <span class="fu">character</span>(<span class="dv">0</span>))</span>
-<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>    })</span>
-<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>    x <span class="sc">|&gt;</span></span>
-<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(</span>
-<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
-<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
-<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>            <span class="at">kb_distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>)</span>
-<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>        )</span>
-<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
-<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
-<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-24"><a href="#cb15-24" aria-hidden="true" tabindex="-1"></a>fp_results <span class="sc">|&gt;</span></span>
-<span id="cb15-25"><a href="#cb15-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(distance, confidence) <span class="sc">|&gt;</span></span>
-<span id="cb15-26"><a href="#cb15-26" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(distance) <span class="sc">|&gt;</span></span>
-<span id="cb15-27"><a href="#cb15-27" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb15-28"><a href="#cb15-28" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-<div class="cell-output-display">
-<table class="caption-top table table-sm table-striped small">
-<thead>
-<tr class="header">
-<th style="text-align: right;">distance</th>
-<th style="text-align: left;">confidence</th>
-<th style="text-align: right;">n</th>
-<th style="text-align: left;">pct</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: right;">1</td>
-<td style="text-align: left;">corrected</td>
-<td style="text-align: right;">10173</td>
-<td style="text-align: left;">84.4%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">1</td>
-<td style="text-align: left;">rejected</td>
-<td style="text-align: right;">1876</td>
-<td style="text-align: left;">15.6%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">2</td>
-<td style="text-align: left;">corrected</td>
-<td style="text-align: right;">93474</td>
-<td style="text-align: left;">37.3%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2</td>
-<td style="text-align: left;">rejected</td>
-<td style="text-align: right;">157342</td>
-<td style="text-align: left;">62.7%</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</section>
-<section id="msr-keystroke-spelling-pairs" class="level3" data-number="7.2">
-<h3 data-number="7.2" class="anchored" data-anchor-id="msr-keystroke-spelling-pairs"><span class="header-section-number">7.2</span> 2. MSR Keystroke Spelling Pairs</h3>
-<div class="cell">
-<details class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>msr_test <span class="ot">&lt;-</span> <span class="fu">map</span>(test_set, <span class="cf">function</span>(x) {</span>
-<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> <span class="fu">unique</span>(<span class="fu">normalize_str</span>(x<span class="sc">$</span>answer))</span>
-<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>    clean_other <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(all_clean_answers, clean_test)</span>
-<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="ot">&lt;-</span> msr_typo <span class="sc">|&gt;</span></span>
-<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>        <span class="fu">filter</span>(fix <span class="sc">%in%</span> clean_test)</span>
-<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">nrow</span>(prompt_typos) <span class="sc">==</span> <span class="dv">0</span>) <span class="fu">return</span>(<span class="fu">tibble</span>())</span>
-<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>    results <span class="ot">&lt;-</span> <span class="fu">map</span>(prompt_typos<span class="sc">$</span>typo, <span class="cf">function</span>(y) {</span>
-<span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a>        <span class="fu">autocorrect_optimized</span>(y, clean_test, dist_matrix, clean_other)</span>
-<span id="cb16-10"><a href="#cb16-10" aria-hidden="true" tabindex="-1"></a>    })</span>
-<span id="cb16-11"><a href="#cb16-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb16-12"><a href="#cb16-12" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="sc">|&gt;</span></span>
-<span id="cb16-13"><a href="#cb16-13" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(</span>
-<span id="cb16-14"><a href="#cb16-14" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
-<span id="cb16-15"><a href="#cb16-15" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
-<span id="cb16-16"><a href="#cb16-16" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
-<span id="cb16-17"><a href="#cb16-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">prompt_id =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
-<span id="cb16-18"><a href="#cb16-18" aria-hidden="true" tabindex="-1"></a>        )</span>
-<span id="cb16-19"><a href="#cb16-19" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
-<span id="cb16-20"><a href="#cb16-20" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
-<span id="cb16-21"><a href="#cb16-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb16-22"><a href="#cb16-22" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(msr_test, <span class="st">&quot;saved/msr_autocorrect.csv&quot;</span>)</span>
-<span id="cb16-23"><a href="#cb16-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb16-24"><a href="#cb16-24" aria-hidden="true" tabindex="-1"></a>msr_test <span class="sc">|&gt;</span></span>
-<span id="cb16-25"><a href="#cb16-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence) <span class="sc">|&gt;</span></span>
-<span id="cb16-26"><a href="#cb16-26" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb16-27"><a href="#cb16-27" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-<div class="cell-output-display">
-<table class="caption-top table table-sm table-striped small">
-<thead>
-<tr class="header">
-<th style="text-align: left;">confidence</th>
-<th style="text-align: right;">n</th>
-<th style="text-align: left;">pct</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">corrected</td>
-<td style="text-align: right;">768</td>
-<td style="text-align: left;">57.5%</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">exact</td>
-<td style="text-align: right;">25</td>
-<td style="text-align: left;">1.9%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">reject (dif meaning)</td>
-<td style="text-align: right;">418</td>
-<td style="text-align: left;">31.3%</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">rejected</td>
-<td style="text-align: right;">125</td>
-<td style="text-align: left;">9.4%</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</section>
-<section id="github-typo-corpus" class="level3" data-number="7.3">
-<h3 data-number="7.3" class="anchored" data-anchor-id="github-typo-corpus"><span class="header-section-number">7.3</span> 3. GitHub Typo Corpus</h3>
-<p><em>(Note: this corpus contains both true spelling typos and semantic code-refactor diffs such as <code>change → chance</code> or <code>data → date</code>, which are expected to trigger <code>reject (dif meaning)</code>.)</em></p>
-<div class="cell">
-<details class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>github_test <span class="ot">&lt;-</span> <span class="fu">map</span>(test_set, <span class="cf">function</span>(x) {</span>
-<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> <span class="fu">unique</span>(<span class="fu">normalize_str</span>(x<span class="sc">$</span>answer))</span>
-<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>    clean_other <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(all_clean_answers, clean_test)</span>
-<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="ot">&lt;-</span> github_word_typos <span class="sc">|&gt;</span></span>
-<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>        <span class="fu">filter</span>(correction <span class="sc">%in%</span> clean_test)</span>
-<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">nrow</span>(prompt_typos) <span class="sc">==</span> <span class="dv">0</span>) <span class="fu">return</span>(<span class="fu">tibble</span>())</span>
-<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>    results <span class="ot">&lt;-</span> <span class="fu">map</span>(prompt_typos<span class="sc">$</span>typo, <span class="cf">function</span>(y) {</span>
-<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>        <span class="fu">autocorrect_optimized</span>(y, clean_test, dist_matrix, clean_other)</span>
-<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a>    })</span>
-<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="sc">|&gt;</span></span>
-<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(</span>
-<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
-<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
-<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
-<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">prompt_id =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>test_df <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(test_set)</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>fp_results <span class="ot">&lt;-</span> <span class="fu">map</span>(<span class="fu">group_split</span>(false_positive_set, prompt_id), <span class="cf">function</span>(x) {</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>    pid <span class="ot">&lt;-</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> test_df <span class="sc">|&gt;</span></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>        <span class="fu">filter</span>(prompt_id <span class="sc">==</span> pid) <span class="sc">|&gt;</span></span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>        <span class="fu">prep_prompt_answers</span>()</span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>    results <span class="ot">&lt;-</span> <span class="fu">map</span>(x<span class="sc">$</span>term, <span class="cf">function</span>(y) {</span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a>        <span class="fu">autocorrect_optimized</span>(y, clean_test, dist_matrix, <span class="at">clean_other =</span> <span class="fu">character</span>(<span class="dv">0</span>))</span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>    })</span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>    x <span class="sc">|&gt;</span></span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(</span>
+<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
+<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
+<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">kb_distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>)</span>
 <span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a>        )</span>
 <span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
 <span id="cb17-20"><a href="#cb17-20" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
 <span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(github_test, <span class="st">&quot;saved/github_autocorrect.csv&quot;</span>)</span>
-<span id="cb17-23"><a href="#cb17-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb17-24"><a href="#cb17-24" aria-hidden="true" tabindex="-1"></a>github_test <span class="sc">|&gt;</span></span>
-<span id="cb17-25"><a href="#cb17-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence) <span class="sc">|&gt;</span></span>
+<span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a>fp_results <span class="sc">|&gt;</span></span>
+<span id="cb17-23"><a href="#cb17-23" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">is_correct =</span> matched_answer <span class="sc">==</span> key) <span class="sc">|&gt;</span></span>
+<span id="cb17-24"><a href="#cb17-24" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(distance, confidence, is_correct) <span class="sc">|&gt;</span></span>
+<span id="cb17-25"><a href="#cb17-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(distance) <span class="sc">|&gt;</span></span>
 <span id="cb17-26"><a href="#cb17-26" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
 <span id="cb17-27"><a href="#cb17-27" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
@@ -3067,69 +2975,98 @@ window.Quarto = {
 <table class="caption-top table table-sm table-striped small">
 <thead>
 <tr class="header">
+<th style="text-align: right;">distance</th>
 <th style="text-align: left;">confidence</th>
+<th style="text-align: left;">is_correct</th>
 <th style="text-align: right;">n</th>
 <th style="text-align: left;">pct</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">1</td>
 <td style="text-align: left;">corrected</td>
-<td style="text-align: right;">372</td>
-<td style="text-align: left;">59.8%</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">3864</td>
+<td style="text-align: left;">32.1%</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">exact</td>
-<td style="text-align: right;">7</td>
-<td style="text-align: left;">1.1%</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">6309</td>
+<td style="text-align: left;">52.4%</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">reject (dif meaning)</td>
-<td style="text-align: right;">185</td>
-<td style="text-align: left;">29.7%</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">rejected</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">1876</td>
+<td style="text-align: left;">15.6%</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">92944</td>
+<td style="text-align: left;">37.1%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">545</td>
+<td style="text-align: left;">0.2%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
 <td style="text-align: left;">rejected</td>
-<td style="text-align: right;">58</td>
-<td style="text-align: left;">9.3%</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">157327</td>
+<td style="text-align: left;">62.7%</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
 </section>
-<section id="multi-word-nlpaug-benchmark" class="level3" data-number="7.4">
-<h3 data-number="7.4" class="anchored" data-anchor-id="multi-word-nlpaug-benchmark"><span class="header-section-number">7.4</span> 4. Multi-Word <code>nlpaug</code> Benchmark</h3>
+<section id="out-of-vocabulary-oov-near-miss-false-positives" class="level3" data-number="7.2">
+<h3 data-number="7.2" class="anchored" data-anchor-id="out-of-vocabulary-oov-near-miss-false-positives"><span class="header-section-number">7.2</span> 2. Out-of-Vocabulary (OOV) Near-Miss False Positives</h3>
+<p>Here we run <code>oov_near</code> (<code>deep cut</code> / <code>krillion</code> terms within <code>OSA &lt;= 2</code> of a prompt that are in neither <code>clean_test</code> nor <code>clean_other</code>). Because the global veto cannot fire on these, this directly measures the edit-distance false-positive rate on hard out-of-vocabulary guesses.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>multi_test <span class="ot">&lt;-</span> <span class="fu">map</span>(test_set, <span class="cf">function</span>(x) {</span>
-<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>    pid <span class="ot">&lt;-</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
-<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> <span class="fu">unique</span>(<span class="fu">normalize_str</span>(x<span class="sc">$</span>answer))</span>
-<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>    clean_other <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(all_clean_answers, clean_test)</span>
-<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="ot">&lt;-</span> test_multi_typo <span class="sc">|&gt;</span></span>
-<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>        <span class="fu">filter</span>(prompt_id <span class="sc">==</span> pid)</span>
-<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">nrow</span>(prompt_typos) <span class="sc">==</span> <span class="dv">0</span>) <span class="fu">return</span>(<span class="fu">tibble</span>())</span>
-<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>    results <span class="ot">&lt;-</span> <span class="fu">map</span>(prompt_typos<span class="sc">$</span>nlpaug_typo, <span class="cf">function</span>(y) {</span>
-<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>        <span class="fu">autocorrect_optimized</span>(y, clean_test, dist_matrix, clean_other)</span>
-<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a>    })</span>
-<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="sc">|&gt;</span></span>
-<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(</span>
-<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
-<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
-<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>)</span>
-<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a>        )</span>
-<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
-<span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
-<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb18-22"><a href="#cb18-22" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(multi_test, <span class="st">&quot;saved/nlpaug_multi_autocorrect.csv&quot;</span>)</span>
-<span id="cb18-23"><a href="#cb18-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb18-24"><a href="#cb18-24" aria-hidden="true" tabindex="-1"></a>multi_test <span class="sc">|&gt;</span></span>
-<span id="cb18-25"><a href="#cb18-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence) <span class="sc">|&gt;</span></span>
-<span id="cb18-26"><a href="#cb18-26" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb18-27"><a href="#cb18-27" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>fp_oov_results <span class="ot">&lt;-</span> <span class="fu">map</span>(test_set, <span class="cf">function</span>(x) {</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> <span class="fu">prep_prompt_answers</span>(x)</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    clean_other <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(all_clean_answers, clean_test)</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>    oov_near <span class="ot">&lt;-</span> <span class="fu">map</span>(clean_test, py<span class="sc">$</span>symspell_oov_check) <span class="sc">|&gt;</span></span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>        <span class="fu">map</span>(bind_rows) <span class="sc">|&gt;</span></span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>        <span class="fu">bind_rows</span>() <span class="sc">|&gt;</span></span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>        <span class="fu">pull</span>(term) <span class="sc">|&gt;</span></span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>        <span class="fu">unique</span>() <span class="sc">|&gt;</span></span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>        <span class="fu">setdiff</span>(<span class="fu">c</span>(clean_test, clean_other))</span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(oov_near) <span class="sc">==</span> <span class="dv">0</span>) <span class="fu">return</span>(<span class="fu">tibble</span>())</span>
+<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a>    results <span class="ot">&lt;-</span> <span class="fu">map</span>(oov_near, \(y) <span class="fu">autocorrect_optimized</span>(y, clean_test, dist_matrix, clean_other))</span>
+<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tibble</span>(</span>
+<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a>        <span class="at">oov_input      =</span> oov_near,</span>
+<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a>        <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
+<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a>        <span class="at">confidence     =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
+<span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a>        <span class="at">distance       =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
+<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a>        <span class="at">prompt_id      =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
+<span id="cb18-22"><a href="#cb18-22" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb18-23"><a href="#cb18-23" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
+<span id="cb18-24"><a href="#cb18-24" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
+<span id="cb18-25"><a href="#cb18-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-26"><a href="#cb18-26" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(fp_oov_results, <span class="st">&quot;saved/fp_out_autocorrect.csv&quot;</span>)</span>
+<span id="cb18-27"><a href="#cb18-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-28"><a href="#cb18-28" aria-hidden="true" tabindex="-1"></a>fp_oov_results <span class="sc">|&gt;</span></span>
+<span id="cb18-29"><a href="#cb18-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence) <span class="sc">|&gt;</span></span>
+<span id="cb18-30"><a href="#cb18-30" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb18-31"><a href="#cb18-31" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
@@ -3143,11 +3080,275 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">corrected</td>
+<td style="text-align: right;">15008</td>
+<td style="text-align: left;">11.2%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">rejected</td>
+<td style="text-align: right;">118655</td>
+<td style="text-align: left;">88.8%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="msr-keystroke-spelling-pairs" class="level3" data-number="7.3">
+<h3 data-number="7.3" class="anchored" data-anchor-id="msr-keystroke-spelling-pairs"><span class="header-section-number">7.3</span> 3. MSR Keystroke Spelling Pairs</h3>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>msr_test <span class="ot">&lt;-</span> <span class="fu">map</span>(test_set, <span class="cf">function</span>(x) {</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> <span class="fu">prep_prompt_answers</span>(x)</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>    clean_other <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(all_clean_answers, clean_test)</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="ot">&lt;-</span> msr_typo <span class="sc">|&gt;</span></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>        <span class="fu">filter</span>(fix <span class="sc">%in%</span> clean_test)</span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">nrow</span>(prompt_typos) <span class="sc">==</span> <span class="dv">0</span>) <span class="fu">return</span>(<span class="fu">tibble</span>())</span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a>    results <span class="ot">&lt;-</span> <span class="fu">map</span>(prompt_typos<span class="sc">$</span>typo, <span class="cf">function</span>(y) {</span>
+<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a>        <span class="fu">autocorrect_optimized</span>(y, clean_test, dist_matrix, clean_other)</span>
+<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a>    })</span>
+<span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-12"><a href="#cb19-12" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="sc">|&gt;</span></span>
+<span id="cb19-13"><a href="#cb19-13" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(</span>
+<span id="cb19-14"><a href="#cb19-14" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
+<span id="cb19-15"><a href="#cb19-15" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
+<span id="cb19-16"><a href="#cb19-16" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
+<span id="cb19-17"><a href="#cb19-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">prompt_id =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
+<span id="cb19-18"><a href="#cb19-18" aria-hidden="true" tabindex="-1"></a>        )</span>
+<span id="cb19-19"><a href="#cb19-19" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
+<span id="cb19-20"><a href="#cb19-20" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
+<span id="cb19-21"><a href="#cb19-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-22"><a href="#cb19-22" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(msr_test, <span class="st">&quot;saved/msr_autocorrect.csv&quot;</span>)</span>
+<span id="cb19-23"><a href="#cb19-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-24"><a href="#cb19-24" aria-hidden="true" tabindex="-1"></a>msr_test <span class="sc">|&gt;</span></span>
+<span id="cb19-25"><a href="#cb19-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb19-26"><a href="#cb19-26" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> fix,</span>
+<span id="cb19-27"><a href="#cb19-27" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> typo <span class="sc">%in%</span> all_clean_answers</span>
+<span id="cb19-28"><a href="#cb19-28" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb19-29"><a href="#cb19-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(is_real_word) <span class="sc">|&gt;</span></span>
+<span id="cb19-30"><a href="#cb19-30" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence, is_correct) <span class="sc">|&gt;</span></span>
+<span id="cb19-31"><a href="#cb19-31" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb19-32"><a href="#cb19-32" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">is_real_word</th>
+<th style="text-align: left;">confidence</th>
+<th style="text-align: left;">is_correct</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: left;">pct</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: left;">9.4%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">683</td>
+<td style="text-align: left;">75.8%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">exact</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">0.9%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">rejected</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">125</td>
+<td style="text-align: left;">13.9%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">exact</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: left;">3.9%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">reject (dif meaning)</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">418</td>
+<td style="text-align: left;">96.1%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="github-typo-corpus" class="level3" data-number="7.4">
+<h3 data-number="7.4" class="anchored" data-anchor-id="github-typo-corpus"><span class="header-section-number">7.4</span> 4. GitHub Typo Corpus</h3>
+<p><em>(Note: this corpus contains both true spelling typos and semantic code-refactor diffs such as <code>change → chance</code> or <code>data → date</code>, which are expected to trigger <code>reject (dif meaning)</code>.)</em></p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>github_test <span class="ot">&lt;-</span> <span class="fu">map</span>(test_set, <span class="cf">function</span>(x) {</span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> <span class="fu">prep_prompt_answers</span>(x)</span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>    clean_other <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(all_clean_answers, clean_test)</span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="ot">&lt;-</span> github_word_typos <span class="sc">|&gt;</span></span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>        <span class="fu">filter</span>(correction <span class="sc">%in%</span> clean_test)</span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">nrow</span>(prompt_typos) <span class="sc">==</span> <span class="dv">0</span>) <span class="fu">return</span>(<span class="fu">tibble</span>())</span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a>    results <span class="ot">&lt;-</span> <span class="fu">map</span>(prompt_typos<span class="sc">$</span>typo, <span class="cf">function</span>(y) {</span>
+<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>        <span class="fu">autocorrect_optimized</span>(y, clean_test, dist_matrix, clean_other)</span>
+<span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a>    })</span>
+<span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-12"><a href="#cb20-12" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="sc">|&gt;</span></span>
+<span id="cb20-13"><a href="#cb20-13" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(</span>
+<span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
+<span id="cb20-15"><a href="#cb20-15" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
+<span id="cb20-16"><a href="#cb20-16" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
+<span id="cb20-17"><a href="#cb20-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">prompt_id =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
+<span id="cb20-18"><a href="#cb20-18" aria-hidden="true" tabindex="-1"></a>        )</span>
+<span id="cb20-19"><a href="#cb20-19" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
+<span id="cb20-20"><a href="#cb20-20" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
+<span id="cb20-21"><a href="#cb20-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-22"><a href="#cb20-22" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(github_test, <span class="st">&quot;saved/github_autocorrect.csv&quot;</span>)</span>
+<span id="cb20-23"><a href="#cb20-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-24"><a href="#cb20-24" aria-hidden="true" tabindex="-1"></a>github_test <span class="sc">|&gt;</span></span>
+<span id="cb20-25"><a href="#cb20-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb20-26"><a href="#cb20-26" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> correction,</span>
+<span id="cb20-27"><a href="#cb20-27" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> typo <span class="sc">%in%</span> all_clean_answers</span>
+<span id="cb20-28"><a href="#cb20-28" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb20-29"><a href="#cb20-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(is_real_word) <span class="sc">|&gt;</span></span>
+<span id="cb20-30"><a href="#cb20-30" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence, is_correct) <span class="sc">|&gt;</span></span>
+<span id="cb20-31"><a href="#cb20-31" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb20-32"><a href="#cb20-32" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">is_real_word</th>
+<th style="text-align: left;">confidence</th>
+<th style="text-align: left;">is_correct</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: left;">pct</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">2.3%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">362</td>
+<td style="text-align: left;">83.6%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">exact</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">0.7%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">rejected</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: left;">13.4%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">exact</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">2.1%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">reject (dif meaning)</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">185</td>
+<td style="text-align: left;">97.9%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="multi-word-nlpaug-benchmark" class="level3" data-number="7.5">
+<h3 data-number="7.5" class="anchored" data-anchor-id="multi-word-nlpaug-benchmark"><span class="header-section-number">7.5</span> 5. Multi-Word <code>nlpaug</code> Benchmark</h3>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>multi_test <span class="ot">&lt;-</span> <span class="fu">map</span>(test_set, <span class="cf">function</span>(x) {</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>    pid <span class="ot">&lt;-</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>    clean_test <span class="ot">&lt;-</span> <span class="fu">prep_prompt_answers</span>(x)</span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>    clean_other <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(all_clean_answers, clean_test)</span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="ot">&lt;-</span> test_multi_typo <span class="sc">|&gt;</span></span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a>        <span class="fu">filter</span>(prompt_id <span class="sc">==</span> pid)</span>
+<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">nrow</span>(prompt_typos) <span class="sc">==</span> <span class="dv">0</span>) <span class="fu">return</span>(<span class="fu">tibble</span>())</span>
+<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a>    results <span class="ot">&lt;-</span> <span class="fu">map</span>(prompt_typos<span class="sc">$</span>nlpaug_typo, <span class="cf">function</span>(y) {</span>
+<span id="cb21-10"><a href="#cb21-10" aria-hidden="true" tabindex="-1"></a>        <span class="fu">autocorrect_optimized</span>(y, clean_test, dist_matrix, clean_other)</span>
+<span id="cb21-11"><a href="#cb21-11" aria-hidden="true" tabindex="-1"></a>    })</span>
+<span id="cb21-12"><a href="#cb21-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-13"><a href="#cb21-13" aria-hidden="true" tabindex="-1"></a>    prompt_typos <span class="sc">|&gt;</span></span>
+<span id="cb21-14"><a href="#cb21-14" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(</span>
+<span id="cb21-15"><a href="#cb21-15" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
+<span id="cb21-16"><a href="#cb21-16" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
+<span id="cb21-17"><a href="#cb21-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>)</span>
+<span id="cb21-18"><a href="#cb21-18" aria-hidden="true" tabindex="-1"></a>        )</span>
+<span id="cb21-19"><a href="#cb21-19" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
+<span id="cb21-20"><a href="#cb21-20" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
+<span id="cb21-21"><a href="#cb21-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-22"><a href="#cb21-22" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(multi_test, <span class="st">&quot;saved/nlpaug_multi_autocorrect.csv&quot;</span>)</span>
+<span id="cb21-23"><a href="#cb21-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-24"><a href="#cb21-24" aria-hidden="true" tabindex="-1"></a>multi_test <span class="sc">|&gt;</span></span>
+<span id="cb21-25"><a href="#cb21-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb21-26"><a href="#cb21-26" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> answer,</span>
+<span id="cb21-27"><a href="#cb21-27" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> nlpaug_typo <span class="sc">%in%</span> all_clean_answers</span>
+<span id="cb21-28"><a href="#cb21-28" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb21-29"><a href="#cb21-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(is_real_word) <span class="sc">|&gt;</span></span>
+<span id="cb21-30"><a href="#cb21-30" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence, is_correct) <span class="sc">|&gt;</span></span>
+<span id="cb21-31"><a href="#cb21-31" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb21-32"><a href="#cb21-32" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">is_real_word</th>
+<th style="text-align: left;">confidence</th>
+<th style="text-align: left;">is_correct</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: left;">pct</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
 <td style="text-align: right;">282</td>
 <td style="text-align: left;">74.2%</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">rejected</td>
+<td style="text-align: left;">NA</td>
 <td style="text-align: right;">98</td>
 <td style="text-align: left;">25.8%</td>
 </tr>
@@ -3156,92 +3357,353 @@ window.Quarto = {
 </div>
 </div>
 </section>
-<section id="combined-summary" class="level3" data-number="7.5">
-<h3 data-number="7.5" class="anchored" data-anchor-id="combined-summary"><span class="header-section-number">7.5</span> Combined Summary</h3>
+<section id="combined-summary" class="level3" data-number="7.6">
+<h3 data-number="7.6" class="anchored" data-anchor-id="combined-summary"><span class="header-section-number">7.6</span> Combined Summary</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="fu">bind_rows</span>(</span>
-<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>    msr_test    <span class="sc">|&gt;</span> <span class="fu">transmute</span>(<span class="at">dataset =</span> <span class="st">&quot;MSR Keystroke Pairs&quot;</span>, confidence),</span>
-<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>    github_test <span class="sc">|&gt;</span> <span class="fu">transmute</span>(<span class="at">dataset =</span> <span class="st">&quot;GitHub Typo Corpus&quot;</span>, confidence),</span>
-<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>    multi_test  <span class="sc">|&gt;</span> <span class="fu">transmute</span>(<span class="at">dataset =</span> <span class="st">&quot;Multi-Word (nlpaug)&quot;</span>, confidence)</span>
-<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
-<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(dataset, confidence) <span class="sc">|&gt;</span></span>
-<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(dataset) <span class="sc">|&gt;</span></span>
-<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a>    <span class="fu">ungroup</span>() <span class="sc">|&gt;</span></span>
-<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>typo_combined <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(</span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>    msr_test <span class="sc">|&gt;</span> <span class="fu">transmute</span>(</span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>        <span class="at">dataset =</span> <span class="st">&quot;MSR Keystroke Pairs&quot;</span>,</span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>        prompt_id,</span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>        confidence,</span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> fix,</span>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> typo <span class="sc">%in%</span> all_clean_answers</span>
+<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>    github_test <span class="sc">|&gt;</span> <span class="fu">transmute</span>(</span>
+<span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>        <span class="at">dataset =</span> <span class="st">&quot;GitHub Typo Corpus&quot;</span>,</span>
+<span id="cb22-11"><a href="#cb22-11" aria-hidden="true" tabindex="-1"></a>        prompt_id,</span>
+<span id="cb22-12"><a href="#cb22-12" aria-hidden="true" tabindex="-1"></a>        confidence,</span>
+<span id="cb22-13"><a href="#cb22-13" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> correction,</span>
+<span id="cb22-14"><a href="#cb22-14" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> typo <span class="sc">%in%</span> all_clean_answers</span>
+<span id="cb22-15"><a href="#cb22-15" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb22-16"><a href="#cb22-16" aria-hidden="true" tabindex="-1"></a>    multi_test <span class="sc">|&gt;</span> <span class="fu">transmute</span>(</span>
+<span id="cb22-17"><a href="#cb22-17" aria-hidden="true" tabindex="-1"></a>        <span class="at">dataset =</span> <span class="st">&quot;Multi-Word (nlpaug)&quot;</span>,</span>
+<span id="cb22-18"><a href="#cb22-18" aria-hidden="true" tabindex="-1"></a>        prompt_id,</span>
+<span id="cb22-19"><a href="#cb22-19" aria-hidden="true" tabindex="-1"></a>        confidence,</span>
+<span id="cb22-20"><a href="#cb22-20" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> answer,</span>
+<span id="cb22-21"><a href="#cb22-21" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> nlpaug_typo <span class="sc">%in%</span> all_clean_answers</span>
+<span id="cb22-22"><a href="#cb22-22" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb22-23"><a href="#cb22-23" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb22-24"><a href="#cb22-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-25"><a href="#cb22-25" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Pooled breakdown split by real-word vs. non-word inputs</span></span>
+<span id="cb22-26"><a href="#cb22-26" aria-hidden="true" tabindex="-1"></a>typo_combined <span class="sc">|&gt;</span></span>
+<span id="cb22-27"><a href="#cb22-27" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(dataset, is_real_word, confidence, is_correct) <span class="sc">|&gt;</span></span>
+<span id="cb22-28"><a href="#cb22-28" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(dataset, is_real_word) <span class="sc">|&gt;</span></span>
+<span id="cb22-29"><a href="#cb22-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb22-30"><a href="#cb22-30" aria-hidden="true" tabindex="-1"></a>    <span class="fu">ungroup</span>() <span class="sc">|&gt;</span></span>
+<span id="cb22-31"><a href="#cb22-31" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="at">caption =</span> <span class="st">&quot;Pooled Results Split by Real-Word vs. Non-Word Inputs&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
+<caption>Pooled Results Split by Real-Word vs. Non-Word Inputs</caption>
+<colgroup>
+<col style="width: 26%">
+<col style="width: 17%">
+<col style="width: 28%">
+<col style="width: 14%">
+<col style="width: 5%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">dataset</th>
+<th style="text-align: left;">is_real_word</th>
+<th style="text-align: left;">confidence</th>
+<th style="text-align: left;">is_correct</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: left;">pct</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">GitHub Typo Corpus</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">2.3%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">GitHub Typo Corpus</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">362</td>
+<td style="text-align: left;">83.6%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">GitHub Typo Corpus</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">exact</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">0.7%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">GitHub Typo Corpus</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">rejected</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: left;">13.4%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">GitHub Typo Corpus</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">exact</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">2.1%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">GitHub Typo Corpus</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">reject (dif meaning)</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">185</td>
+<td style="text-align: left;">97.9%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: left;">9.4%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">683</td>
+<td style="text-align: left;">75.8%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">exact</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">0.9%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">rejected</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">125</td>
+<td style="text-align: left;">13.9%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">exact</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: left;">3.9%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">reject (dif meaning)</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">418</td>
+<td style="text-align: left;">96.1%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Multi-Word (nlpaug)</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">282</td>
+<td style="text-align: left;">74.2%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Multi-Word (nlpaug)</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: left;">rejected</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: left;">25.8%</td>
+</tr>
+</tbody>
+</table>
+</div>
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Macro-averaged across prompts (each prompt weighted equally)</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>typo_combined <span class="sc">|&gt;</span></span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(dataset, prompt_id, confidence, is_correct) <span class="sc">|&gt;</span></span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(dataset, prompt_id) <span class="sc">|&gt;</span></span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">prompt_pct =</span> n <span class="sc">/</span> <span class="fu">sum</span>(n)) <span class="sc">|&gt;</span></span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">ungroup</span>() <span class="sc">|&gt;</span></span>
+<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(dataset) <span class="sc">|&gt;</span></span>
+<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">complete</span>(prompt_id, <span class="fu">nesting</span>(confidence, is_correct), <span class="at">fill =</span> <span class="fu">list</span>(<span class="at">n =</span> <span class="dv">0</span>, <span class="at">prompt_pct =</span> <span class="dv">0</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(dataset, confidence, is_correct) <span class="sc">|&gt;</span></span>
+<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a>    <span class="fu">summarize</span>(</span>
+<span id="cb23-11"><a href="#cb23-11" aria-hidden="true" tabindex="-1"></a>        <span class="at">prompts =</span> <span class="fu">n_distinct</span>(prompt_id),</span>
+<span id="cb23-12"><a href="#cb23-12" aria-hidden="true" tabindex="-1"></a>        <span class="at">macro_pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(<span class="fu">mean</span>(prompt_pct), <span class="at">accuracy =</span> <span class="fl">0.1</span>),</span>
+<span id="cb23-13"><a href="#cb23-13" aria-hidden="true" tabindex="-1"></a>        <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span></span>
+<span id="cb23-14"><a href="#cb23-14" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb23-15"><a href="#cb23-15" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="at">caption =</span> <span class="st">&quot;Macro-Averaged Results Across Sampled Prompts&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Macro-Averaged Results Across Sampled Prompts</caption>
+<colgroup>
+<col style="width: 28%">
+<col style="width: 30%">
+<col style="width: 15%">
+<col style="width: 11%">
+<col style="width: 14%">
+</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">dataset</th>
 <th style="text-align: left;">confidence</th>
-<th style="text-align: right;">n</th>
-<th style="text-align: left;">pct</th>
+<th style="text-align: left;">is_correct</th>
+<th style="text-align: right;">prompts</th>
+<th style="text-align: left;">macro_pct</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">GitHub Typo Corpus</td>
 <td style="text-align: left;">corrected</td>
-<td style="text-align: right;">372</td>
-<td style="text-align: left;">59.8%</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">0.5%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">GitHub Typo Corpus</td>
-<td style="text-align: left;">exact</td>
-<td style="text-align: right;">7</td>
-<td style="text-align: left;">1.1%</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">55.2%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">GitHub Typo Corpus</td>
-<td style="text-align: left;">reject (dif meaning)</td>
-<td style="text-align: right;">185</td>
-<td style="text-align: left;">29.7%</td>
+<td style="text-align: left;">exact</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">0.8%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">GitHub Typo Corpus</td>
+<td style="text-align: left;">reject (dif meaning)</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">30.5%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">GitHub Typo Corpus</td>
 <td style="text-align: left;">rejected</td>
-<td style="text-align: right;">58</td>
-<td style="text-align: left;">9.3%</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">13.1%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MSR Keystroke Pairs</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">2.4%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">corrected</td>
-<td style="text-align: right;">768</td>
-<td style="text-align: left;">57.5%</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">72.8%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">exact</td>
-<td style="text-align: right;">25</td>
-<td style="text-align: left;">1.9%</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">0.4%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">reject (dif meaning)</td>
-<td style="text-align: right;">418</td>
-<td style="text-align: left;">31.3%</td>
+<td style="text-align: left;">FALSE</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">17.7%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">rejected</td>
-<td style="text-align: right;">125</td>
-<td style="text-align: left;">9.4%</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">6.6%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Multi-Word (nlpaug)</td>
 <td style="text-align: left;">corrected</td>
-<td style="text-align: right;">282</td>
-<td style="text-align: left;">74.2%</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: left;">81.4%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Multi-Word (nlpaug)</td>
 <td style="text-align: left;">rejected</td>
-<td style="text-align: right;">98</td>
-<td style="text-align: left;">25.8%</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: left;">18.6%</td>
+</tr>
+</tbody>
+</table>
+</div>
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. False-positive summary (Archive baseline vs. hard OOV OSA &lt;= 2 near-misses)</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a><span class="fu">bind_rows</span>(</span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>    fp_results     <span class="sc">|&gt;</span> <span class="fu">transmute</span>(<span class="at">benchmark =</span> <span class="st">&quot;Archive Collisions (No Veto)&quot;</span>, confidence),</span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>    fp_oov_results <span class="sc">|&gt;</span> <span class="fu">transmute</span>(<span class="at">benchmark =</span> <span class="st">&quot;OOV OSA &lt;= 2 Near-Misses&quot;</span>, confidence)</span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(benchmark, confidence) <span class="sc">|&gt;</span></span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(benchmark) <span class="sc">|&gt;</span></span>
+<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a>    <span class="fu">ungroup</span>() <span class="sc">|&gt;</span></span>
+<span id="cb24-10"><a href="#cb24-10" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="at">caption =</span> <span class="st">&quot;False-Positive Rejection Summary&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>False-Positive Rejection Summary</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">benchmark</th>
+<th style="text-align: left;">confidence</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: left;">pct</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Archive Collisions (No Veto)</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: right;">103662</td>
+<td style="text-align: left;">39.4%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Archive Collisions (No Veto)</td>
+<td style="text-align: left;">rejected</td>
+<td style="text-align: right;">159203</td>
+<td style="text-align: left;">60.6%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">OOV OSA &lt;= 2 Near-Misses</td>
+<td style="text-align: left;">corrected</td>
+<td style="text-align: right;">15008</td>
+<td style="text-align: left;">11.2%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">OOV OSA &lt;= 2 Near-Misses</td>
+<td style="text-align: left;">rejected</td>
+<td style="text-align: right;">118655</td>
+<td style="text-align: left;">88.8%</td>
 </tr>
 </tbody>
 </table>
@@ -3253,11 +3715,11 @@ window.Quarto = {
 <section id="thoughts-limitations-future-work" class="level2" data-number="8">
 <h2 data-number="8" class="anchored" data-anchor-id="thoughts-limitations-future-work"><span class="header-section-number">8</span> Thoughts, Limitations &amp; Future Work</h2>
 <ul>
-<li><strong>Global Distractor Veto vs. Over-Blocking:</strong> Adding high-frequency English words (<code>wordfreq</code> top 20k) and dropping <code>&quot;deep cut&quot;</code> / <code>&quot;krillion&quot;</code> tiers from <code>clean_other</code> sharply reduced false corrections on common words (<code>&quot;full&quot;</code>, <code>&quot;none&quot;</code>, <code>&quot;hear&quot;</code>) while recovering real typos previously blocked by niche aliases (<code>&quot;fae&quot;</code> → <code>&quot;face&quot;</code>).</li>
+<li><strong>Global Distractor Veto vs. Over-Blocking:</strong> Adding high-frequency English words (<code>wordfreq</code> top 20k) and dropping <code>&quot;deep cut&quot;</code> / <code>&quot;krillion&quot;</code> tiers from <code>clean_other</code> sharply reduced false corrections on common words (<code>&quot;full&quot;</code>, <code>&quot;none&quot;</code>, <code>&quot;hear&quot;</code>) while recovering real typos previously blocked by niche aliases (<code>&quot;fae&quot;</code> → <code>&quot;face&quot;</code>). On hard out-of-vocabulary <code>OSA &lt;= 2</code> near-misses (<code>fp_oov_results</code>), the edit-distance rules alone still rejected <strong>88.8%</strong> (<code>118,655 / 133,663</code>), letting only <strong>11.2</strong> (<code>15,008</code>) through.</li>
+<li><strong>Exact Shortlist &amp; Tie-Breaking in Huge Prompts:</strong> Filtering candidates by the exact <code>0.4 * OSA &lt;= max_dist(L)</code> lower bound avoids arbitrary top-15 tie drops in prompts with thousands of short answers, and pre-sorting <code>clean_answers</code> by <code>points</code> ascending (via <code>prep_prompt_answers()</code>) breaks ties in favor of common answers over obscure ones.</li>
 <li><strong>Phonetic &amp; Orthographic Errors:</strong> Keyboard distance excels on motor slips (<code>&quot;s4ephen colbret&quot;</code> → <code>&quot;stephen colbert&quot;</code>) but cannot rescue pronunciation-based misspellings like <code>&quot;fuschia&quot;</code> → <code>&quot;fuchsia&quot;</code>. Adding Double Metaphone as a secondary discount (guarded by <code>clean_other</code> to prevent homophones like <code>&quot;bear&quot;</code>/<code>&quot;bare&quot;</code>) is a natural next improvement.</li>
-<li><strong>Tie-Breaking in Huge Prompts:</strong> When a prompt accepts thousands of short answers, ties at <code>distance = 1.0</code> can pick an obscure alias over a common head answer (e.g., <code>&quot;gitar&quot;</code> → <code>&quot;sitar&quot;</code> instead of <code>&quot;guitar&quot;</code>). Preferring higher-tier/more common answers when <code>kb_dist</code> ties—and keeping <code>sub_cap &gt; indel</code> (<code>1.2 &gt; 1.0</code>)—helps break ties in favor of the intended word.</li>
 <li><strong>Keyboard Layouts &amp; Singular/Plural Variants:</strong> Users on mobile swipe or non-QWERTY layouts (e.g., Dvorak, AZERTY) won’t follow QWERTY adjacency weights, and singular/plural pairs (<code>&quot;dogs&quot;</code> vs <code>&quot;dog&quot;</code>) can still trigger <code>&quot;reject (dif meaning)&quot;</code> if the plural appeared in another prompt.</li>
-<li><strong>Aliases:</strong> Since we are treating this as more of a preliminary test, we decided to not use aliases just yet since we assumed that krillion already has their own system for doing this.</li>
+<li><strong>Aliases &amp; External Wikidata Lexicon:</strong> This preliminary evaluation tests canonical Krillion answers without community alias lists (which widen answer sets and increase collision risk) and uses <code>wordfreq</code> + Krillion tiers rather than full Wikidata labels/sitelinks. Extending <code>clean_other</code> with popularity-filtered Wikidata entities and evaluating with aliases enabled are the clear next steps.</li>
 </ul>
 </section>
 

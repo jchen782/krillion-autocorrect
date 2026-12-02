@@ -363,7 +363,7 @@ date,prompt_txt,tier,answer,points,prompt_num,prompt_id,nlpaug_typo,matched_answ
 2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,phap kieu,85,7,2026-10-18 7,0yap kieu,phap kieu,corrected,0.8
 2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,rels b,60,7,2026-10-18 7,rls b,rels b,corrected,1
 2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,gio pika,85,7,2026-10-18 7,gio oia,NA,rejected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,cheu b,85,7,2026-10-18 7,cge b,NA,rejected,1.4
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,cheu b,85,7,2026-10-18 7,cge b,NA,rejected,NA
 2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,freeze dried strawberries,85,2,2026-10-25 2,freeze dmried strawberreis,freeze dried strawberries,corrected,1.5
 2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",schooler,jamon iberico,30,2,2026-10-25 2,jiamon ib erico,NA,rejected,2
 2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,dill pollen,85,2,2026-10-25 2,dlil pollen,dill pollen,corrected,0.5

@@ -2,3 +2,4 @@
 /autocorrect_report_cache
 /.quarto/
 **/*.quarto_ipynb
+/index_cache

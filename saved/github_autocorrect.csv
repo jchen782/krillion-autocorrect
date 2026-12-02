@@ -4,7 +4,7 @@ ponter,pointer,3,pointer,corrected,1,2026-07-17 7
 int,pointer,2,int,reject (dif meaning),0,2026-07-17 7
 pointers,pointer,2,pointers,reject (dif meaning),0,2026-07-17 7
 pointert,pointer,2,pointer,corrected,1,2026-07-17 7
-prt,pointer,2,NA,rejected,1.6,2026-07-17 7
+prt,pointer,2,NA,rejected,NA,2026-07-17 7
 huskey,husky,1,husky,corrected,1,2026-07-17 7
 output,pointer,1,output,reject (dif meaning),0,2026-07-17 7
 poiner,pointer,1,pointer,corrected,1,2026-07-17 7
@@ -12,10 +12,10 @@ poiniter,pointer,1,pointer,corrected,1,2026-07-17 7
 pointor,pointer,1,pointer,corrected,1.2,2026-07-17 7
 poitner,pointer,1,pointer,corrected,0.5,2026-07-17 7
 poniter,pointer,1,pointer,corrected,0.5,2026-07-17 7
-ptr,pointer,1,NA,rejected,1.365685424949238,2026-07-17 7
-uintptr,pointer,1,NA,rejected,3.5999999999999996,2026-07-17 7
+ptr,pointer,1,NA,rejected,NA,2026-07-17 7
+uintptr,pointer,1,NA,rejected,NA,2026-07-17 7
 radio,radius,8,radio,reject (dif meaning),0,2026-07-19 5
-asix,axis,7,NA,rejected,0.8,2026-07-19 5
+asix,axis,7,NA,rejected,NA,2026-07-19 5
 asis,axis,6,axis,corrected,0.4,2026-07-19 5
 altas,atlas,3,atlas,corrected,0.5,2026-07-19 5
 atlast,atlas,3,atlas,corrected,1,2026-07-19 5
@@ -33,7 +33,7 @@ raidus,radius,1,radius,corrected,0.5,2026-07-19 5
 readius,radius,1,radius,corrected,1,2026-07-19 5
 trapezio,trapezium,1,NA,rejected,1.8,2026-07-19 5
 macaroon,macaron,4,macaroon,reject (dif meaning),0,2026-07-28 7
-shipo,porto,8,NA,rejected,4.2,2026-08-01 6
+shipo,porto,8,NA,rejected,NA,2026-08-01 6
 aajx,ajax,1,ajax,corrected,0.5,2026-08-01 6
 cloal,coal,2,coal,corrected,1,2026-08-17 5
 grahite,graphite,2,graphite,corrected,1,2026-08-17 5
@@ -42,7 +42,7 @@ halie,halite,2,halite,corrected,1,2026-08-17 5
 opla,opal,2,opal,corrected,0.5,2026-08-17 5
 ruy,ruby,2,ruby,corrected,1,2026-08-17 5
 ahalite,halite,1,halite,corrected,1,2026-08-17 5
-golang,ruby,1,NA,rejected,2.765685424949238,2026-08-17 5
+golang,ruby,1,NA,rejected,3.294427190999916,2026-08-17 5
 graohite,graphite,1,graphite,corrected,0.4,2026-08-17 5
 graphire,graphite,1,graphite,corrected,0.4,2026-08-17 5
 iron,copper,1,iron,reject (dif meaning),0,2026-08-17 5
@@ -85,11 +85,11 @@ fedorda,fedora,1,fedora,corrected,1,2026-08-27 5
 fedroa,fedora,1,fedora,corrected,0.5,2026-08-27 5
 feodra,fedora,1,fedora,corrected,0.5,2026-08-27 5
 freebds,freebsd,1,freebsd,corrected,0.5,2026-08-27 5
-gatsbys,its,1,NA,rejected,3.360112615949154,2026-08-27 5
+gatsbys,its,1,NA,rejected,NA,2026-08-27 5
 infreno,inferno,1,inferno,corrected,0.5,2026-08-27 5
 ita,its,1,its,corrected,0.4,2026-08-27 5
 itc,its,1,its,corrected,0.5656854249492381,2026-08-27 5
-itsdr,its,1,NA,rejected,2,2026-08-27 5
+itsdr,its,1,NA,rejected,NA,2026-08-27 5
 itss,its,1,its,corrected,1,2026-08-27 5
 izs,its,1,NA,rejected,1.2,2026-08-27 5
 mind,mint,1,mind,reject (dif meaning),0,2026-08-27 5
@@ -157,8 +157,8 @@ foundatiion,foundation,2,foundation,corrected,1,2026-09-29 1
 foundations,foundation,2,foundations,reject (dif meaning),0,2026-09-29 1
 foundnation,foundation,2,foundation,corrected,1,2026-09-29 1
 highligher,highlighter,2,highlighter,corrected,1,2026-09-29 1
-polys,bbs,2,NA,rejected,2.5656854249492382,2026-09-29 1
-appser,cleanser,1,NA,rejected,1.765685424949238,2026-09-29 1
+polys,bbs,2,NA,rejected,NA,2026-09-29 1
+appser,cleanser,1,NA,rejected,2.4,2026-09-29 1
 contooor,contour,1,NA,rejected,1.8,2026-09-29 1
 countour,contour,1,contour,corrected,1,2026-09-29 1
 die,dice,1,die,reject (dif meaning),0,2026-09-29 1
@@ -168,7 +168,7 @@ foundationc,foundation,1,foundation,corrected,1,2026-09-29 1
 hihglighter,highlighter,1,highlighter,corrected,0.5,2026-09-29 1
 milions,millions,1,millions,corrected,1,2026-09-29 1
 moostard,mustard,1,NA,rejected,1.8,2026-09-29 1
-osquery,flux,1,NA,rejected,3.6,2026-09-29 1
+osquery,flux,1,NA,rejected,NA,2026-09-29 1
 phantom,flux,1,phantom,reject (dif meaning),0,2026-09-29 1
 soder,solder,1,solder,corrected,1,2026-09-29 1
 to,so,20,to,reject (dif meaning),0,2026-10-10 1
@@ -186,7 +186,7 @@ genre,gender,2,genre,reject (dif meaning),0,2026-10-10 1
 keboard,keyboard,2,keyboard,corrected,1,2026-10-10 1
 keybaord,keyboard,2,keyboard,corrected,0.5,2026-10-10 1
 keybooard,keyboard,2,keyboard,corrected,1,2026-10-10 1
-launchpadlib,launchpad,2,NA,rejected,6.200000000000001,2026-10-10 1
+launchpadlib,launchpad,2,NA,rejected,NA,2026-10-10 1
 no,so,2,no,reject (dif meaning),0,2026-10-10 1
 si,so,2,si,exact,0,2026-10-10 1
 som,so,2,som,reject (dif meaning),0,2026-10-10 1
@@ -215,10 +215,10 @@ tarr,tar,1,tar,corrected,1,2026-10-10 1
 too,so,1,too,reject (dif meaning),0,2026-10-10 1
 trianlge,triangle,1,triangle,corrected,0.5,2026-10-10 1
 vitro,vivo,1,vitro,reject (dif meaning),0,2026-10-10 1
-wadocker,wa,1,NA,rejected,4.060112615949154,2026-10-10 1
+wadocker,wa,1,NA,rejected,NA,2026-10-10 1
 wo,so,1,wo,reject (dif meaning),0,2026-10-10 1
-atomth,atom,1,NA,rejected,2,2026-10-16 5
-dao,salt,1,NA,rejected,1.8,2026-10-16 5
+atomth,atom,1,NA,rejected,NA,2026-10-16 5
+dao,salt,1,NA,rejected,NA,2026-10-16 5
 llon,lon,1,lon,corrected,1,2026-10-16 5
 rss,atom,1,rss,reject (dif meaning),0,2026-10-16 5
 seed,atom,1,seed,reject (dif meaning),0,2026-10-16 5
@@ -301,7 +301,7 @@ cause,because,3,cause,reject (dif meaning),0,2026-10-18 7
 commen,common,3,common,corrected,1.2,2026-10-18 7
 commong,common,3,common,corrected,1,2026-10-18 7
 criticial,critical,3,critical,corrected,1,2026-10-18 7
-doesn,don,3,NA,rejected,1.4,2026-10-18 7
+doesn,don,3,NA,rejected,NA,2026-10-18 7
 examply,example,3,example,corrected,1.2,2026-10-18 7
 exapmple,example,3,example,corrected,1,2026-10-18 7
 exsample,example,3,example,corrected,1,2026-10-18 7
@@ -314,7 +314,7 @@ offseta,offset,3,offset,corrected,1,2026-10-18 7
 ont,not,3,not,corrected,0.5,2026-10-18 7
 organise,organize,3,organise,reject (dif meaning),0,2026-10-18 7
 randome,random,3,random,corrected,1,2026-10-18 7
-reseted,reset,3,NA,rejected,2,2026-10-18 7
+reseted,reset,3,NA,rejected,2.5313708498984764,2026-10-18 7
 sl,slf,3,sl,exact,0,2026-10-18 7
 task,future,3,task,reject (dif meaning),0,2026-10-18 7
 vecctor,vector,3,vector,corrected,1,2026-10-18 7
@@ -361,7 +361,7 @@ lock,look,2,lock,reject (dif meaning),0,2026-10-18 7
 log,logic,2,log,reject (dif meaning),0,2026-10-18 7
 loook,look,2,look,corrected,1,2026-10-18 7
 lspg,lsp,2,lsp,corrected,1,2026-10-18 7
-maked,made,2,NA,rejected,1.4,2026-10-18 7
+maked,made,2,NA,rejected,NA,2026-10-18 7
 noot,not,2,not,corrected,1,2026-10-18 7
 nout,not,2,not,corrected,1,2026-10-18 7
 noy,not,2,not,corrected,0.4,2026-10-18 7
@@ -376,7 +376,7 @@ ranndom,random,2,random,corrected,1,2026-10-18 7
 read,red,2,read,reject (dif meaning),0,2026-10-18 7
 reasion,reason,2,reason,corrected,1,2026-10-18 7
 reasonm,reason,2,reason,corrected,1,2026-10-18 7
-resetted,reset,2,NA,rejected,3.5313708498984764,2026-10-18 7
+resetted,reset,2,NA,rejected,NA,2026-10-18 7
 sib,example,2,sid,corrected,0.894427190999916,2026-10-18 7
 spittle,sprite,2,NA,rejected,3,2026-10-18 7
 srpite,sprite,2,sprite,corrected,0.5,2026-10-18 7
@@ -384,7 +384,7 @@ takoff,takeoff,2,takeoff,corrected,1,2026-10-18 7
 tokan,token,2,token,corrected,0.894427190999916,2026-10-18 7
 ttoken,token,2,token,corrected,1,2026-10-18 7
 tx,db,2,tx,reject (dif meaning),0,2026-10-18 7
-whwen,after,2,NA,rejected,2.1,2026-10-18 7
+whwen,after,2,NA,rejected,NA,2026-10-18 7
 zh,ar,2,NA,rejected,1.2,2026-10-18 7
 about,after,1,about,reject (dif meaning),0,2026-10-18 7
 adobe,apache,1,adobe,reject (dif meaning),0,2026-10-18 7
@@ -392,8 +392,8 @@ afater,after,1,after,corrected,1,2026-10-18 7
 afeter,after,1,after,corrected,1,2026-10-18 7
 afetr,after,1,after,corrected,0.5,2026-10-18 7
 aften,after,1,after,corrected,1.1313708498984762,2026-10-18 7
-aftering,after,1,NA,rejected,3.5999999999999996,2026-10-18 7
-afterly,after,1,NA,rejected,2,2026-10-18 7
+aftering,after,1,NA,rejected,NA,2026-10-18 7
+afterly,after,1,NA,rejected,NA,2026-10-18 7
 aftet,after,1,after,corrected,0.4,2026-10-18 7
 aftr,after,1,after,corrected,1,2026-10-18 7
 aftyer,after,1,after,corrected,1,2026-10-18 7
@@ -411,7 +411,7 @@ are,art,1,are,reject (dif meaning),0,2026-10-18 7
 around,after,1,around,reject (dif meaning),0,2026-10-18 7
 atmospheres,atmosphere,1,atmosphere,corrected,1,2026-10-18 7
 atmospheric,atmosphere,1,atmospheric,reject (dif meaning),0,2026-10-18 7
-aws,az,1,NA,rejected,1.4,2026-10-18 7
+aws,az,1,NA,rejected,NA,2026-10-18 7
 bacuse,because,1,NA,rejected,1.5,2026-10-18 7
 bad,best,1,bad,reject (dif meaning),0,2026-10-18 7
 bam,sam,1,bam,reject (dif meaning),0,2026-10-18 7
@@ -435,10 +435,10 @@ beyoud,beyond,1,beyond,corrected,0.894427190999916,2026-10-18 7
 bind,bin,1,bind,reject (dif meaning),0,2026-10-18 7
 blacke,black,1,black,corrected,1,2026-10-18 7
 blck,black,1,black,corrected,1,2026-10-18 7
-bnto,not,1,NA,rejected,1.294427190999916,2026-10-18 7
+bnto,not,1,NA,rejected,NA,2026-10-18 7
 brecause,because,1,because,corrected,1,2026-10-18 7
 bst,best,1,best,corrected,1,2026-10-18 7
-bsx,bin,1,NA,rejected,0.8,2026-10-18 7
+bsx,bin,1,NA,rejected,NA,2026-10-18 7
 bun,bin,1,bun,reject (dif meaning),0,2026-10-18 7
 char,token,1,char,reject (dif meaning),0,2026-10-18 7
 chiice,choice,1,choice,corrected,0.4,2026-10-18 7
@@ -485,9 +485,9 @@ examole,example,1,example,corrected,0.4,2026-10-18 7
 exampele,example,1,example,corrected,1,2026-10-18 7
 exampke,example,1,example,corrected,0.4,2026-10-18 7
 exampledb,example,1,NA,rejected,2,2026-10-18 7
-examplesae,example,1,NA,rejected,5.694427190999916,2026-10-18 7
+examplesae,example,1,NA,rejected,NA,2026-10-18 7
 exampls,example,1,example,corrected,0.5656854249492381,2026-10-18 7
-examxample,example,1,NA,rejected,5.1313708498984765,2026-10-18 7
+examxample,example,1,NA,rejected,NA,2026-10-18 7
 exanple,example,1,example,corrected,0.4,2026-10-18 7
 exxample,example,1,example,corrected,1,2026-10-18 7
 eyond,beyond,1,beyond,corrected,1,2026-10-18 7
@@ -496,14 +496,14 @@ fase,face,1,face,corrected,0.5656854249492381,2026-10-18 7
 file,diff,1,file,reject (dif meaning),0,2026-10-18 7
 fm,rm,1,fm,reject (dif meaning),0,2026-10-18 7
 fprite,sprite,1,sprite,corrected,0.8,2026-10-18 7
-freshify,fresh,1,NA,rejected,3.165685424949238,2026-10-18 7
+freshify,fresh,1,NA,rejected,NA,2026-10-18 7
 fresth,fresh,1,fresh,corrected,1,2026-10-18 7
 fter,after,1,after,corrected,1,2026-10-18 7
 futre,future,1,future,corrected,1,2026-10-18 7
 futue,future,1,future,corrected,1,2026-10-18 7
 futurize,future,1,NA,rejected,2,2026-10-18 7
 fx,db,1,fx,reject (dif meaning),0,2026-10-18 7
-gcnot,not,1,NA,rejected,2,2026-10-18 7
+gcnot,not,1,NA,rejected,NA,2026-10-18 7
 gest,best,1,best,corrected,0.4,2026-10-18 7
 havok,havoc,1,havoc,corrected,1.2,2026-10-18 7
 hote,hot,1,hot,corrected,1,2026-10-18 7
@@ -558,7 +558,7 @@ ofset,offset,1,offset,corrected,1,2026-10-18 7
 oken,token,1,token,corrected,1,2026-10-18 7
 once,after,1,once,reject (dif meaning),0,2026-10-18 7
 only,not,1,only,reject (dif meaning),0,2026-10-18 7
-opcode,offset,1,NA,rejected,2.5656854249492382,2026-10-18 7
+opcode,offset,1,NA,rejected,3.294427190999916,2026-10-18 7
 opt,otp,1,opt,reject (dif meaning),0,2026-10-18 7
 organized,organize,1,organized,reject (dif meaning),0,2026-10-18 7
 orgnize,organize,1,organize,corrected,1,2026-10-18 7
@@ -567,7 +567,7 @@ padadox,paradox,1,paradox,corrected,0.5656854249492381,2026-10-18 7
 pantron,patron,1,patron,corrected,1,2026-10-18 7
 patreon,patron,1,patron,corrected,1,2026-10-18 7
 pjohn,john,1,john,corrected,1,2026-10-18 7
-pkg,bin,1,NA,rejected,1.4,2026-10-18 7
+pkg,bin,1,NA,rejected,NA,2026-10-18 7
 problems,trouble,1,problems,reject (dif meaning),0,2026-10-18 7
 proect,protect,1,protect,corrected,1,2026-10-18 7
 proetect,protect,1,protect,corrected,1,2026-10-18 7
@@ -586,7 +586,7 @@ reandom,random,1,random,corrected,1,2026-10-18 7
 reaosn,reason,1,reason,corrected,0.5,2026-10-18 7
 reaseon,reason,1,reason,corrected,1,2026-10-18 7
 reasonable,reason,1,reasonable,reject (dif meaning),0,2026-10-18 7
-reasonitem,reason,1,NA,rejected,4.7,2026-10-18 7
+reasonitem,reason,1,NA,rejected,NA,2026-10-18 7
 ref,red,1,ref,reject (dif meaning),0,2026-10-18 7
 resets,reset,1,reset,corrected,1,2026-10-18 7
 rn,rm,1,rn,reject (dif meaning),0,2026-10-18 7
@@ -610,11 +610,11 @@ tricke,tricky,1,tricky,corrected,1.2,2026-10-18 7
 troube,trouble,1,trouble,corrected,1,2026-10-18 7
 troubles,trouble,1,troubles,reject (dif meaning),0,2026-10-18 7
 truoble,trouble,1,trouble,corrected,0.5,2026-10-18 7
-ulong,offset,1,NA,rejected,1.365685424949238,2026-10-18 7
+ulong,offset,1,NA,rejected,NA,2026-10-18 7
 upon,after,1,upon,reject (dif meaning),0,2026-10-18 7
 vectork,vector,1,vector,corrected,1,2026-10-18 7
 vectorr,vector,1,vector,corrected,1,2026-10-18 7
-vectorsource,vector,1,NA,rejected,6.294427190999915,2026-10-18 7
+vectorsource,vector,1,NA,rejected,NA,2026-10-18 7
 vectos,vector,1,vector,corrected,0.894427190999916,2026-10-18 7
 visione,vision,1,vision,corrected,1,2026-10-18 7
 waiter,future,1,waiter,reject (dif meaning),0,2026-10-18 7
