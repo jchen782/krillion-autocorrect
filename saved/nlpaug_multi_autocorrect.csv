@@ -1,381 +1,381 @@
-date,prompt_txt,tier,answer,points,prompt_num,prompt_id,nlpaug_typo,matched_answer,confidence,distance
-2026-07-17,Name a dog breed,rare,irish setter,60,7,2026-07-17 7,irish sef4ter,irish setter,corrected,1.5656854249492382
-2026-07-17,Name a dog breed,rare,australian cattle dog,60,7,2026-07-17 7,australian catte dog,australian cattle dog,corrected,1
-2026-07-28,Name a classic French dish,rare,blanquette de veau,60,7,2026-07-28 7,blanque4te de vau,blanquette de veau,corrected,1.5656854249492382
-2026-08-10,Name a talk show host,schooler,stephen colbert,30,4,2026-08-10 4,stephen colfret,stephen colbert,corrected,1.0656854249492382
-2026-08-10,Name a talk show host,rare,wendy williams,60,4,2026-08-10 4,wndy wliliams,wendy williams,corrected,1.5
-2026-08-12,Name a religion with more than one million followers,deep cut,pure land buddhism,85,6,2026-08-12 6,pure land obuddhims,pure land buddhism,corrected,1.5
-2026-08-17,Name a rock or mineral,rare,rose quartz,60,5,2026-08-17 5,rsoe uartz,rose quartz,corrected,1.5
-2026-08-27,Name a computer operating system,deep cut,cisco ios,85,5,2026-08-27 5,ci sco ios,cisco ios,corrected,1
-2026-08-27,Name a computer operating system,deep cut,artix linux,85,5,2026-08-27 5,artux liunx,artix linux,corrected,0.9
-2026-08-27,Name a computer operating system,deep cut,elementary os,85,5,2026-08-27 5,elemetrary os,elementary os,corrected,1.294427190999916
-2026-08-27,Name a computer operating system,deep cut,windows nt,85,5,2026-08-27 5,windoz nt,NA,rejected,1.5656854249492382
-2026-09-03,Name an astronaut or cosmonaut,deep cut,gayle king,85,5,2026-09-03 5,gyke king,gayle king,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,deep cut,ron rosano,85,5,2026-09-03 5,ron rosanoh,ron rosano,corrected,1
-2026-09-03,Name an astronaut or cosmonaut,deep cut,stephen robinson,85,5,2026-09-03 5,stepjen robijson,stephen robinson,corrected,0.9656854249492381
-2026-09-03,Name an astronaut or cosmonaut,deep cut,gregory olsen,85,5,2026-09-03 5,gregorg olsne,gregory olsen,corrected,1.0656854249492382
-2026-09-03,Name an astronaut or cosmonaut,deep cut,yury romanenko,85,5,2026-09-03 5,ylury romanenk,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,raja chari,85,5,2026-09-03 5,raa cari,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,thomas akers,85,5,2026-09-03 5,thomams bakers,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,jake garn,85,5,2026-09-03 5,juake agrn,NA,rejected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,abdul ahad mohmand,85,5,2026-09-03 5,abdul ahd mohand,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,alexander grebenkin,85,5,2026-09-03 5,alexnade8r grebenkin,alexander grebenkin,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,rare,anousheh ansari,60,5,2026-09-03 5,anousheh ahsai,anousheh ansari,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,deep cut,lu xiangxiao,85,5,2026-09-03 5,lu xi8jangxiao,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,beth moses,85,5,2026-09-03 5,bdth mose,beth moses,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,deep cut,luke mays,85,5,2026-09-03 5,hluk4 mays,NA,rejected,1.5656854249492382
-2026-09-03,Name an astronaut or cosmonaut,deep cut,sigmund jahn,85,5,2026-09-03 5,sigmund nzhn,sigmund jahn,corrected,0.9656854249492381
-2026-09-03,Name an astronaut or cosmonaut,deep cut,william g gregory,85,5,2026-09-03 5,willia g greigory,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,vladimir vasyutin,85,5,2026-09-03 5,vladiir avsyutin,vladimir vasyutin,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,valeri voloshin,85,5,2026-09-03 5,valeei voloshirn,valeri voloshin,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,deep cut,ken bowersox,85,5,2026-09-03 5,ken bowegso4x,ken bowersox,corrected,1.5656854249492382
-2026-09-03,Name an astronaut or cosmonaut,deep cut,nicola winter,85,5,2026-09-03 5,nickla w3inter,nicola winter,corrected,1.5656854249492382
-2026-09-03,Name an astronaut or cosmonaut,deep cut,sergei gaidukov,85,5,2026-09-03 5,sersgei gaidunkov,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,sultan bin salman al saud,85,5,2026-09-03 5,sultan bin salfman al sxaud,sultan bin salman al saud,corrected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,amanda nguyen,85,5,2026-09-03 5,maanda nguyien,amanda nguyen,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,sergei moshchenko,85,5,2026-09-03 5,sergiei mohschenko,sergei moshchenko,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,sergei revin,85,5,2026-09-03 5,ertei revin,sergei revin,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,deep cut,andrei babkin,85,5,2026-09-03 5,andrei babk8hn,andrei babkin,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,deep cut,lai ka ying,85,5,2026-09-03 5,lai ka ing,lai ka ying,corrected,1
-2026-09-03,Name an astronaut or cosmonaut,deep cut,gennadi manakov,85,5,2026-09-03 5,gennadi m anajov,gennadi manakov,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,deep cut,douglas h wheelock,85,5,2026-09-03 5,doutlas h wheelck,douglas h wheelock,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,deep cut,yevgeni khludeyev,85,5,2026-09-03 5,yegeni khludeyev,yevgeni khludeyev,corrected,1
-2026-09-03,Name an astronaut or cosmonaut,deep cut,dirk frimout,85,5,2026-09-03 5,irk frimout,dirk frimout,corrected,1
-2026-09-03,Name an astronaut or cosmonaut,deep cut,valery makrushin,85,5,2026-09-03 5,vaery hmakrushin,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,charles simonyi,85,5,2026-09-03 5,chrles simongyi,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,hans koenigsmann,85,5,2026-09-03 5,hams keonigsmann,hans koenigsmann,corrected,0.9
-2026-09-03,Name an astronaut or cosmonaut,deep cut,meganne christian,85,5,2026-09-03 5,megnne hcristian,meganne christian,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,anna menon,85,5,2026-09-03 5,ann menon,anna menon,corrected,1
-2026-09-03,Name an astronaut or cosmonaut,deep cut,adam fuhrmann,85,5,2026-09-03 5,avam fuhrmann,adam fuhrmann,corrected,0.5656854249492381
-2026-09-03,Name an astronaut or cosmonaut,deep cut,jean pierre haignere,85,5,2026-09-03 5,jen picerre haignere,jean pierre haignere,corrected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,anatoly levchenko,85,5,2026-09-03 5,anatoly iervchenko,anatoly levchenko,corrected,1.5656854249492382
-2026-09-03,Name an astronaut or cosmonaut,deep cut,ronald j garan jr,85,5,2026-09-03 5,ronald j ga xran jr,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,valery rozhdestvensky,85,5,2026-09-03 5,valer rozhdesvtensky,valery rozhdestvensky,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,rare,william anders,60,5,2026-09-03 5,wliliam andrs,william anders,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,owolabi salis,85,5,2026-09-03 5,owloab salis,owolabi salis,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,magomed tolboev,85,5,2026-09-03 5,magomed otlbeov,magomed tolboev,corrected,1
-2026-09-03,Name an astronaut or cosmonaut,deep cut,sergei vozovikov,85,5,2026-09-03 5,sege vozovikov,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,rare,story musgrave,60,5,2026-09-03 5,st5ory msugrave,story musgrave,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,yury malyshev,85,5,2026-09-03 5,yury nalysev,yury malyshev,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,deep cut,l blaine hammond,85,5,2026-09-03 5,l bla ine hammornd,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,matthew dominick,85,5,2026-09-03 5,mathhew domkinick,matthew dominick,corrected,1.5656854249492382
-2026-09-03,Name an astronaut or cosmonaut,deep cut,timothy nash,85,5,2026-09-03 5,itmohy nash,timothy nash,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,oleg kononenko,85,5,2026-09-03 5,oaleg oknonenko,oleg kononenko,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,keisha schahaff,85,5,2026-09-03 5,keisha scxahhaff,keisha schahaff,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,sergei zalyotin,85,5,2026-09-03 5,sergei 8zalyoin,NA,rejected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,brian oleary,85,5,2026-09-03 5,vbrian olezry,brian oleary,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,rare,shubhanshu shukla,60,5,2026-09-03 5,shubkhanshu hsukla,shubhanshu shukla,corrected,1.5
-2026-09-03,Name an astronaut or cosmonaut,deep cut,jugderdemidiin gurragchaa,85,5,2026-09-03 5,jugderdemidiin egurragchaa,jugderdemidiin gurragchaa,corrected,1
-2026-09-03,Name an astronaut or cosmonaut,deep cut,nikolay rukavishnikov,85,5,2026-09-03 5,rncikolay rukavishnikov,nikolay rukavishnikov,corrected,2
-2026-09-03,Name an astronaut or cosmonaut,deep cut,john herrington,85,5,2026-09-03 5,ojnh herrington,john herrington,corrected,1
-2026-09-03,Name an astronaut or cosmonaut,deep cut,tracy caldwell dyson,85,5,2026-09-03 5,tracy cafldwell dysln,tracy caldwell dyson,corrected,1.4
-2026-09-03,Name an astronaut or cosmonaut,deep cut,joshua kutryk,85,5,2026-09-03 5,jomua kutryk,joshua kutryk,corrected,1.5656854249492382
-2026-09-03,Name an astronaut or cosmonaut,rare,hayley arceneaux,60,5,2026-09-03 5,hwyly arceneaux,hayley arceneaux,corrected,1.5656854249492382
-2026-09-04,Name a country that celebrates an independence day,deep cut,antigua and barbuda,85,5,2026-09-04 5,antigua and b6arbuad,antigua and barbuda,corrected,1.5
-2026-09-04,Name a country that celebrates an independence day,deep cut,central african republic,85,5,2026-09-04 5,central african republcl,central african republic,corrected,2
-2026-09-04,Name a country that celebrates an independence day,deep cut,ivory coast,85,5,2026-09-04 5,ivorby cast,NA,rejected,2
-2026-09-07,Name a dead language,deep cut,old spanish,85,3,2026-09-07 3,old osrpanish,NA,rejected,2
-2026-09-07,Name a dead language,deep cut,kainuu sami,85,3,2026-09-07 3,kainu saim,kainuu sami,corrected,1.5
-2026-09-07,Name a dead language,deep cut,old punjabi,85,3,2026-09-07 3,old punjanj,old punjabi,corrected,0.9656854249492381
-2026-09-07,Name a dead language,deep cut,arran gaelic,85,3,2026-09-07 3,arran ageljc,arran gaelic,corrected,1.0656854249492382
-2026-09-07,Name a dead language,deep cut,old marathi,85,3,2026-09-07 3,old amrath,old marathi,corrected,1.5
-2026-09-07,Name a dead language,deep cut,judeo urdu,85,3,2026-09-07 3,jdueo urdk,judeo urdu,corrected,1.0656854249492382
-2026-09-07,Name a dead language,deep cut,middle bengali,85,3,2026-09-07 3,mivxdle bengali,middle bengali,corrected,1.5656854249492382
-2026-09-07,Name a dead language,deep cut,early modern persian,85,3,2026-09-07 3,erly modern persian,early modern persian,corrected,1
-2026-09-07,Name a dead language,deep cut,old vietnamese,85,3,2026-09-07 3,old vietjamsee,old vietnamese,corrected,1.0656854249492382
-2026-09-07,Name a dead language,deep cut,old hungarian,85,3,2026-09-07 3,old hun7arian,old hungarian,corrected,1.1313708498984762
-2026-09-07,Name a dead language,deep cut,bering aleut,85,3,2026-09-07 3,berong alekt,bering aleut,corrected,0.9656854249492381
-2026-09-07,Name a dead language,deep cut,kamas turk,85,3,2026-09-07 3,kams urk,NA,rejected,2
-2026-09-07,Name a dead language,deep cut,old dutch,85,3,2026-09-07 3,old autch,old dutch,corrected,0.8
-2026-09-07,Name a dead language,deep cut,army slavic,85,3,2026-09-07 3,aym slavic,army slavic,corrected,1.5
-2026-09-07,Name a dead language,deep cut,bororo of cabacal,85,3,2026-09-07 3,boror of cabacl,NA,rejected,2
-2026-09-07,Name a dead language,deep cut,old catio,85,3,2026-09-07 3,old acito,old catio,corrected,1
-2026-09-07,Name a dead language,deep cut,guaru dialect of yucuna,85,3,2026-09-07 3,guaru dialect of ycuna,guaru dialect of yucuna,corrected,1
-2026-09-07,Name a dead language,deep cut,columbia moses,85,3,2026-09-07 3,coulmbia mosens,columbia moses,corrected,1.5
-2026-09-07,Name a dead language,deep cut,judeo provencal,85,3,2026-09-07 3,judeo rovecal,NA,rejected,2
-2026-09-07,Name a dead language,deep cut,tocantins apiaka,85,3,2026-09-07 3,toocantins apizka,tocantins apiaka,corrected,1.4
-2026-09-07,Name a dead language,deep cut,island carib,85,3,2026-09-07 3,isalnd carbi,island carib,corrected,1
-2026-09-07,Name a dead language,deep cut,old prussian,85,3,2026-09-07 3,old russin,NA,rejected,2
-2026-09-07,Name a dead language,deep cut,chinese pidgin english,85,3,2026-09-07 3,chinese pidgi8n englisn,chinese pidgin english,corrected,1.4
-2026-09-07,Name a dead language,deep cut,canaano akkadian,85,3,2026-09-07 3,canaano aukadia,canaano akkadian,corrected,1.5656854249492382
-2026-09-07,Name a dead language,deep cut,turku arabic,85,3,2026-09-07 3,tuku arabci,turku arabic,corrected,1.5
-2026-09-07,Name a dead language,deep cut,old cayman sign language,85,3,2026-09-07 3,old cqymaan sign language,old cayman sign language,corrected,1.4
-2026-09-07,Name a dead language,deep cut,classical newar,85,3,2026-09-07 3,calssical nrwar,classical newar,corrected,0.9
-2026-09-07,Name a dead language,deep cut,classical kannada,85,3,2026-09-07 3,clzs1sical kannada,classical kannada,corrected,1.4
-2026-09-07,Name a dead language,deep cut,berbice creole dutch,85,3,2026-09-07 3,berbice freole dutoch,berbice creole dutch,corrected,1.5656854249492382
-2026-09-07,Name a dead language,deep cut,pre samnite,85,3,2026-09-07 3,pre saminet,pre samnite,corrected,1
-2026-09-07,Name a dead language,deep cut,old polish,85,3,2026-09-07 3,old polis,old polish,corrected,1
-2026-09-07,Name a dead language,deep cut,papora hoanya,85,3,2026-09-07 3,pa9kra hoanya,papora hoanya,corrected,1.1313708498984762
-2026-09-07,Name a dead language,deep cut,bjarmian finnic,85,3,2026-09-07 3,bjarmian tinnic,bjarmian finnic,corrected,0.5656854249492381
-2026-09-13,Name an animal that can top 40 mph (65 km/h),rare,red tailed hawk,60,2,2026-09-13 2,red tailed mhaqk,red tailed hawk,corrected,1.4
-2026-09-13,Name an animal that can top 40 mph (65 km/h),deep cut,grey headed albatross,85,2,2026-09-13 2,grye headed alvbatross,grey headed albatross,corrected,1.5
-2026-09-13,Name an animal that can top 40 mph (65 km/h),rare,thomsons gazelle,60,2,2026-09-13 2,thosos gazelle,NA,rejected,2
-2026-09-13,Name an animal that can top 40 mph (65 km/h),deep cut,grants gazelle,85,2,2026-09-13 2,grantls gazlle,NA,rejected,2
-2026-09-20,Name a type of door,deep cut,dishwasher door,85,1,2026-09-20 1,dshwasher eoor,dishwasher door,corrected,1.4
-2026-09-20,Name a type of door,krillion,jib door,100,1,2026-09-20 1,jib dfooe,jib door,corrected,1.4
-2026-09-20,Name a type of door,deep cut,sash door,85,1,2026-09-20 1,sah door,sash door,corrected,1
-2026-09-20,Name a type of door,rare,blast door,60,1,2026-09-20 1,blast doo,blast door,corrected,1
-2026-09-20,Name a type of door,deep cut,bi parting door,85,1,2026-09-20 1,bi parting soor,bi parting door,corrected,0.4
-2026-09-20,Name a type of door,deep cut,cold room door,85,1,2026-09-20 1,coid orom door,cold room door,corrected,1.0656854249492382
-2026-09-20,Name a type of door,deep cut,stave core door,85,1,2026-09-20 1,stave core ydor,NA,rejected,2
-2026-09-20,Name a type of door,deep cut,radiation shielded door,85,1,2026-09-20 1,radiaiton shielded odor,radiation shielded door,corrected,1
-2026-09-20,Name a type of door,schooler,bedroom door,30,1,2026-09-20 1,bedr0om oor,bedroom door,corrected,1.5656854249492382
-2026-09-20,Name a type of door,deep cut,cottage door,85,1,2026-09-20 1,vtotage door,cottage door,corrected,0.9
-2026-09-20,Name a type of door,rare,gullwing door,60,1,2026-09-20 1,ugllwing dzoor,gullwing door,corrected,1.5
-2026-09-20,Name a type of door,deep cut,fairy door,85,1,2026-09-20 1,fai rxy door,NA,rejected,2
-2026-09-20,Name a type of door,deep cut,watertight door,85,1,2026-09-20 1,watert8ght dior,watertight door,corrected,0.8
-2026-09-20,Name a type of door,rare,fridge door,60,1,2026-09-20 1,rfirge door,fridge door,corrected,1.0656854249492382
-2026-09-20,Name a type of door,deep cut,melamine door,85,1,2026-09-20 1,mejlamine doo,NA,rejected,2
-2026-09-29,Name something sold in a tube,deep cut,rosacea cream,85,1,2026-09-29 1,rosjacra cream,rosacea cream,corrected,1.4
-2026-09-29,Name something sold in a tube,deep cut,algerian sauce,85,1,2026-09-29 1,algerian qauec,algerian sauce,corrected,1.0656854249492382
-2026-09-29,Name something sold in a tube,deep cut,cradle cap cream,85,1,2026-09-29 1,cradle cap acrecam,NA,rejected,2
-2026-09-29,Name something sold in a tube,deep cut,fire caulk,85,1,2026-09-29 1,firqe caulm,NA,rejected,1.5656854249492382
-2026-09-29,Name something sold in a tube,rare,hair removal cream,60,1,2026-09-29 1,hair remoalv cream,hair removal cream,corrected,2
-2026-09-29,Name something sold in a tube,deep cut,wetsuit glue,85,1,2026-09-29 1,wetsuit go2ue,wetsuit glue,corrected,1.4
-2026-09-29,Name something sold in a tube,schooler,cookie dough,30,1,2026-09-29 1,f9okie dough,cookie dough,corrected,0.9656854249492381
-2026-09-29,Name something sold in a tube,deep cut,tooth mousse,85,1,2026-09-29 1,tooth omuses,tooth mousse,corrected,1
-2026-09-29,Name something sold in a tube,deep cut,pita sauce,85,1,2026-09-29 1,pkta zauce,pita sauce,corrected,0.9656854249492381
-2026-09-29,Name something sold in a tube,deep cut,cuticle remover,85,1,2026-09-29 1,cuticle emoevr,cuticle remover,corrected,1.5
-2026-09-29,Name something sold in a tube,deep cut,speed glue,85,1,2026-09-29 1,speed glhe,speed glue,corrected,0.5656854249492381
-2026-09-29,Name something sold in a tube,deep cut,reel grease,85,1,2026-09-29 1,rceel gprease,NA,rejected,2
-2026-09-29,Name something sold in a tube,deep cut,gasket maker,85,1,2026-09-29 1,zsket maker,gasket maker,corrected,1.4
-2026-09-29,Name something sold in a tube,deep cut,bike grease,85,1,2026-09-29 1,bike vreawe,bike grease,corrected,0.9656854249492381
-2026-09-29,Name something sold in a tube,rare,condensed milk,60,1,2026-09-29 1,condevnsed miolk,NA,rejected,2
-2026-09-29,Name something sold in a tube,deep cut,ultrasound gel,85,1,2026-09-29 1,ultraso6d gel,ultrasound gel,corrected,1.5656854249492382
-2026-09-29,Name something sold in a tube,deep cut,colloidal oatmeal cream,85,1,2026-09-29 1,colloidal oatmeal crem,colloidal oatmeal cream,corrected,1
-2026-09-29,Name something sold in a tube,deep cut,plumbers grease,85,1,2026-09-29 1,plubmerc grease,plumbers grease,corrected,1.0656854249492382
-2026-09-29,Name something sold in a tube,deep cut,wig glue,85,1,2026-09-29 1,wig g5le,NA,rejected,2
-2026-09-29,Name something sold in a tube,deep cut,cold cream,85,1,2026-09-29 1,cold repam,NA,rejected,2
-2026-09-29,Name something sold in a tube,deep cut,polishing compound,85,1,2026-09-29 1,polishing compuon,polishing compound,corrected,1.5
-2026-09-29,Name something sold in a tube,deep cut,eyelid cleansing gel,85,1,2026-09-29 1,eyeld cleanssing gel,eyelid cleansing gel,corrected,2
-2026-09-29,Name something sold in a tube,rare,face mask,60,1,2026-09-29 1,face mfaso,NA,rejected,1.5656854249492382
-2026-09-29,Name something sold in a tube,rare,wood glue,60,1,2026-09-29 1,woid gue,wood glue,corrected,1.4
-2026-09-29,Name something sold in a tube,deep cut,lickable cat treats,85,1,2026-09-29 1,licable cat trheats,lickable cat treats,corrected,2
-2026-09-29,Name something sold in a tube,deep cut,italian sausage,85,1,2026-09-29 1,italian ausage,italian sausage,corrected,1
-2026-09-29,Name something sold in a tube,rare,teething gel,60,1,2026-09-29 1,teethu ng gel,teething gel,corrected,1.4
-2026-09-29,Name something sold in a tube,rare,garlic paste,60,1,2026-09-29 1,agrlic past,garlic paste,corrected,1.5
-2026-09-29,Name something sold in a tube,deep cut,bearnaise sauce,85,1,2026-09-29 1,bearnaise sauvr,bearnaise sauce,corrected,0.8
-2026-10-09,Name a type of camera (not brands),deep cut,oscilloscope camera,85,7,2026-10-09 7,ocsilloscopf camera,oscilloscope camera,corrected,1.0656854249492382
-2026-10-09,Name a type of camera (not brands),rare,360 camera,60,7,2026-10-09 7,360 dwmera,360 camera,corrected,0.9656854249492381
-2026-10-09,Name a type of camera (not brands),schooler,movie camera,30,7,2026-10-09 7,0mvie camera,NA,rejected,2
-2026-10-09,Name a type of camera (not brands),rare,medium format camera,60,7,2026-10-09 7,meduim format vamera,medium format camera,corrected,0.9
-2026-10-09,Name a type of camera (not brands),deep cut,wet plate camera,85,7,2026-10-09 7,wet lpaet camera,wet plate camera,corrected,1
-2026-10-09,Name a type of camera (not brands),deep cut,portrait camera,85,7,2026-10-09 7,portrait sameira,portrait camera,corrected,1.5656854249492382
-2026-10-09,Name a type of camera (not brands),deep cut,wearable camera,85,7,2026-10-09 7,wea rable caera,NA,rejected,2
-2026-10-09,Name a type of camera (not brands),deep cut,zoom lens reflex camera,85,7,2026-10-09 7,zocom lens dreflex camera,zoom lens reflex camera,corrected,2
-2026-10-09,Name a type of camera (not brands),deep cut,keychain camera,85,7,2026-10-09 7,ke7chain caemra,keychain camera,corrected,1.0656854249492382
-2026-10-09,Name a type of camera (not brands),schooler,slr camera,30,7,2026-10-09 7,slr camekr,NA,rejected,2
-2026-10-09,Name a type of camera (not brands),deep cut,tintype camera,85,7,2026-10-09 7,tinthep camera,tintype camera,corrected,0.9
-2026-10-09,Name a type of camera (not brands),deep cut,pistol camera,85,7,2026-10-09 7,pistol cmer,NA,rejected,2
-2026-10-09,Name a type of camera (not brands),rare,traffic camera,60,7,2026-10-09 7,traffic camea,traffic camera,corrected,1
-2026-10-09,Name a type of camera (not brands),deep cut,message register camera,85,7,2026-10-09 7,msssage register amera,message register camera,corrected,1.5656854249492382
-2026-10-09,Name a type of camera (not brands),deep cut,carte de visite camera,85,7,2026-10-09 7,carte de visite camrea,carte de visite camera,corrected,0.5
-2026-10-09,Name a type of camera (not brands),deep cut,drum camera,85,7,2026-10-09 7,drum cameriw,drum camera,corrected,1.5656854249492382
-2026-10-09,Name a type of camera (not brands),deep cut,magazine camera,85,7,2026-10-09 7,magaztine camea,NA,rejected,2
-2026-10-10,Name a musical instrument,deep cut,kong mong,85,1,2026-10-10 1,kon momg,kong mong,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,viola da terceira,85,1,2026-10-10 1,vola da tercwira,viola da terceira,corrected,1.4
-2026-10-10,Name a musical instrument,rare,flamenco guitar,60,1,2026-10-10 1,flamejco guita6r,flamenco guitar,corrected,1.5656854249492382
-2026-10-10,Name a musical instrument,deep cut,guitarron chileno,85,1,2026-10-10 1,guitraron fchileno,guitarron chileno,corrected,1.5
-2026-10-10,Name a musical instrument,deep cut,klong that,85,1,2026-10-10 1,kloxng tat,NA,rejected,2
-2026-10-10,Name a musical instrument,deep cut,alto flute,85,1,2026-10-10 1,latk flute,alto flute,corrected,1.0656854249492382
-2026-10-10,Name a musical instrument,deep cut,kyey se,85,1,2026-10-10 1,keyy se,kyey se,corrected,0.5
-2026-10-10,Name a musical instrument,deep cut,shilla shilla,85,1,2026-10-10 1,shulla shilla,shilla shilla,corrected,0.4
-2026-10-10,Name a musical instrument,deep cut,baritone guitar,85,1,2026-10-10 1,barinte guitar,NA,rejected,2.4000000000000004
-2026-10-10,Name a musical instrument,deep cut,he drum,85,1,2026-10-10 1,he dr3un,NA,rejected,1.4
-2026-10-10,Name a musical instrument,deep cut,fingerboard synthesizer,85,1,2026-10-10 1,finyerboard sytnhesizer,fingerboard synthesizer,corrected,1.0656854249492382
-2026-10-10,Name a musical instrument,deep cut,dub siren,85,1,2026-10-10 1,dub sirnr,NA,rejected,2
-2026-10-10,Name a musical instrument,deep cut,tangent piano,85,1,2026-10-10 1,ta4ngent pkano,tangent piano,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,akhila raga mela veena,85,1,2026-10-10 1,wkhlia raga mela veena,akhila raga mela veena,corrected,1.0656854249492382
-2026-10-10,Name a musical instrument,deep cut,vihuela de arco,85,1,2026-10-10 1,vihula de arcp,vihuela de arco,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,sopranino trombone,85,1,2026-10-10 1,sopranino trombdond,sopranino trombone,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,prato e faca,85,1,2026-10-10 1,prtao e facq,prato e faca,corrected,0.9
-2026-10-10,Name a musical instrument,deep cut,fyell brezi,85,1,2026-10-10 1,fyyell br ezi,NA,rejected,2
-2026-10-10,Name a musical instrument,deep cut,krap phuang,85,1,2026-10-10 1,kfrap phuanf,krap phuang,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,optophonic piano,85,1,2026-10-10 1,optophon9c piago,optophonic piano,corrected,1.1313708498984762
-2026-10-10,Name a musical instrument,deep cut,spike fiddle,85,1,2026-10-10 1,spike fieddel,spike fiddle,corrected,1.5
-2026-10-10,Name a musical instrument,deep cut,groan tube,85,1,2026-10-10 1,goran t8be,groan tube,corrected,1.0656854249492382
-2026-10-10,Name a musical instrument,rare,player piano,60,1,2026-10-10 1,player piabi,player piano,corrected,0.8
-2026-10-10,Name a musical instrument,deep cut,blaster beam,85,1,2026-10-10 1,blaster obaem,blaster beam,corrected,1.5
-2026-10-10,Name a musical instrument,deep cut,nares jux,85,1,2026-10-10 1,garse jux,nares jux,corrected,1.0656854249492382
-2026-10-10,Name a musical instrument,deep cut,musical clock,85,1,2026-10-10 1,muxical cloc4k,musical clock,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,flatt trumpet,85,1,2026-10-10 1,flagt 3trumpet,flatt trumpet,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,tro ou chamhieng,85,1,2026-10-10 1,tro ou cahmhleng,tro ou chamhieng,corrected,1.0656854249492382
-2026-10-10,Name a musical instrument,deep cut,slide ocarina,85,1,2026-10-10 1,silde ocarinoa,slide ocarina,corrected,1.5
-2026-10-10,Name a musical instrument,deep cut,khar mohre,85,1,2026-10-10 1,khar omhrr,khar mohre,corrected,0.9
-2026-10-10,Name a musical instrument,deep cut,piccolo clarinet,85,1,2026-10-10 1,cpicolo clarinet,NA,rejected,2
-2026-10-10,Name a musical instrument,deep cut,scramia betu,85,1,2026-10-10 1,scraika betu,scramia betu,corrected,1.294427190999916
-2026-10-10,Name a musical instrument,rare,pedal steel guitar,60,1,2026-10-10 1,pedal tefl guitar,pedal steel guitar,corrected,1.5656854249492382
-2026-10-10,Name a musical instrument,deep cut,banjo dulcimer,85,1,2026-10-10 1,banjl dulcfimer,banjo dulcimer,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,arpa grande,85,1,2026-10-10 1,rapa gran0de,arpa grande,corrected,1.5
-2026-10-10,Name a musical instrument,deep cut,gong suwukan,85,1,2026-10-10 1,fon suwukan,gong suwukan,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,guitar synthesizer,85,1,2026-10-10 1,guitar syntheszed,guitar synthesizer,corrected,1.5656854249492382
-2026-10-10,Name a musical instrument,deep cut,natural trumpet,85,1,2026-10-10 1,ntrual trumpet,natural trumpet,corrected,1.5
-2026-10-10,Name a musical instrument,deep cut,marching machine,85,1,2026-10-10 1,marching mchien,marching machine,corrected,1.5
-2026-10-10,Name a musical instrument,deep cut,patayani thappu,85,1,2026-10-10 1,pat ayani yhappu,patayani thappu,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,bell plate,85,1,2026-10-10 1,bell plea,NA,rejected,2.694427190999916
-2026-10-10,Name a musical instrument,deep cut,roman tuba,85,1,2026-10-10 1,romaj tbua,roman tuba,corrected,1.0656854249492382
-2026-10-10,Name a musical instrument,deep cut,bass mandora,85,1,2026-10-10 1,bass mtandoa,NA,rejected,2
-2026-10-10,Name a musical instrument,rare,crash cymbal,60,1,2026-10-10 1,carsh cymgal,crash cymbal,corrected,0.9
-2026-10-10,Name a musical instrument,schooler,grand piano,30,1,2026-10-10 1,lgrad piano,NA,rejected,2
-2026-10-10,Name a musical instrument,deep cut,stoessel lute,85,1,2026-10-10 1,styoessel lte,NA,rejected,2
-2026-10-10,Name a musical instrument,deep cut,valide trombone,85,1,2026-10-10 1,vlaide tromboen,valide trombone,corrected,1
-2026-10-10,Name a musical instrument,rare,singing bowl,60,1,2026-10-10 1,singign howl,singing bowl,corrected,1.0656854249492382
-2026-10-10,Name a musical instrument,deep cut,alexander violin,85,1,2026-10-10 1,alemxander villin,alexander violin,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,tumba francesa drums,85,1,2026-10-10 1,tumfa francesa dums,tumba francesa drums,corrected,1.5656854249492382
-2026-10-10,Name a musical instrument,rare,archtop guitar,60,1,2026-10-10 1,archop gukitar,NA,rejected,2
-2026-10-10,Name a musical instrument,deep cut,boatswains call,85,1,2026-10-10 1,boatseins call,boatswains call,corrected,1.4
-2026-10-10,Name a musical instrument,deep cut,picco pipe,85,1,2026-10-10 1,pco pipe,NA,rejected,2
-2026-10-10,Name a musical instrument,deep cut,oboe damore,85,1,2026-10-10 1,booe damors,oboe damore,corrected,1.0656854249492382
-2026-10-10,Name a musical instrument,deep cut,sakara drum,85,1,2026-10-10 1,sakra durm,sakara drum,corrected,1.5
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,white coconut sambol,85,5,2026-10-16 5,wihte coonut sambol,white coconut sambol,corrected,1.5
-2026-10-16,"Name a white sauce, dip, or condiment",rare,white queso,60,5,2026-10-16 5,whire ueso,white queso,corrected,1.4
-2026-10-16,"Name a white sauce, dip, or condiment",rare,white pepper,60,5,2026-10-16 5,whi te peppee,white pepper,corrected,1.4
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,asiago cream sauce,85,5,2026-10-16 5,asiago crem osauce,asiago cream sauce,corrected,2
-2026-10-16,"Name a white sauce, dip, or condiment",rare,miracle whip,60,5,2026-10-16 5,kmiracle wip,NA,rejected,2
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,ash gourd raita,85,5,2026-10-16 5,ash goudr aita,ash gourd raita,corrected,1.5
-2026-10-16,"Name a white sauce, dip, or condiment",rare,cacio e pepe sauce,60,5,2026-10-16 5,cacio e pee sauce,cacio e pepe sauce,corrected,1
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,funfetti dip,85,5,2026-10-16 5,fun5feti dip,NA,rejected,2
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,lemon dill dressing,85,5,2026-10-16 5,lemn djll dressing,lemon dill dressing,corrected,1.5656854249492382
-2026-10-16,"Name a white sauce, dip, or condiment",rare,cream sauce,60,5,2026-10-16 5,cream saucse,cream sauce,corrected,1
-2026-10-16,"Name a white sauce, dip, or condiment",rare,white bean dip,60,5,2026-10-16 5,whiet eban dip,white bean dip,corrected,1
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,mustard cream sauce,85,5,2026-10-16 5,hstard cream sauce,mustard cream sauce,corrected,1.5656854249492382
-2026-10-16,"Name a white sauce, dip, or condiment",rare,cucumber raita,60,5,2026-10-16 5,cucumkber raitta,NA,rejected,2
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,white oyster sauce,85,5,2026-10-16 5,white owtyster sauce,white oyster sauce,corrected,2
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,white butter,85,5,2026-10-16 5,whute butter,white butter,corrected,0.4
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,cashew dressing,85,5,2026-10-16 5,cashew resing,NA,rejected,2
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,champagne sauce,85,5,2026-10-16 5,chmpage sauce,NA,rejected,2
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,creme vinaigrette,85,5,2026-10-16 5,creem vinairgette,creme vinaigrette,corrected,1
-2026-10-16,"Name a white sauce, dip, or condiment",deep cut,albert sauce,85,5,2026-10-16 5,albert asce,albert sauce,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,enzo mf,85,7,2026-10-18 7,nzo mf,enzo mf,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,dhanda nyoliwala,60,7,2026-10-18 7,dhda nyoliwala,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,eladio carrion,60,7,2026-10-18 7,elaodo carrion,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,tommy boysen,85,7,2026-10-18 7,tommy obyaen,tommy boysen,corrected,0.9
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,miami yacine,85,7,2026-10-18 7,miami aycie,miami yacine,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,the lacs,85,7,2026-10-18 7,the lacwbs,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,yella beezy,85,7,2026-10-18 7,yella b3zy,yella beezy,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,jaah slt,85,7,2026-10-18 7,jaab slt,jaah slt,corrected,0.5656854249492381
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,nicky jam,60,7,2026-10-18 7,ncyk jam,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,faccao central,85,7,2026-10-18 7,fwccao centrzl,faccao central,corrected,0.9656854249492381
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,jazzy bazz,85,7,2026-10-18 7,jwazzy baaz,jazzy bazz,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,henrique mendonca,85,7,2026-10-18 7,henrque menodnca,henrique mendonca,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,bay swag,85,7,2026-10-18 7,bay lsawg,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,death grips,60,7,2026-10-18 7,deth agrips,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,doodie lo,85,7,2026-10-18 7,didodie lo,doodie lo,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,neo pistea,85,7,2026-10-18 7,neo piistae,neo pistea,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,andre nine,85,7,2026-10-18 7,ndre nin,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,cacife clandestino,85,7,2026-10-18 7,acie clandestino,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,duke deuce,85,7,2026-10-18 7,duk dekce,NA,rejected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,young dolph,60,7,2026-10-18 7,yougn dolp,young dolph,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,lay bankz,85,7,2026-10-18 7,lay tbakz,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,casseurs flowters,85,7,2026-10-18 7,casseurrs flotwers,casseurs flowters,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,ybn nahmir,85,7,2026-10-18 7,ybn nahir,ybn nahmir,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,arpit bala,85,7,2026-10-18 7,arpti vala,arpit bala,corrected,0.9
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,baby kia,85,7,2026-10-18 7,bab kia,baby kia,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mike kosa,85,7,2026-10-18 7,mike kxoa,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,warlord colossus,85,7,2026-10-18 7,warlord co lossus,warlord colossus,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,schooler,doja cat,30,7,2026-10-18 7,dja cat,doja cat,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,kojo funds,85,7,2026-10-18 7,koj fun ds,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,egor kreed,85,7,2026-10-18 7,ego rkeed,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mad clown,85,7,2026-10-18 7,mad ciow,NA,rejected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,do not resurrect,85,7,2026-10-18 7,do not resurerect,do not resurrect,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,bl ckbox,85,7,2026-10-18 7,bl ckbxco,NA,rejected,2.6
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,silar kilos de estilo,85,7,2026-10-18 7,silae kilos de esgilo,silar kilos de estilo,corrected,0.8
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,manas ru fino,85,7,2026-10-18 7,manas ru ion,manas ru fino,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,koba lad,85,7,2026-10-18 7,koga lad,koba lad,corrected,0.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,don omar,60,7,2026-10-18 7,don moaer,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,caleb gordon,85,7,2026-10-18 7,8caleb rordon,caleb gordon,corrected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,moneybagg yo,60,7,2026-10-18 7,moneybhg yo,moneybagg yo,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,lucho ssj,85,7,2026-10-18 7,luvoh ssj,lucho ssj,corrected,0.9
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,c gambino,85,7,2026-10-18 7,c gammbion,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,miyagi andy panda,85,7,2026-10-18 7,miyaugi andy landa,miyagi andy panda,corrected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,roshan jamrock,85,7,2026-10-18 7,roshan juamr0ck,roshan jamrock,corrected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,lil scoom89,85,7,2026-10-18 7,lil ssoom98,lil scoom89,corrected,1.0656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,schooler,tyler the creator,30,7,2026-10-18 7,tler the rceator,tyler the creator,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,ariel donato,85,7,2026-10-18 7,ark4el donato,ariel donato,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mv bill,85,7,2026-10-18 7,mv bll,mv bill,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mike sherm,85,7,2026-10-18 7,mlke shrm,NA,rejected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,flo milli,60,7,2026-10-18 7,flo smlli,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,blanco brown,85,7,2026-10-18 7,banco brow,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,real boss,85,7,2026-10-18 7,real obhss,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,shooter kahlon,85,7,2026-10-18 7,shooter ahlln,shooter kahlon,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,marvel boy,85,7,2026-10-18 7,amevel boy,marvel boy,corrected,0.9
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,paco amoroso,85,7,2026-10-18 7,paco am9rlso,paco amoroso,corrected,0.8
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,ecko show,85,7,2026-10-18 7,ecko wow,ecko show,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mala rodriguez,85,7,2026-10-18 7,hal5a rodriguez,mala rodriguez,corrected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,gemelli diversi,85,7,2026-10-18 7,gemeloi iversi,gemelli diversi,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,superstar pride,85,7,2026-10-18 7,superstar rid,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,vinnie paz,85,7,2026-10-18 7,vinnuir paz,vinnie paz,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,remy ma,60,7,2026-10-18 7,re my ma,remy ma,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,diomedes chinaski,85,7,2026-10-18 7,duomedes cihnaski,diomedes chinaski,corrected,0.9
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,nappy roots,85,7,2026-10-18 7,napoy rotos,nappy roots,corrected,0.9
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,your favorite martian,60,7,2026-10-18 7,your favroirte martian,your favorite martian,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,jack jack,85,7,2026-10-18 7,ajck jac,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,jim legxacy,85,7,2026-10-18 7,jim lebxbacy,jim legxacy,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,yung filly,85,7,2026-10-18 7,eyung filyl,yung filly,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,pooh shiesty,60,7,2026-10-18 7,pooh shlecty,pooh shiesty,corrected,1.1313708498984762
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,ty dolla ign,60,7,2026-10-18 7,ty wlla ign,ty dolla ign,corrected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,sarah guedes,85,7,2026-10-18 7,saerah ugedes,sarah guedes,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,pressure 9x19,85,7,2026-10-18 7,pressur 91x9,pressure 9x19,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,de la ghetto,60,7,2026-10-18 7,de la hett,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,key glock,60,7,2026-10-18 7,key zglokc,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,gruby mielzky,85,7,2026-10-18 7,gruby memlzky,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,del the funky homosapien,60,7,2026-10-18 7,del the funoy homoswpien,del the funky homosapien,corrected,1.1313708498984762
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,hanzel la h,85,7,2026-10-18 7,hznel la h,hanzel la h,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,rob vicious,85,7,2026-10-18 7,rob viciuo s,rob vicious,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,thug life,85,7,2026-10-18 7,htug ljife,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,dani m,85,7,2026-10-18 7,dqnk m,dani m,corrected,0.8
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,yfn lucci,85,7,2026-10-18 7,yfn ouccbi,yfn lucci,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,nipsey hussle,60,7,2026-10-18 7,nmipsey uhssle,nipsey hussle,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,black sherif,85,7,2026-10-18 7,blck herif,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,benji bendi,85,7,2026-10-18 7,beni benid,benji bendi,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,vico c,60,7,2026-10-18 7,bioc c,vico c,corrected,0.9
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,franco the sir,85,7,2026-10-18 7,9franco the sir,franco the sir,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,ashe 22,85,7,2026-10-18 7,msahe 22,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mark curry,85,7,2026-10-18 7,mark urr,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,kid yugi,85,7,2026-10-18 7,kid jugi,kid yugi,corrected,0.5656854249492381
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,young scooter,85,7,2026-10-18 7,youyn scooter,young scooter,corrected,1.365685424949238
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,deep jandu,85,7,2026-10-18 7,deep ijandj,deep jandu,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,celo abdi,85,7,2026-10-18 7,celo ardi,celo abdi,corrected,0.894427190999916
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,shock g,60,7,2026-10-18 7,hsocl g,shock g,corrected,0.9
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,lele blade,85,7,2026-10-18 7,llee blae,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,tinie tempah,60,7,2026-10-18 7,tinie tmjpah,tinie tempah,corrected,1.6
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,shotgun willy,85,7,2026-10-18 7,shontgun iwlly,shotgun willy,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,big baby tape,85,7,2026-10-18 7,big bayb tap,big baby tape,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,ytb fatt,85,7,2026-10-18 7,ytb famtt,ytb fatt,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,kuqe 2115,85,7,2026-10-18 7,ouqe 21q5,kuqe 2115,corrected,0.9656854249492381
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,killer mike,60,7,2026-10-18 7,kidlelr mike,killer mike,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,young ellens,85,7,2026-10-18 7,youn9g llens,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,cash flow,85,7,2026-10-18 7,csah rlow,cash flow,corrected,0.9
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,el bobe,85,7,2026-10-18 7,el bzoeb,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,bravo the bagchaser,85,7,2026-10-18 7,brzvo the bgachaser,bravo the bagchaser,corrected,0.9
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,didine canon 16,85,7,2026-10-18 7,didine ckan1on 16,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,carrion godble,85,7,2026-10-18 7,ca3ron godble,carrion godble,corrected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,marlon craft,85,7,2026-10-18 7,maroon craft,marlon craft,corrected,0.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,gabbar sangrur,85,7,2026-10-18 7,gabbar sanghr,gabbar sangrur,corrected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,witt lowry,85,7,2026-10-18 7,witt powyr,witt lowry,corrected,1.0656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,gloc 9,60,7,2026-10-18 7,g olc 9,NA,rejected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,plankton,snoop dogg,10,7,2026-10-18 7,snoop do6gag,NA,rejected,2
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,danny brown,60,7,2026-10-18 7,danbny br8wn,danny brown,corrected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,t shyne,85,7,2026-10-18 7,t snhye,NA,rejected,1.6
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,young weapon,85,7,2026-10-18 7,oung weqpon,young weapon,corrected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,kent jones,85,7,2026-10-18 7,ment j2ones,NA,rejected,1.5656854249492382
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,saint levant,85,7,2026-10-18 7,saint le avnt,saint levant,corrected,1.5
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,phap kieu,85,7,2026-10-18 7,0yap kieu,phap kieu,corrected,0.8
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,rels b,60,7,2026-10-18 7,rls b,rels b,corrected,1
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,gio pika,85,7,2026-10-18 7,gio oia,NA,rejected,1.4
-2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,cheu b,85,7,2026-10-18 7,cge b,NA,rejected,NA
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,freeze dried strawberries,85,2,2026-10-25 2,freeze dmried strawberreis,freeze dried strawberries,corrected,1.5
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",schooler,jamon iberico,30,2,2026-10-25 2,jiamon ib erico,NA,rejected,2
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,dill pollen,85,2,2026-10-25 2,dlil pollen,dill pollen,corrected,0.5
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,pecorino toscano stagionato,85,2,2026-10-25 2,pecoino toscarno stagionato,pecorino toscano stagionato,corrected,2
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,7 pot pepper,85,2,2026-10-25 2,7 pot pepprr,7 pot pepper,corrected,0.4
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,royal jelly,85,2,2026-10-25 2,rihyal jelly,royal jelly,corrected,1.4
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,miracle fruit,85,2,2026-10-25 2,miralce frukt,miracle fruit,corrected,0.9
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,single origin chocolate,85,2,2026-10-25 2,single origin choclaet,single origin chocolate,corrected,1.5
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,shime saba,85,2,2026-10-25 2,shme sabz,shime saba,corrected,1.4
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,smoked sable,85,2,2026-10-25 2,hsoked sable,NA,rejected,2
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,pure stevia extract powder,85,2,2026-10-25 2,pur stevi extract powder,pure stevia extract powder,corrected,2
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,dried chicken of the woods,85,2,2026-10-25 2,dried chicken of the wood,dried chicken of the woods,corrected,1
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,smoked eel,85,2,2026-10-25 2,smkoed eel,smoked eel,corrected,0.5
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,ossau iraty,85,2,2026-10-25 2,fossau uraty,ossau iraty,corrected,1.4
-2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",plankton,lobster meat,10,2,2026-10-25 2,lobster mrta,lobster meat,corrected,0.9
+date,prompt_txt,tier,answer,points,prompt_num,prompt_id,nlpaug_typo,matched_answer,confidence,distance,second_best_distance,num_valid
+2026-07-17,Name a dog breed,rare,irish setter,60,7,2026-07-17 7,irish sef4ter,NA,rejected,1.5656854249492382,NA,0
+2026-07-17,Name a dog breed,rare,australian cattle dog,60,7,2026-07-17 7,australian catte dog,australian cattle dog,corrected,1,NA,1
+2026-07-28,Name a classic French dish,rare,blanquette de veau,60,7,2026-07-28 7,blanque4te de vau,blanquette de veau,corrected,1.5656854249492382,NA,1
+2026-08-10,Name a talk show host,schooler,stephen colbert,30,4,2026-08-10 4,stephen colfret,stephen colbert,corrected,1.0656854249492382,NA,1
+2026-08-10,Name a talk show host,rare,wendy williams,60,4,2026-08-10 4,wndy wliliams,wendy williams,corrected,1.5,NA,1
+2026-08-12,Name a religion with more than one million followers,deep cut,pure land buddhism,85,6,2026-08-12 6,pure land obuddhims,NA,rejected,1.5,NA,0
+2026-08-17,Name a rock or mineral,rare,rose quartz,60,5,2026-08-17 5,rsoe uartz,rose quartz,corrected,1.5,NA,1
+2026-08-27,Name a computer operating system,deep cut,cisco ios,85,5,2026-08-27 5,ci sco ios,cisco ios,corrected,1,NA,1
+2026-08-27,Name a computer operating system,deep cut,artix linux,85,5,2026-08-27 5,artux liunx,artix linux,corrected,0.9,3.160112615949154,1
+2026-08-27,Name a computer operating system,deep cut,elementary os,85,5,2026-08-27 5,elemetrary os,elementary os,corrected,1.294427190999916,NA,1
+2026-08-27,Name a computer operating system,deep cut,windows nt,85,5,2026-08-27 5,windoz nt,NA,rejected,1.5656854249492382,2.6970562748477143,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,gayle king,85,5,2026-09-03 5,gyke king,NA,rejected,1.4,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,ron rosano,85,5,2026-09-03 5,ron rosanoh,ron rosano,corrected,1,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,stephen robinson,85,5,2026-09-03 5,stepjen robijson,stephen robinson,corrected,0.9656854249492381,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,gregory olsen,85,5,2026-09-03 5,gregorg olsne,gregory olsen,corrected,1.0656854249492382,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,yury romanenko,85,5,2026-09-03 5,ylury romanenk,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,raja chari,85,5,2026-09-03 5,raa cari,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,thomas akers,85,5,2026-09-03 5,thomams bakers,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,jake garn,85,5,2026-09-03 5,juake agrn,NA,rejected,1.5,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,abdul ahad mohmand,85,5,2026-09-03 5,abdul ahd mohand,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,alexander grebenkin,85,5,2026-09-03 5,alexnade8r grebenkin,NA,rejected,1.5,NA,0
+2026-09-03,Name an astronaut or cosmonaut,rare,anousheh ansari,60,5,2026-09-03 5,anousheh ahsai,NA,rejected,1.4,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,lu xiangxiao,85,5,2026-09-03 5,lu xi8jangxiao,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,beth moses,85,5,2026-09-03 5,bdth mose,beth moses,corrected,1.4,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,luke mays,85,5,2026-09-03 5,hluk4 mays,NA,rejected,1.5656854249492382,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,sigmund jahn,85,5,2026-09-03 5,sigmund nzhn,sigmund jahn,corrected,0.9656854249492381,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,william g gregory,85,5,2026-09-03 5,willia g greigory,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,vladimir vasyutin,85,5,2026-09-03 5,vladiir avsyutin,vladimir vasyutin,corrected,1.5,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,valeri voloshin,85,5,2026-09-03 5,valeei voloshirn,valeri voloshin,corrected,1.4,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,ken bowersox,85,5,2026-09-03 5,ken bowegso4x,NA,rejected,1.5656854249492382,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,nicola winter,85,5,2026-09-03 5,nickla w3inter,nicola winter,corrected,1.5656854249492382,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,sergei gaidukov,85,5,2026-09-03 5,sersgei gaidunkov,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,sultan bin salman al saud,85,5,2026-09-03 5,sultan bin salfman al sxaud,sultan bin salman al saud,corrected,2,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,amanda nguyen,85,5,2026-09-03 5,maanda nguyien,amanda nguyen,corrected,1.5,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,sergei moshchenko,85,5,2026-09-03 5,sergiei mohschenko,sergei moshchenko,corrected,1.5,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,sergei revin,85,5,2026-09-03 5,ertei revin,NA,rejected,1.4,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,andrei babkin,85,5,2026-09-03 5,andrei babk8hn,NA,rejected,1.4,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,lai ka ying,85,5,2026-09-03 5,lai ka ing,lai ka ying,corrected,1,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,gennadi manakov,85,5,2026-09-03 5,gennadi m anajov,gennadi manakov,corrected,1.4,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,douglas h wheelock,85,5,2026-09-03 5,doutlas h wheelck,douglas h wheelock,corrected,1.4,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,yevgeni khludeyev,85,5,2026-09-03 5,yegeni khludeyev,yevgeni khludeyev,corrected,1,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,dirk frimout,85,5,2026-09-03 5,irk frimout,dirk frimout,corrected,1,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,valery makrushin,85,5,2026-09-03 5,vaery hmakrushin,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,charles simonyi,85,5,2026-09-03 5,chrles simongyi,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,hans koenigsmann,85,5,2026-09-03 5,hams keonigsmann,hans koenigsmann,corrected,0.9,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,meganne christian,85,5,2026-09-03 5,megnne hcristian,meganne christian,corrected,1.5,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,anna menon,85,5,2026-09-03 5,ann menon,anna menon,corrected,1,2.1313708498984765,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,adam fuhrmann,85,5,2026-09-03 5,avam fuhrmann,adam fuhrmann,corrected,0.5656854249492381,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,jean pierre haignere,85,5,2026-09-03 5,jen picerre haignere,jean pierre haignere,corrected,2,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,anatoly levchenko,85,5,2026-09-03 5,anatoly iervchenko,NA,rejected,1.5656854249492382,6.6,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,ronald j garan jr,85,5,2026-09-03 5,ronald j ga xran jr,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,valery rozhdestvensky,85,5,2026-09-03 5,valer rozhdesvtensky,valery rozhdestvensky,corrected,1.5,NA,1
+2026-09-03,Name an astronaut or cosmonaut,rare,william anders,60,5,2026-09-03 5,wliliam andrs,william anders,corrected,1.5,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,owolabi salis,85,5,2026-09-03 5,owloab salis,NA,rejected,1.5,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,magomed tolboev,85,5,2026-09-03 5,magomed otlbeov,magomed tolboev,corrected,1,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,sergei vozovikov,85,5,2026-09-03 5,sege vozovikov,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,rare,story musgrave,60,5,2026-09-03 5,st5ory msugrave,story musgrave,corrected,1.5,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,yury malyshev,85,5,2026-09-03 5,yury nalysev,NA,rejected,1.4,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,l blaine hammond,85,5,2026-09-03 5,l bla ine hammornd,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,matthew dominick,85,5,2026-09-03 5,mathhew domkinick,matthew dominick,corrected,1.5656854249492382,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,timothy nash,85,5,2026-09-03 5,itmohy nash,NA,rejected,1.5,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,oleg kononenko,85,5,2026-09-03 5,oaleg oknonenko,oleg kononenko,corrected,1.5,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,keisha schahaff,85,5,2026-09-03 5,keisha scxahhaff,NA,rejected,1.5,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,sergei zalyotin,85,5,2026-09-03 5,sergei 8zalyoin,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,brian oleary,85,5,2026-09-03 5,vbrian olezry,brian oleary,corrected,1.4,NA,1
+2026-09-03,Name an astronaut or cosmonaut,rare,shubhanshu shukla,60,5,2026-09-03 5,shubkhanshu hsukla,shubhanshu shukla,corrected,1.5,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,jugderdemidiin gurragchaa,85,5,2026-09-03 5,jugderdemidiin egurragchaa,jugderdemidiin gurragchaa,corrected,1,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,nikolay rukavishnikov,85,5,2026-09-03 5,rncikolay rukavishnikov,NA,rejected,2,NA,0
+2026-09-03,Name an astronaut or cosmonaut,deep cut,john herrington,85,5,2026-09-03 5,ojnh herrington,john herrington,corrected,1,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,tracy caldwell dyson,85,5,2026-09-03 5,tracy cafldwell dysln,tracy caldwell dyson,corrected,1.4,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,joshua kutryk,85,5,2026-09-03 5,jomua kutryk,NA,rejected,1.5656854249492382,NA,0
+2026-09-03,Name an astronaut or cosmonaut,rare,hayley arceneaux,60,5,2026-09-03 5,hwyly arceneaux,NA,rejected,1.5656854249492382,NA,0
+2026-09-04,Name a country that celebrates an independence day,deep cut,antigua and barbuda,85,5,2026-09-04 5,antigua and b6arbuad,NA,rejected,1.5,NA,0
+2026-09-04,Name a country that celebrates an independence day,deep cut,central african republic,85,5,2026-09-04 5,central african republcl,NA,rejected,2,NA,0
+2026-09-04,Name a country that celebrates an independence day,deep cut,ivory coast,85,5,2026-09-04 5,ivorby cast,NA,rejected,2,NA,0
+2026-09-07,Name a dead language,deep cut,old spanish,85,3,2026-09-07 3,old osrpanish,NA,rejected,2,NA,0
+2026-09-07,Name a dead language,deep cut,kainuu sami,85,3,2026-09-07 3,kainu saim,kainuu sami,corrected,1.5,NA,1
+2026-09-07,Name a dead language,deep cut,old punjabi,85,3,2026-09-07 3,old punjanj,old punjabi,corrected,0.9656854249492381,NA,1
+2026-09-07,Name a dead language,deep cut,arran gaelic,85,3,2026-09-07 3,arran ageljc,arran gaelic,corrected,1.0656854249492382,NA,1
+2026-09-07,Name a dead language,deep cut,old marathi,85,3,2026-09-07 3,old amrath,NA,rejected,1.5,NA,0
+2026-09-07,Name a dead language,deep cut,judeo urdu,85,3,2026-09-07 3,jdueo urdk,judeo urdu,corrected,1.0656854249492382,NA,1
+2026-09-07,Name a dead language,deep cut,middle bengali,85,3,2026-09-07 3,mivxdle bengali,NA,rejected,1.5656854249492382,NA,0
+2026-09-07,Name a dead language,deep cut,early modern persian,85,3,2026-09-07 3,erly modern persian,early modern persian,corrected,1,4.294427190999916,1
+2026-09-07,Name a dead language,deep cut,old vietnamese,85,3,2026-09-07 3,old vietjamsee,old vietnamese,corrected,1.0656854249492382,NA,1
+2026-09-07,Name a dead language,deep cut,old hungarian,85,3,2026-09-07 3,old hun7arian,old hungarian,corrected,1.1313708498984762,5.35453980694907,1
+2026-09-07,Name a dead language,deep cut,bering aleut,85,3,2026-09-07 3,berong alekt,bering aleut,corrected,0.9656854249492381,NA,1
+2026-09-07,Name a dead language,deep cut,kamas turk,85,3,2026-09-07 3,kams urk,NA,rejected,2,2.5656854249492382,0
+2026-09-07,Name a dead language,deep cut,old dutch,85,3,2026-09-07 3,old autch,old dutch,corrected,0.8,3.2,1
+2026-09-07,Name a dead language,deep cut,army slavic,85,3,2026-09-07 3,aym slavic,NA,rejected,1.5,NA,0
+2026-09-07,Name a dead language,deep cut,bororo of cabacal,85,3,2026-09-07 3,boror of cabacl,NA,rejected,2,NA,0
+2026-09-07,Name a dead language,deep cut,old catio,85,3,2026-09-07 3,old acito,old catio,corrected,1,NA,1
+2026-09-07,Name a dead language,deep cut,guaru dialect of yucuna,85,3,2026-09-07 3,guaru dialect of ycuna,guaru dialect of yucuna,corrected,1,NA,1
+2026-09-07,Name a dead language,deep cut,columbia moses,85,3,2026-09-07 3,coulmbia mosens,columbia moses,corrected,1.5,NA,1
+2026-09-07,Name a dead language,deep cut,judeo provencal,85,3,2026-09-07 3,judeo rovecal,NA,rejected,2,NA,0
+2026-09-07,Name a dead language,deep cut,tocantins apiaka,85,3,2026-09-07 3,toocantins apizka,tocantins apiaka,corrected,1.4,NA,1
+2026-09-07,Name a dead language,deep cut,island carib,85,3,2026-09-07 3,isalnd carbi,island carib,corrected,1,NA,1
+2026-09-07,Name a dead language,deep cut,old prussian,85,3,2026-09-07 3,old russin,NA,rejected,2,NA,0
+2026-09-07,Name a dead language,deep cut,chinese pidgin english,85,3,2026-09-07 3,chinese pidgi8n englisn,chinese pidgin english,corrected,1.4,NA,1
+2026-09-07,Name a dead language,deep cut,canaano akkadian,85,3,2026-09-07 3,canaano aukadia,NA,rejected,1.5656854249492382,NA,0
+2026-09-07,Name a dead language,deep cut,turku arabic,85,3,2026-09-07 3,tuku arabci,turku arabic,corrected,1.5,NA,1
+2026-09-07,Name a dead language,deep cut,old cayman sign language,85,3,2026-09-07 3,old cqymaan sign language,NA,rejected,1.4,NA,0
+2026-09-07,Name a dead language,deep cut,classical newar,85,3,2026-09-07 3,calssical nrwar,classical newar,corrected,0.9,NA,1
+2026-09-07,Name a dead language,deep cut,classical kannada,85,3,2026-09-07 3,clzs1sical kannada,classical kannada,corrected,1.4,NA,1
+2026-09-07,Name a dead language,deep cut,berbice creole dutch,85,3,2026-09-07 3,berbice freole dutoch,berbice creole dutch,corrected,1.5656854249492382,NA,1
+2026-09-07,Name a dead language,deep cut,pre samnite,85,3,2026-09-07 3,pre saminet,pre samnite,corrected,1,NA,1
+2026-09-07,Name a dead language,deep cut,old polish,85,3,2026-09-07 3,old polis,old polish,corrected,1,NA,1
+2026-09-07,Name a dead language,deep cut,papora hoanya,85,3,2026-09-07 3,pa9kra hoanya,papora hoanya,corrected,1.1313708498984762,NA,1
+2026-09-07,Name a dead language,deep cut,bjarmian finnic,85,3,2026-09-07 3,bjarmian tinnic,bjarmian finnic,corrected,0.5656854249492381,NA,1
+2026-09-13,Name an animal that can top 40 mph (65 km/h),rare,red tailed hawk,60,2,2026-09-13 2,red tailed mhaqk,NA,rejected,1.4,NA,0
+2026-09-13,Name an animal that can top 40 mph (65 km/h),deep cut,grey headed albatross,85,2,2026-09-13 2,grye headed alvbatross,grey headed albatross,corrected,1.5,NA,1
+2026-09-13,Name an animal that can top 40 mph (65 km/h),rare,thomsons gazelle,60,2,2026-09-13 2,thosos gazelle,NA,rejected,2,NA,0
+2026-09-13,Name an animal that can top 40 mph (65 km/h),deep cut,grants gazelle,85,2,2026-09-13 2,grantls gazlle,NA,rejected,2,NA,0
+2026-09-20,Name a type of door,deep cut,dishwasher door,85,1,2026-09-20 1,dshwasher eoor,dishwasher door,corrected,1.4,NA,1
+2026-09-20,Name a type of door,krillion,jib door,100,1,2026-09-20 1,jib dfooe,NA,rejected,1.4,NA,0
+2026-09-20,Name a type of door,deep cut,sash door,85,1,2026-09-20 1,sah door,sash door,corrected,1,1.1313708498984762,2
+2026-09-20,Name a type of door,rare,blast door,60,1,2026-09-20 1,blast doo,blast door,corrected,1,2.664911064067352,1
+2026-09-20,Name a type of door,deep cut,bi parting door,85,1,2026-09-20 1,bi parting soor,bi parting door,corrected,0.4,NA,1
+2026-09-20,Name a type of door,deep cut,cold room door,85,1,2026-09-20 1,coid orom door,cold room door,corrected,1.0656854249492382,NA,1
+2026-09-20,Name a type of door,deep cut,stave core door,85,1,2026-09-20 1,stave core ydor,NA,rejected,2,NA,0
+2026-09-20,Name a type of door,deep cut,radiation shielded door,85,1,2026-09-20 1,radiaiton shielded odor,radiation shielded door,corrected,1,NA,1
+2026-09-20,Name a type of door,schooler,bedroom door,30,1,2026-09-20 1,bedr0om oor,bedroom door,corrected,1.5656854249492382,NA,1
+2026-09-20,Name a type of door,deep cut,cottage door,85,1,2026-09-20 1,vtotage door,cottage door,corrected,0.9,2.8944271909999157,1
+2026-09-20,Name a type of door,rare,gullwing door,60,1,2026-09-20 1,ugllwing dzoor,gullwing door,corrected,1.5,NA,1
+2026-09-20,Name a type of door,deep cut,fairy door,85,1,2026-09-20 1,fai rxy door,NA,rejected,2,4.842220510185596,0
+2026-09-20,Name a type of door,deep cut,watertight door,85,1,2026-09-20 1,watert8ght dior,watertight door,corrected,0.8,NA,1
+2026-09-20,Name a type of door,rare,fridge door,60,1,2026-09-20 1,rfirge door,fridge door,corrected,1.0656854249492382,2,1
+2026-09-20,Name a type of door,deep cut,melamine door,85,1,2026-09-20 1,mejlamine doo,NA,rejected,2,NA,0
+2026-09-29,Name something sold in a tube,deep cut,rosacea cream,85,1,2026-09-29 1,rosjacra cream,NA,rejected,1.4,NA,0
+2026-09-29,Name something sold in a tube,deep cut,algerian sauce,85,1,2026-09-29 1,algerian qauec,algerian sauce,corrected,1.0656854249492382,NA,1
+2026-09-29,Name something sold in a tube,deep cut,cradle cap cream,85,1,2026-09-29 1,cradle cap acrecam,NA,rejected,2,NA,0
+2026-09-29,Name something sold in a tube,deep cut,fire caulk,85,1,2026-09-29 1,firqe caulm,NA,rejected,1.5656854249492382,NA,0
+2026-09-29,Name something sold in a tube,rare,hair removal cream,60,1,2026-09-29 1,hair remoalv cream,NA,rejected,2,NA,0
+2026-09-29,Name something sold in a tube,deep cut,wetsuit glue,85,1,2026-09-29 1,wetsuit go2ue,NA,rejected,1.4,NA,0
+2026-09-29,Name something sold in a tube,schooler,cookie dough,30,1,2026-09-29 1,f9okie dough,cookie dough,corrected,0.9656854249492381,NA,1
+2026-09-29,Name something sold in a tube,deep cut,tooth mousse,85,1,2026-09-29 1,tooth omuses,tooth mousse,corrected,1,NA,1
+2026-09-29,Name something sold in a tube,deep cut,pita sauce,85,1,2026-09-29 1,pkta zauce,pita sauce,corrected,0.9656854249492381,NA,1
+2026-09-29,Name something sold in a tube,deep cut,cuticle remover,85,1,2026-09-29 1,cuticle emoevr,NA,rejected,1.5,NA,0
+2026-09-29,Name something sold in a tube,deep cut,speed glue,85,1,2026-09-29 1,speed glhe,speed glue,corrected,0.5656854249492381,NA,1
+2026-09-29,Name something sold in a tube,deep cut,reel grease,85,1,2026-09-29 1,rceel gprease,NA,rejected,2,NA,0
+2026-09-29,Name something sold in a tube,deep cut,gasket maker,85,1,2026-09-29 1,zsket maker,NA,rejected,1.4,NA,0
+2026-09-29,Name something sold in a tube,deep cut,bike grease,85,1,2026-09-29 1,bike vreawe,bike grease,corrected,0.9656854249492381,3.5656854249492382,1
+2026-09-29,Name something sold in a tube,rare,condensed milk,60,1,2026-09-29 1,condevnsed miolk,NA,rejected,2,NA,0
+2026-09-29,Name something sold in a tube,deep cut,ultrasound gel,85,1,2026-09-29 1,ultraso6d gel,NA,rejected,1.5656854249492382,NA,0
+2026-09-29,Name something sold in a tube,deep cut,colloidal oatmeal cream,85,1,2026-09-29 1,colloidal oatmeal crem,colloidal oatmeal cream,corrected,1,NA,1
+2026-09-29,Name something sold in a tube,deep cut,plumbers grease,85,1,2026-09-29 1,plubmerc grease,plumbers grease,corrected,1.0656854249492382,NA,1
+2026-09-29,Name something sold in a tube,deep cut,wig glue,85,1,2026-09-29 1,wig g5le,NA,rejected,2,NA,0
+2026-09-29,Name something sold in a tube,deep cut,cold cream,85,1,2026-09-29 1,cold repam,NA,rejected,2,NA,0
+2026-09-29,Name something sold in a tube,deep cut,polishing compound,85,1,2026-09-29 1,polishing compuon,NA,rejected,1.5,NA,0
+2026-09-29,Name something sold in a tube,deep cut,eyelid cleansing gel,85,1,2026-09-29 1,eyeld cleanssing gel,eyelid cleansing gel,corrected,2,NA,1
+2026-09-29,Name something sold in a tube,rare,face mask,60,1,2026-09-29 1,face mfaso,NA,rejected,1.5656854249492382,NA,0
+2026-09-29,Name something sold in a tube,rare,wood glue,60,1,2026-09-29 1,woid gue,wood glue,corrected,1.4,2.8,1
+2026-09-29,Name something sold in a tube,deep cut,lickable cat treats,85,1,2026-09-29 1,licable cat trheats,lickable cat treats,corrected,2,NA,1
+2026-09-29,Name something sold in a tube,deep cut,italian sausage,85,1,2026-09-29 1,italian ausage,italian sausage,corrected,1,NA,1
+2026-09-29,Name something sold in a tube,rare,teething gel,60,1,2026-09-29 1,teethu ng gel,teething gel,corrected,1.4,NA,1
+2026-09-29,Name something sold in a tube,rare,garlic paste,60,1,2026-09-29 1,agrlic past,garlic paste,corrected,1.5,4.54366944124698,1
+2026-09-29,Name something sold in a tube,deep cut,bearnaise sauce,85,1,2026-09-29 1,bearnaise sauvr,bearnaise sauce,corrected,0.8,NA,1
+2026-10-09,Name a type of camera (not brands),deep cut,oscilloscope camera,85,7,2026-10-09 7,ocsilloscopf camera,oscilloscope camera,corrected,1.0656854249492382,NA,1
+2026-10-09,Name a type of camera (not brands),rare,360 camera,60,7,2026-10-09 7,360 dwmera,360 camera,corrected,0.9656854249492381,NA,1
+2026-10-09,Name a type of camera (not brands),schooler,movie camera,30,7,2026-10-09 7,0mvie camera,NA,rejected,2,3,0
+2026-10-09,Name a type of camera (not brands),rare,medium format camera,60,7,2026-10-09 7,meduim format vamera,medium format camera,corrected,0.9,NA,1
+2026-10-09,Name a type of camera (not brands),deep cut,wet plate camera,85,7,2026-10-09 7,wet lpaet camera,wet plate camera,corrected,1,NA,1
+2026-10-09,Name a type of camera (not brands),deep cut,portrait camera,85,7,2026-10-09 7,portrait sameira,NA,rejected,1.5656854249492382,NA,0
+2026-10-09,Name a type of camera (not brands),deep cut,wearable camera,85,7,2026-10-09 7,wea rable caera,NA,rejected,2,NA,0
+2026-10-09,Name a type of camera (not brands),deep cut,zoom lens reflex camera,85,7,2026-10-09 7,zocom lens dreflex camera,zoom lens reflex camera,corrected,2,NA,1
+2026-10-09,Name a type of camera (not brands),deep cut,keychain camera,85,7,2026-10-09 7,ke7chain caemra,keychain camera,corrected,1.0656854249492382,NA,1
+2026-10-09,Name a type of camera (not brands),schooler,slr camera,30,7,2026-10-09 7,slr camekr,NA,rejected,2,3.264911064067352,0
+2026-10-09,Name a type of camera (not brands),deep cut,tintype camera,85,7,2026-10-09 7,tinthep camera,tintype camera,corrected,0.9,NA,1
+2026-10-09,Name a type of camera (not brands),deep cut,pistol camera,85,7,2026-10-09 7,pistol cmer,NA,rejected,2,NA,0
+2026-10-09,Name a type of camera (not brands),rare,traffic camera,60,7,2026-10-09 7,traffic camea,traffic camera,corrected,1,5,1
+2026-10-09,Name a type of camera (not brands),deep cut,message register camera,85,7,2026-10-09 7,msssage register amera,message register camera,corrected,1.5656854249492382,NA,1
+2026-10-09,Name a type of camera (not brands),deep cut,carte de visite camera,85,7,2026-10-09 7,carte de visite camrea,carte de visite camera,corrected,0.5,NA,1
+2026-10-09,Name a type of camera (not brands),deep cut,drum camera,85,7,2026-10-09 7,drum cameriw,NA,rejected,1.5656854249492382,NA,0
+2026-10-09,Name a type of camera (not brands),deep cut,magazine camera,85,7,2026-10-09 7,magaztine camea,NA,rejected,2,NA,0
+2026-10-10,Name a musical instrument,deep cut,kong mong,85,1,2026-10-10 1,kon momg,kong mong,corrected,1.4,3.4,1
+2026-10-10,Name a musical instrument,deep cut,viola da terceira,85,1,2026-10-10 1,vola da tercwira,viola da terceira,corrected,1.4,4,1
+2026-10-10,Name a musical instrument,rare,flamenco guitar,60,1,2026-10-10 1,flamejco guita6r,flamenco guitar,corrected,1.5656854249492382,NA,1
+2026-10-10,Name a musical instrument,deep cut,guitarron chileno,85,1,2026-10-10 1,guitraron fchileno,guitarron chileno,corrected,1.5,NA,1
+2026-10-10,Name a musical instrument,deep cut,klong that,85,1,2026-10-10 1,kloxng tat,NA,rejected,2,3,0
+2026-10-10,Name a musical instrument,deep cut,alto flute,85,1,2026-10-10 1,latk flute,alto flute,corrected,1.0656854249492382,2.460112615949154,1
+2026-10-10,Name a musical instrument,deep cut,kyey se,85,1,2026-10-10 1,keyy se,kyey se,corrected,0.5,NA,1
+2026-10-10,Name a musical instrument,deep cut,shilla shilla,85,1,2026-10-10 1,shulla shilla,shilla shilla,corrected,0.4,NA,1
+2026-10-10,Name a musical instrument,deep cut,baritone guitar,85,1,2026-10-10 1,barinte guitar,NA,rejected,2.788854381999832,3.2,0
+2026-10-10,Name a musical instrument,deep cut,he drum,85,1,2026-10-10 1,he dr3un,NA,rejected,1.4,NA,0
+2026-10-10,Name a musical instrument,deep cut,fingerboard synthesizer,85,1,2026-10-10 1,finyerboard sytnhesizer,fingerboard synthesizer,corrected,1.0656854249492382,NA,1
+2026-10-10,Name a musical instrument,deep cut,dub siren,85,1,2026-10-10 1,dub sirnr,NA,rejected,2,NA,0
+2026-10-10,Name a musical instrument,deep cut,tangent piano,85,1,2026-10-10 1,ta4ngent pkano,tangent piano,corrected,1.4,NA,1
+2026-10-10,Name a musical instrument,deep cut,akhila raga mela veena,85,1,2026-10-10 1,wkhlia raga mela veena,akhila raga mela veena,corrected,1.0656854249492382,NA,1
+2026-10-10,Name a musical instrument,deep cut,vihuela de arco,85,1,2026-10-10 1,vihula de arcp,vihuela de arco,corrected,1.4,NA,1
+2026-10-10,Name a musical instrument,deep cut,sopranino trombone,85,1,2026-10-10 1,sopranino trombdond,sopranino trombone,corrected,1.4,3.4,1
+2026-10-10,Name a musical instrument,deep cut,prato e faca,85,1,2026-10-10 1,prtao e facq,prato e faca,corrected,0.9,NA,1
+2026-10-10,Name a musical instrument,deep cut,fyell brezi,85,1,2026-10-10 1,fyyell br ezi,NA,rejected,2,NA,0
+2026-10-10,Name a musical instrument,deep cut,krap phuang,85,1,2026-10-10 1,kfrap phuanf,krap phuang,corrected,1.4,NA,1
+2026-10-10,Name a musical instrument,deep cut,optophonic piano,85,1,2026-10-10 1,optophon9c piago,optophonic piano,corrected,1.1313708498984762,NA,1
+2026-10-10,Name a musical instrument,deep cut,spike fiddle,85,1,2026-10-10 1,spike fieddel,NA,rejected,1.5,NA,0
+2026-10-10,Name a musical instrument,deep cut,groan tube,85,1,2026-10-10 1,goran t8be,groan tube,corrected,1.0656854249492382,NA,1
+2026-10-10,Name a musical instrument,rare,player piano,60,1,2026-10-10 1,player piabi,player piano,corrected,0.8,NA,1
+2026-10-10,Name a musical instrument,deep cut,blaster beam,85,1,2026-10-10 1,blaster obaem,NA,rejected,1.5,NA,0
+2026-10-10,Name a musical instrument,deep cut,nares jux,85,1,2026-10-10 1,garse jux,nares jux,corrected,1.0656854249492382,NA,1
+2026-10-10,Name a musical instrument,deep cut,musical clock,85,1,2026-10-10 1,muxical cloc4k,musical clock,corrected,1.4,NA,1
+2026-10-10,Name a musical instrument,deep cut,flatt trumpet,85,1,2026-10-10 1,flagt 3trumpet,flatt trumpet,corrected,1.4,NA,1
+2026-10-10,Name a musical instrument,deep cut,tro ou chamhieng,85,1,2026-10-10 1,tro ou cahmhleng,tro ou chamhieng,corrected,1.0656854249492382,NA,1
+2026-10-10,Name a musical instrument,deep cut,slide ocarina,85,1,2026-10-10 1,silde ocarinoa,slide ocarina,corrected,1.5,NA,1
+2026-10-10,Name a musical instrument,deep cut,khar mohre,85,1,2026-10-10 1,khar omhrr,khar mohre,corrected,0.9,NA,1
+2026-10-10,Name a musical instrument,deep cut,piccolo clarinet,85,1,2026-10-10 1,cpicolo clarinet,NA,rejected,2,NA,0
+2026-10-10,Name a musical instrument,deep cut,scramia betu,85,1,2026-10-10 1,scraika betu,scramia betu,corrected,1.294427190999916,NA,1
+2026-10-10,Name a musical instrument,rare,pedal steel guitar,60,1,2026-10-10 1,pedal tefl guitar,NA,rejected,1.5656854249492382,NA,0
+2026-10-10,Name a musical instrument,deep cut,banjo dulcimer,85,1,2026-10-10 1,banjl dulcfimer,banjo dulcimer,corrected,1.4,NA,1
+2026-10-10,Name a musical instrument,deep cut,arpa grande,85,1,2026-10-10 1,rapa gran0de,arpa grande,corrected,1.5,NA,1
+2026-10-10,Name a musical instrument,deep cut,gong suwukan,85,1,2026-10-10 1,fon suwukan,NA,rejected,1.4,NA,0
+2026-10-10,Name a musical instrument,deep cut,guitar synthesizer,85,1,2026-10-10 1,guitar syntheszed,NA,rejected,1.5656854249492382,NA,0
+2026-10-10,Name a musical instrument,deep cut,natural trumpet,85,1,2026-10-10 1,ntrual trumpet,NA,rejected,1.5,3.2,0
+2026-10-10,Name a musical instrument,deep cut,marching machine,85,1,2026-10-10 1,marching mchien,NA,rejected,1.5,NA,0
+2026-10-10,Name a musical instrument,deep cut,patayani thappu,85,1,2026-10-10 1,pat ayani yhappu,patayani thappu,corrected,1.4,NA,1
+2026-10-10,Name a musical instrument,deep cut,bell plate,85,1,2026-10-10 1,bell plea,NA,rejected,2.694427190999916,4.54366944124698,0
+2026-10-10,Name a musical instrument,deep cut,roman tuba,85,1,2026-10-10 1,romaj tbua,roman tuba,corrected,1.0656854249492382,NA,1
+2026-10-10,Name a musical instrument,deep cut,bass mandora,85,1,2026-10-10 1,bass mtandoa,NA,rejected,2,NA,0
+2026-10-10,Name a musical instrument,rare,crash cymbal,60,1,2026-10-10 1,carsh cymgal,crash cymbal,corrected,0.9,3.131370849898476,1
+2026-10-10,Name a musical instrument,schooler,grand piano,30,1,2026-10-10 1,lgrad piano,NA,rejected,2,3.1313708498984765,0
+2026-10-10,Name a musical instrument,deep cut,stoessel lute,85,1,2026-10-10 1,styoessel lte,NA,rejected,2,NA,0
+2026-10-10,Name a musical instrument,deep cut,valide trombone,85,1,2026-10-10 1,vlaide tromboen,valide trombone,corrected,1,2.5656854249492382,1
+2026-10-10,Name a musical instrument,rare,singing bowl,60,1,2026-10-10 1,singign howl,singing bowl,corrected,1.0656854249492382,NA,1
+2026-10-10,Name a musical instrument,deep cut,alexander violin,85,1,2026-10-10 1,alemxander villin,alexander violin,corrected,1.4,NA,1
+2026-10-10,Name a musical instrument,deep cut,tumba francesa drums,85,1,2026-10-10 1,tumfa francesa dums,tumba francesa drums,corrected,1.5656854249492382,NA,1
+2026-10-10,Name a musical instrument,rare,archtop guitar,60,1,2026-10-10 1,archop gukitar,NA,rejected,2,NA,0
+2026-10-10,Name a musical instrument,deep cut,boatswains call,85,1,2026-10-10 1,boatseins call,boatswains call,corrected,1.4,NA,1
+2026-10-10,Name a musical instrument,deep cut,picco pipe,85,1,2026-10-10 1,pco pipe,NA,rejected,2,NA,0
+2026-10-10,Name a musical instrument,deep cut,oboe damore,85,1,2026-10-10 1,booe damors,oboe damore,corrected,1.0656854249492382,NA,1
+2026-10-10,Name a musical instrument,deep cut,sakara drum,85,1,2026-10-10 1,sakra durm,sakara drum,corrected,1.5,2.764911064067352,1
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,white coconut sambol,85,5,2026-10-16 5,wihte coonut sambol,white coconut sambol,corrected,1.5,NA,1
+2026-10-16,"Name a white sauce, dip, or condiment",rare,white queso,60,5,2026-10-16 5,whire ueso,white queso,corrected,1.4,NA,1
+2026-10-16,"Name a white sauce, dip, or condiment",rare,white pepper,60,5,2026-10-16 5,whi te peppee,white pepper,corrected,1.4,NA,1
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,asiago cream sauce,85,5,2026-10-16 5,asiago crem osauce,asiago cream sauce,corrected,2,NA,1
+2026-10-16,"Name a white sauce, dip, or condiment",rare,miracle whip,60,5,2026-10-16 5,kmiracle wip,NA,rejected,2,NA,0
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,ash gourd raita,85,5,2026-10-16 5,ash goudr aita,ash gourd raita,corrected,1.5,NA,1
+2026-10-16,"Name a white sauce, dip, or condiment",rare,cacio e pepe sauce,60,5,2026-10-16 5,cacio e pee sauce,cacio e pepe sauce,corrected,1,NA,1
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,funfetti dip,85,5,2026-10-16 5,fun5feti dip,NA,rejected,2,NA,0
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,lemon dill dressing,85,5,2026-10-16 5,lemn djll dressing,lemon dill dressing,corrected,1.5656854249492382,NA,1
+2026-10-16,"Name a white sauce, dip, or condiment",rare,cream sauce,60,5,2026-10-16 5,cream saucse,cream sauce,corrected,1,3.4492422502470643,1
+2026-10-16,"Name a white sauce, dip, or condiment",rare,white bean dip,60,5,2026-10-16 5,whiet eban dip,white bean dip,corrected,1,NA,1
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,mustard cream sauce,85,5,2026-10-16 5,hstard cream sauce,NA,rejected,1.5656854249492382,4.8,0
+2026-10-16,"Name a white sauce, dip, or condiment",rare,cucumber raita,60,5,2026-10-16 5,cucumkber raitta,NA,rejected,2,NA,0
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,white oyster sauce,85,5,2026-10-16 5,white owtyster sauce,NA,rejected,2,NA,0
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,white butter,85,5,2026-10-16 5,whute butter,white butter,corrected,0.4,4.2,1
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,cashew dressing,85,5,2026-10-16 5,cashew resing,NA,rejected,2,NA,0
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,champagne sauce,85,5,2026-10-16 5,chmpage sauce,NA,rejected,2,NA,0
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,creme vinaigrette,85,5,2026-10-16 5,creem vinairgette,creme vinaigrette,corrected,1,NA,1
+2026-10-16,"Name a white sauce, dip, or condiment",deep cut,albert sauce,85,5,2026-10-16 5,albert asce,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,enzo mf,85,7,2026-10-18 7,nzo mf,enzo mf,corrected,1,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,dhanda nyoliwala,60,7,2026-10-18 7,dhda nyoliwala,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,eladio carrion,60,7,2026-10-18 7,elaodo carrion,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,tommy boysen,85,7,2026-10-18 7,tommy obyaen,tommy boysen,corrected,0.9,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,miami yacine,85,7,2026-10-18 7,miami aycie,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,the lacs,85,7,2026-10-18 7,the lacwbs,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,yella beezy,85,7,2026-10-18 7,yella b3zy,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,jaah slt,85,7,2026-10-18 7,jaab slt,jaah slt,corrected,0.5656854249492381,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,nicky jam,60,7,2026-10-18 7,ncyk jam,NA,rejected,1.5,2.694427190999916,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,faccao central,85,7,2026-10-18 7,fwccao centrzl,faccao central,corrected,0.9656854249492381,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,jazzy bazz,85,7,2026-10-18 7,jwazzy baaz,jazzy bazz,corrected,1.4,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,henrique mendonca,85,7,2026-10-18 7,henrque menodnca,henrique mendonca,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,bay swag,85,7,2026-10-18 7,bay lsawg,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,death grips,60,7,2026-10-18 7,deth agrips,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,doodie lo,85,7,2026-10-18 7,didodie lo,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,neo pistea,85,7,2026-10-18 7,neo piistae,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,andre nine,85,7,2026-10-18 7,ndre nin,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,cacife clandestino,85,7,2026-10-18 7,acie clandestino,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,duke deuce,85,7,2026-10-18 7,duk dekce,NA,rejected,1.5656854249492382,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,young dolph,60,7,2026-10-18 7,yougn dolp,young dolph,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,lay bankz,85,7,2026-10-18 7,lay tbakz,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,casseurs flowters,85,7,2026-10-18 7,casseurrs flotwers,casseurs flowters,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,ybn nahmir,85,7,2026-10-18 7,ybn nahir,ybn nahmir,corrected,1,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,arpit bala,85,7,2026-10-18 7,arpti vala,arpit bala,corrected,0.9,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,baby kia,85,7,2026-10-18 7,bab kia,baby kia,corrected,1,3.4,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mike kosa,85,7,2026-10-18 7,mike kxoa,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,warlord colossus,85,7,2026-10-18 7,warlord co lossus,warlord colossus,corrected,1,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,schooler,doja cat,30,7,2026-10-18 7,dja cat,doja cat,corrected,1,3.8,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,kojo funds,85,7,2026-10-18 7,koj fun ds,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,egor kreed,85,7,2026-10-18 7,ego rkeed,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mad clown,85,7,2026-10-18 7,mad ciow,NA,rejected,1.5656854249492382,2.4,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,do not resurrect,85,7,2026-10-18 7,do not resurerect,do not resurrect,corrected,1,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,bl ckbox,85,7,2026-10-18 7,bl ckbxco,NA,rejected,3,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,silar kilos de estilo,85,7,2026-10-18 7,silae kilos de esgilo,silar kilos de estilo,corrected,0.8,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,manas ru fino,85,7,2026-10-18 7,manas ru ion,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,koba lad,85,7,2026-10-18 7,koga lad,koba lad,corrected,0.4,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,don omar,60,7,2026-10-18 7,don moaer,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,caleb gordon,85,7,2026-10-18 7,8caleb rordon,caleb gordon,corrected,1.5656854249492382,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,moneybagg yo,60,7,2026-10-18 7,moneybhg yo,moneybagg yo,corrected,1.4,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,lucho ssj,85,7,2026-10-18 7,luvoh ssj,lucho ssj,corrected,0.9,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,c gambino,85,7,2026-10-18 7,c gammbion,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,miyagi andy panda,85,7,2026-10-18 7,miyaugi andy landa,miyagi andy panda,corrected,1.5656854249492382,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,roshan jamrock,85,7,2026-10-18 7,roshan juamr0ck,NA,rejected,1.5656854249492382,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,lil scoom89,85,7,2026-10-18 7,lil ssoom98,lil scoom89,corrected,1.0656854249492382,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,schooler,tyler the creator,30,7,2026-10-18 7,tler the rceator,tyler the creator,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,ariel donato,85,7,2026-10-18 7,ark4el donato,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mv bill,85,7,2026-10-18 7,mv bll,mv bill,corrected,1,3.264911064067352,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mike sherm,85,7,2026-10-18 7,mlke shrm,NA,rejected,1.5656854249492382,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,flo milli,60,7,2026-10-18 7,flo smlli,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,blanco brown,85,7,2026-10-18 7,banco brow,NA,rejected,2,2.8,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,real boss,85,7,2026-10-18 7,real obhss,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,shooter kahlon,85,7,2026-10-18 7,shooter ahlln,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,marvel boy,85,7,2026-10-18 7,amevel boy,marvel boy,corrected,0.9,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,paco amoroso,85,7,2026-10-18 7,paco am9rlso,paco amoroso,corrected,0.8,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,ecko show,85,7,2026-10-18 7,ecko wow,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mala rodriguez,85,7,2026-10-18 7,hal5a rodriguez,NA,rejected,1.5656854249492382,5.049242250247064,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,gemelli diversi,85,7,2026-10-18 7,gemeloi iversi,gemelli diversi,corrected,1.4,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,superstar pride,85,7,2026-10-18 7,superstar rid,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,vinnie paz,85,7,2026-10-18 7,vinnuir paz,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,remy ma,60,7,2026-10-18 7,re my ma,remy ma,corrected,1,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,diomedes chinaski,85,7,2026-10-18 7,duomedes cihnaski,diomedes chinaski,corrected,0.9,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,nappy roots,85,7,2026-10-18 7,napoy rotos,nappy roots,corrected,0.9,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,your favorite martian,60,7,2026-10-18 7,your favroirte martian,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,jack jack,85,7,2026-10-18 7,ajck jac,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,jim legxacy,85,7,2026-10-18 7,jim lebxbacy,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,yung filly,85,7,2026-10-18 7,eyung filyl,yung filly,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,pooh shiesty,60,7,2026-10-18 7,pooh shlecty,pooh shiesty,corrected,1.1313708498984762,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,ty dolla ign,60,7,2026-10-18 7,ty wlla ign,NA,rejected,1.5656854249492382,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,sarah guedes,85,7,2026-10-18 7,saerah ugedes,sarah guedes,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,pressure 9x19,85,7,2026-10-18 7,pressur 91x9,pressure 9x19,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,de la ghetto,60,7,2026-10-18 7,de la hett,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,key glock,60,7,2026-10-18 7,key zglokc,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,gruby mielzky,85,7,2026-10-18 7,gruby memlzky,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,del the funky homosapien,60,7,2026-10-18 7,del the funoy homoswpien,del the funky homosapien,corrected,1.1313708498984762,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,hanzel la h,85,7,2026-10-18 7,hznel la h,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,rob vicious,85,7,2026-10-18 7,rob viciuo s,rob vicious,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,thug life,85,7,2026-10-18 7,htug ljife,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,dani m,85,7,2026-10-18 7,dqnk m,dani m,corrected,0.8,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,yfn lucci,85,7,2026-10-18 7,yfn ouccbi,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,nipsey hussle,60,7,2026-10-18 7,nmipsey uhssle,nipsey hussle,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,black sherif,85,7,2026-10-18 7,blck herif,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,benji bendi,85,7,2026-10-18 7,beni benid,benji bendi,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,vico c,60,7,2026-10-18 7,bioc c,vico c,corrected,0.9,2.965685424949238,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,franco the sir,85,7,2026-10-18 7,9franco the sir,franco the sir,corrected,1,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,ashe 22,85,7,2026-10-18 7,msahe 22,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,mark curry,85,7,2026-10-18 7,mark urr,NA,rejected,2,2.8944271909999157,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,kid yugi,85,7,2026-10-18 7,kid jugi,kid yugi,corrected,0.5656854249492381,2.4492422502470643,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,young scooter,85,7,2026-10-18 7,youyn scooter,NA,rejected,1.365685424949238,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,deep jandu,85,7,2026-10-18 7,deep ijandj,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,celo abdi,85,7,2026-10-18 7,celo ardi,celo abdi,corrected,0.894427190999916,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,shock g,60,7,2026-10-18 7,hsocl g,shock g,corrected,0.9,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,lele blade,85,7,2026-10-18 7,llee blae,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,tinie tempah,60,7,2026-10-18 7,tinie tmjpah,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,shotgun willy,85,7,2026-10-18 7,shontgun iwlly,shotgun willy,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,big baby tape,85,7,2026-10-18 7,big bayb tap,big baby tape,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,ytb fatt,85,7,2026-10-18 7,ytb famtt,ytb fatt,corrected,1,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,kuqe 2115,85,7,2026-10-18 7,ouqe 21q5,kuqe 2115,corrected,0.9656854249492381,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,killer mike,60,7,2026-10-18 7,kidlelr mike,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,young ellens,85,7,2026-10-18 7,youn9g llens,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,cash flow,85,7,2026-10-18 7,csah rlow,cash flow,corrected,0.9,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,el bobe,85,7,2026-10-18 7,el bzoeb,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,bravo the bagchaser,85,7,2026-10-18 7,brzvo the bgachaser,bravo the bagchaser,corrected,0.9,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,didine canon 16,85,7,2026-10-18 7,didine ckan1on 16,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,carrion godble,85,7,2026-10-18 7,ca3ron godble,NA,rejected,1.5656854249492382,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,marlon craft,85,7,2026-10-18 7,maroon craft,marlon craft,corrected,0.4,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,gabbar sangrur,85,7,2026-10-18 7,gabbar sanghr,NA,rejected,1.5656854249492382,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,witt lowry,85,7,2026-10-18 7,witt powyr,witt lowry,corrected,1.0656854249492382,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,gloc 9,60,7,2026-10-18 7,g olc 9,NA,rejected,1.5,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,plankton,snoop dogg,10,7,2026-10-18 7,snoop do6gag,NA,rejected,2,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,danny brown,60,7,2026-10-18 7,danbny br8wn,danny brown,corrected,1.5656854249492382,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,t shyne,85,7,2026-10-18 7,t snhye,NA,rejected,1.6,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,young weapon,85,7,2026-10-18 7,oung weqpon,young weapon,corrected,1.4,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,kent jones,85,7,2026-10-18 7,ment j2ones,NA,rejected,1.5656854249492382,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,saint levant,85,7,2026-10-18 7,saint le avnt,saint levant,corrected,1.5,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,phap kieu,85,7,2026-10-18 7,0yap kieu,phap kieu,corrected,0.8,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,rare,rels b,60,7,2026-10-18 7,rls b,rels b,corrected,1,NA,1
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,gio pika,85,7,2026-10-18 7,gio oia,NA,rejected,1.4,NA,0
+2026-10-18,Name a rapper with more than 500k monthly Spotify listeners,deep cut,cheu b,85,7,2026-10-18 7,cge b,NA,rejected,NA,NA,0
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,freeze dried strawberries,85,2,2026-10-25 2,freeze dmried strawberreis,freeze dried strawberries,corrected,1.5,NA,1
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",schooler,jamon iberico,30,2,2026-10-25 2,jiamon ib erico,NA,rejected,2,NA,0
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,dill pollen,85,2,2026-10-25 2,dlil pollen,dill pollen,corrected,0.5,NA,1
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,pecorino toscano stagionato,85,2,2026-10-25 2,pecoino toscarno stagionato,pecorino toscano stagionato,corrected,2,NA,1
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,7 pot pepper,85,2,2026-10-25 2,7 pot pepprr,7 pot pepper,corrected,0.4,4.294427190999916,1
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,royal jelly,85,2,2026-10-25 2,rihyal jelly,NA,rejected,1.4,NA,0
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,miracle fruit,85,2,2026-10-25 2,miralce frukt,miracle fruit,corrected,0.9,NA,1
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,single origin chocolate,85,2,2026-10-25 2,single origin choclaet,NA,rejected,1.5,NA,0
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,shime saba,85,2,2026-10-25 2,shme sabz,shime saba,corrected,1.4,NA,1
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,smoked sable,85,2,2026-10-25 2,hsoked sable,NA,rejected,2,NA,0
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,pure stevia extract powder,85,2,2026-10-25 2,pur stevi extract powder,pure stevia extract powder,corrected,2,NA,1
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,dried chicken of the woods,85,2,2026-10-25 2,dried chicken of the wood,dried chicken of the woods,corrected,1,NA,1
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,smoked eel,85,2,2026-10-25 2,smkoed eel,smoked eel,corrected,0.5,NA,1
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",deep cut,ossau iraty,85,2,2026-10-25 2,fossau uraty,ossau iraty,corrected,1.4,NA,1
+2026-10-25,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",plankton,lobster meat,10,2,2026-10-25 2,lobster mrta,lobster meat,corrected,0.9,3.4944271909999163,1

@@ -18,7 +18,6 @@ execute:
     message: false
 project:
     type: website
-    output-dir: docs
 ---
 
 ## Overview & Problem Statement
@@ -103,7 +102,7 @@ all_clean_answers <- c(
 
 ## Keyboard-Weighted Edit Distance
 
-Physical key distances are pre-computed with `clavier_lib` (scaled by `0.4` so adjacent-key slips cost `~0.4–0.57`), while insertions/deletions cost `1.0`, transpositions cost `0.5`, and far-away key substitutions are capped at `sub_cap = 1.2`.
+Physical key distances are pre-computed with `clavier_lib` (scaled by `0.4` so adjacent-key slips cost `~0.4–0.57`), while insertions/deletions cost `1.0`, transpositions cost `0.5`, and far-away key substitutions are capped at `sub_cap = 2.0`.
 
 ```{r}
 #| label: key-distance-matrix
@@ -115,7 +114,7 @@ dist_matrix <- dist_matrix * 0.4
 ```{r}
 #| label: kb-edit-distance-funct
 
-kb_edit_distance <- function(a, b, key_cost, indel = 1, sub_cap = 1.2, transpose = 0.5) {
+kb_edit_distance <- function(a, b, key_cost, indel = 1, sub_cap = 2.0, transpose = 0.5) {
     x <- strsplit(a, "")[[1]]
     y <- strsplit(b, "")[[1]]
 
@@ -197,6 +196,22 @@ Each submitted guess passes through five stages:
 ```{r}
 #| label: autocorrect-function
 
+passes_word_check <- function(clean_input, ans, dist_matrix, intercept = 0.957, slope = 0.059) {
+    in_words  <- str_split_1(clean_input, " ")
+    ans_words <- str_split_1(ans, " ")
+
+    # Skip if single-word or if word counts differ (e.g. missing/extra space)
+    if (length(in_words) < 2 || length(in_words) != length(ans_words)) {
+        return(TRUE)
+    }
+
+    word_kb  <- map2_dbl(in_words, ans_words, \(w1, w2) kb_edit_distance(w1, w2, dist_matrix))
+    word_osa <- stringdist(in_words, ans_words, method = "osa")
+    w_lens   <- pmin(nchar(in_words), nchar(ans_words))
+
+    all(word_kb <= (intercept + slope * w_lens) & word_osa <= 2)
+}
+
 autocorrect_optimized <- function(
     input,
     clean_answers,
@@ -209,19 +224,37 @@ autocorrect_optimized <- function(
     total_len <- nchar(clean_input)
 
     if (total_len == 0) {
-        return(list(matched_answer = NULL, confidence = "rejected", distance = NA_real_))
+        return(list(
+            matched_answer = NULL, 
+            confidence = "rejected", 
+            distance = NA_real_,
+            second_best_distance = NA_real_,
+            num_valid = 0L
+        ))
     }
 
     # 1. Exact match check (fastest path)
     if (clean_input %in% clean_answers) {
         exact_idx <- which(clean_answers == clean_input)[1]
-        return(list(matched_answer = clean_answers[exact_idx], confidence = "exact", distance = 0))
+        return(list(
+            matched_answer = clean_answers[exact_idx], 
+            confidence = "exact", 
+            distance = 0,
+            second_best_distance = NA_real_,
+            num_valid = 0L
+        ))
     }
 
     # 2. Global distractor veto
     if (clean_input %in% clean_other) {
         exact_idx <- which(clean_other == clean_input)[1]
-        return(list(matched_answer = clean_other[exact_idx], confidence = "reject (dif meaning)", distance = 0))
+        return(list(
+            matched_answer = clean_other[exact_idx], 
+            confidence = "reject (dif meaning)", 
+            distance = 0,
+            second_best_distance = NA_real_,
+            num_valid = 0L
+        ))
     }
 
     # 3. Generous length pruning (handles multi-deletion phrases before exact Step 5 evaluation)
@@ -230,7 +263,13 @@ autocorrect_optimized <- function(
     length_mask <- abs(answer_lens - total_len) <= prune_dist
 
     if (!any(length_mask)) {
-        return(list(matched_answer = NULL, confidence = "rejected", distance = NA_real_))
+        return(list(
+            matched_answer = NULL, 
+            confidence = "rejected", 
+            distance = NA_real_,
+            second_best_distance = NA_real_,
+            num_valid = 0L
+        ))
     }
 
     candidate_answers <- clean_answers[length_mask]
@@ -245,7 +284,13 @@ autocorrect_optimized <- function(
 
     keep_local <- which(coarse_distances <= max_osa_cand)
     if (length(keep_local) == 0) {
-        return(list(matched_answer = NULL, confidence = "rejected", distance = NA_real_))
+        return(list(
+            matched_answer = NULL, 
+            confidence = "rejected", 
+            distance = NA_real_,
+            second_best_distance = NA_real_,
+            num_valid = 0L
+        ))
     }
 
     if (length(keep_local) > 100) {
@@ -268,16 +313,32 @@ autocorrect_optimized <- function(
     valid_idx <- which(fine_distances <= max_dist_vec & shortlist_osa <= max_osa_vec)
 
     if (length(valid_idx) > 0) {
+        word_ok   <- map_lgl(shortlist_answers[valid_idx], \(ans) passes_word_check(clean_input, ans, dist_matrix, intercept, slope))
+        valid_idx <- valid_idx[word_ok]
+    }
+
+
+    second_best_dist <- if (length(fine_distances) >= 2) unname(sort(fine_distances)[2]) else NA_real_
+
+    if (length(valid_idx) > 0) {
         best_valid <- valid_idx[which.min(fine_distances[valid_idx])]
         best_original_idx <- shortlist_original_indices[best_valid]
         return(list(
             matched_answer = clean_answers[best_original_idx],
             confidence = "corrected",
-            distance = unname(fine_distances[best_valid])
+            distance = unname(fine_distances[best_valid]),
+            second_best_distance = second_best_dist,
+            num_valid = length(valid_idx)
         ))
     }
 
-    return(list(matched_answer = NULL, confidence = "rejected", distance = min(fine_distances, na.rm = TRUE)))
+    return(list(
+        matched_answer = NULL,
+        confidence = "rejected",
+        distance = min(fine_distances, na.rm = TRUE),
+        second_best_distance = second_best_dist,
+        num_valid = 0L
+    ))
 }
 ```
 
@@ -545,7 +606,9 @@ fp_oov_results <- map(test_set, function(x) {
         matched_answer = map_chr(results, \(r) r$matched_answer %||% NA_character_),
         confidence     = map_chr(results, "confidence"),
         distance       = map_dbl(results, \(r) r$distance %||% NA_real_),
-        prompt_id      = first(x$prompt_id)
+        prompt_id      = first(x$prompt_id),
+        second_best_distance = map_dbl(results, \(r) r$second_best_distance %||% NA_real_),
+        num_valid            = map_int(results, \(r) r$num_valid %||% 0L)
     )
 }) |>
     bind_rows()
@@ -580,7 +643,9 @@ msr_test <- map(test_set, function(x) {
             matched_answer = map_chr(results, \(r) r$matched_answer %||% NA_character_),
             confidence = map_chr(results, "confidence"),
             distance = map_dbl(results, \(r) r$distance %||% NA_real_),
-            prompt_id = first(x$prompt_id)
+            prompt_id = first(x$prompt_id),
+            second_best_distance = map_dbl(results, \(r) r$second_best_distance %||% NA_real_),
+            num_valid            = map_int(results, \(r) r$num_valid %||% 0L)
         )
 }) |>
     bind_rows()
@@ -622,7 +687,9 @@ github_test <- map(test_set, function(x) {
             matched_answer = map_chr(results, \(r) r$matched_answer %||% NA_character_),
             confidence = map_chr(results, "confidence"),
             distance = map_dbl(results, \(r) r$distance %||% NA_real_),
-            prompt_id = first(x$prompt_id)
+            prompt_id = first(x$prompt_id),
+            second_best_distance = map_dbl(results, \(r) r$second_best_distance %||% NA_real_),
+            num_valid            = map_int(results, \(r) r$num_valid %||% 0L)
         )
 }) |>
     bind_rows()
@@ -662,7 +729,9 @@ multi_test <- map(test_set, function(x) {
         mutate(
             matched_answer = map_chr(results, \(r) r$matched_answer %||% NA_character_),
             confidence = map_chr(results, "confidence"),
-            distance = map_dbl(results, \(r) r$distance %||% NA_real_)
+            distance = map_dbl(results, \(r) r$distance %||% NA_real_),
+            second_best_distance = map_dbl(results, \(r) r$second_best_distance %||% NA_real_),
+            num_valid            = map_int(results, \(r) r$num_valid %||% 0L)
         )
 }) |>
     bind_rows()
@@ -749,7 +818,7 @@ bind_rows(
 
 ## Thoughts, Limitations & Future Work
 
-* **Global Distractor Veto vs. Over-Blocking:** Adding high-frequency English words (`wordfreq` top 20k) and dropping `"deep cut"` / `"krillion"` tiers from `clean_other` sharply reduced false corrections on common words (`"full"`, `"none"`, `"hear"`) while recovering real typos previously blocked by niche aliases (`"fae"` → `"face"`). On hard out-of-vocabulary `OSA <= 2` near-misses (`fp_oov_results`), the edit-distance rules alone still rejected **88.8%** (`118,655 / 133,663`), letting only **11.2** (`15,008`) through.
+* **Global Distractor Veto vs. Over-Blocking:** Adding high-frequency English words (`wordfreq` top 20k) and dropping `"deep cut"` / `"krillion"` tiers from `clean_other` sharply reduced false corrections on common words (`"full"`, `"none"`, `"hear"`) while recovering real typos previously blocked by niche aliases (`"fae"` → `"face"`). On hard out-of-vocabulary `OSA <= 2` near-misses (`fp_oov_results`), the edit-distance rules alone still rejected **88.8%** (`118,655 / 133,663`), letting only **11.2%** (`15,008`) through.
 * **Exact Shortlist & Tie-Breaking in Huge Prompts:** Filtering candidates by the exact `0.4 * OSA <= max_dist(L)` lower bound avoids arbitrary top-15 tie drops in prompts with thousands of short answers, and pre-sorting `clean_answers` by `points` ascending (via `prep_prompt_answers()`) breaks ties in favor of common answers over obscure ones.
 * **Phonetic & Orthographic Errors:** Keyboard distance excels on motor slips (`"s4ephen colbret"` → `"stephen colbert"`) but cannot rescue pronunciation-based misspellings like `"fuschia"` → `"fuchsia"`. Adding Double Metaphone as a secondary discount (guarded by `clean_other` to prevent homophones like `"bear"`/`"bare"`) is a natural next improvement.
 * **Keyboard Layouts & Singular/Plural Variants:** Users on mobile swipe or non-QWERTY layouts (e.g., Dvorak, AZERTY) won't follow QWERTY adjacency weights, and singular/plural pairs (`"dogs"` vs `"dog"`) can still trigger `"reject (dif meaning)"` if the plural appeared in another prompt.

@@ -2475,7 +2475,7 @@ window.Quarto = {
 </section>
 <section id="keyboard-weighted-edit-distance" class="level2" data-number="3">
 <h2 data-number="3" class="anchored" data-anchor-id="keyboard-weighted-edit-distance"><span class="header-section-number">3</span> Keyboard-Weighted Edit Distance</h2>
-<p>Physical key distances are pre-computed with <code>clavier_lib</code> (scaled by <code>0.4</code> so adjacent-key slips cost <code>~0.4–0.57</code>), while insertions/deletions cost <code>1.0</code>, transpositions cost <code>0.5</code>, and far-away key substitutions are capped at <code>sub_cap = 1.2</code>.</p>
+<p>Physical key distances are pre-computed with <code>clavier_lib</code> (scaled by <code>0.4</code> so adjacent-key slips cost <code>~0.4–0.57</code>), while insertions/deletions cost <code>1.0</code>, transpositions cost <code>0.5</code>, and far-away key substitutions are capped at <code>sub_cap = 2.0</code>.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -2486,7 +2486,7 @@ window.Quarto = {
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>kb_edit_distance <span class="ot">&lt;-</span> <span class="cf">function</span>(a, b, key_cost, <span class="at">indel =</span> <span class="dv">1</span>, <span class="at">sub_cap =</span> <span class="fl">1.2</span>, <span class="at">transpose =</span> <span class="fl">0.5</span>) {</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>kb_edit_distance <span class="ot">&lt;-</span> <span class="cf">function</span>(a, b, key_cost, <span class="at">indel =</span> <span class="dv">1</span>, <span class="at">sub_cap =</span> <span class="fl">2.0</span>, <span class="at">transpose =</span> <span class="fl">0.5</span>) {</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    x <span class="ot">&lt;-</span> <span class="fu">strsplit</span>(a, <span class="st">&quot;&quot;</span>)[[<span class="dv">1</span>]]</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    y <span class="ot">&lt;-</span> <span class="fu">strsplit</span>(b, <span class="st">&quot;&quot;</span>)[[<span class="dv">1</span>]]</span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -2564,88 +2564,149 @@ window.Quarto = {
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>autocorrect_optimized <span class="ot">&lt;-</span> <span class="cf">function</span>(</span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>    input,</span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>    clean_answers,</span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>    dist_matrix,</span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">clean_other =</span> <span class="fu">setdiff</span>(all_clean_answers, clean_answers),</span>
-<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">intercept =</span> <span class="fl">0.957</span>,</span>
-<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">slope =</span> <span class="fl">0.059</span></span>
-<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>) {</span>
-<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>    clean_input <span class="ot">&lt;-</span> <span class="fu">normalize_str</span>(input)</span>
-<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>    total_len <span class="ot">&lt;-</span> <span class="fu">nchar</span>(clean_input)</span>
-<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (total_len <span class="sc">==</span> <span class="dv">0</span>) {</span>
-<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(<span class="at">matched_answer =</span> <span class="cn">NULL</span>, <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>, <span class="at">distance =</span> <span class="cn">NA_real_</span>))</span>
-<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb7-15"><a href="#cb7-15" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-16"><a href="#cb7-16" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 1. Exact match check (fastest path)</span></span>
-<span id="cb7-17"><a href="#cb7-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (clean_input <span class="sc">%in%</span> clean_answers) {</span>
-<span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a>        exact_idx <span class="ot">&lt;-</span> <span class="fu">which</span>(clean_answers <span class="sc">==</span> clean_input)[<span class="dv">1</span>]</span>
-<span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(<span class="at">matched_answer =</span> clean_answers[exact_idx], <span class="at">confidence =</span> <span class="st">&quot;exact&quot;</span>, <span class="at">distance =</span> <span class="dv">0</span>))</span>
-<span id="cb7-20"><a href="#cb7-20" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb7-21"><a href="#cb7-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-22"><a href="#cb7-22" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 2. Global distractor veto</span></span>
-<span id="cb7-23"><a href="#cb7-23" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (clean_input <span class="sc">%in%</span> clean_other) {</span>
-<span id="cb7-24"><a href="#cb7-24" aria-hidden="true" tabindex="-1"></a>        exact_idx <span class="ot">&lt;-</span> <span class="fu">which</span>(clean_other <span class="sc">==</span> clean_input)[<span class="dv">1</span>]</span>
-<span id="cb7-25"><a href="#cb7-25" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(<span class="at">matched_answer =</span> clean_other[exact_idx], <span class="at">confidence =</span> <span class="st">&quot;reject (dif meaning)&quot;</span>, <span class="at">distance =</span> <span class="dv">0</span>))</span>
-<span id="cb7-26"><a href="#cb7-26" aria-hidden="true" tabindex="-1"></a>    }</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>passes_word_check <span class="ot">&lt;-</span> <span class="cf">function</span>(clean_input, ans, dist_matrix, <span class="at">intercept =</span> <span class="fl">0.957</span>, <span class="at">slope =</span> <span class="fl">0.059</span>) {</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>    in_words  <span class="ot">&lt;-</span> <span class="fu">str_split_1</span>(clean_input, <span class="st">&quot; &quot;</span>)</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>    ans_words <span class="ot">&lt;-</span> <span class="fu">str_split_1</span>(ans, <span class="st">&quot; &quot;</span>)</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Skip if single-word or if word counts differ (e.g. missing/extra space)</span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(in_words) <span class="sc">&lt;</span> <span class="dv">2</span> <span class="sc">||</span> <span class="fu">length</span>(in_words) <span class="sc">!=</span> <span class="fu">length</span>(ans_words)) {</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="cn">TRUE</span>)</span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>    word_kb  <span class="ot">&lt;-</span> <span class="fu">map2_dbl</span>(in_words, ans_words, \(w1, w2) <span class="fu">kb_edit_distance</span>(w1, w2, dist_matrix))</span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>    word_osa <span class="ot">&lt;-</span> <span class="fu">stringdist</span>(in_words, ans_words, <span class="at">method =</span> <span class="st">&quot;osa&quot;</span>)</span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>    w_lens   <span class="ot">&lt;-</span> <span class="fu">pmin</span>(<span class="fu">nchar</span>(in_words), <span class="fu">nchar</span>(ans_words))</span>
+<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a>    <span class="fu">all</span>(word_kb <span class="sc">&lt;=</span> (intercept <span class="sc">+</span> slope <span class="sc">*</span> w_lens) <span class="sc">&amp;</span> word_osa <span class="sc">&lt;=</span> <span class="dv">2</span>)</span>
+<span id="cb7-15"><a href="#cb7-15" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb7-16"><a href="#cb7-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-17"><a href="#cb7-17" aria-hidden="true" tabindex="-1"></a>autocorrect_optimized <span class="ot">&lt;-</span> <span class="cf">function</span>(</span>
+<span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a>    input,</span>
+<span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a>    clean_answers,</span>
+<span id="cb7-20"><a href="#cb7-20" aria-hidden="true" tabindex="-1"></a>    dist_matrix,</span>
+<span id="cb7-21"><a href="#cb7-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">clean_other =</span> <span class="fu">setdiff</span>(all_clean_answers, clean_answers),</span>
+<span id="cb7-22"><a href="#cb7-22" aria-hidden="true" tabindex="-1"></a>    <span class="at">intercept =</span> <span class="fl">0.957</span>,</span>
+<span id="cb7-23"><a href="#cb7-23" aria-hidden="true" tabindex="-1"></a>    <span class="at">slope =</span> <span class="fl">0.059</span></span>
+<span id="cb7-24"><a href="#cb7-24" aria-hidden="true" tabindex="-1"></a>) {</span>
+<span id="cb7-25"><a href="#cb7-25" aria-hidden="true" tabindex="-1"></a>    clean_input <span class="ot">&lt;-</span> <span class="fu">normalize_str</span>(input)</span>
+<span id="cb7-26"><a href="#cb7-26" aria-hidden="true" tabindex="-1"></a>    total_len <span class="ot">&lt;-</span> <span class="fu">nchar</span>(clean_input)</span>
 <span id="cb7-27"><a href="#cb7-27" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-28"><a href="#cb7-28" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 3. Generous length pruning (handles multi-deletion phrases before exact Step 5 evaluation)</span></span>
-<span id="cb7-29"><a href="#cb7-29" aria-hidden="true" tabindex="-1"></a>    prune_dist <span class="ot">&lt;-</span> <span class="fu">ceiling</span>(<span class="fu">max</span>(<span class="dv">1</span>, intercept <span class="sc">+</span> slope <span class="sc">*</span> (total_len <span class="sc">+</span> <span class="dv">2</span>)))</span>
-<span id="cb7-30"><a href="#cb7-30" aria-hidden="true" tabindex="-1"></a>    answer_lens <span class="ot">&lt;-</span> <span class="fu">nchar</span>(clean_answers)</span>
-<span id="cb7-31"><a href="#cb7-31" aria-hidden="true" tabindex="-1"></a>    length_mask <span class="ot">&lt;-</span> <span class="fu">abs</span>(answer_lens <span class="sc">-</span> total_len) <span class="sc">&lt;=</span> prune_dist</span>
-<span id="cb7-32"><a href="#cb7-32" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-33"><a href="#cb7-33" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="sc">!</span><span class="fu">any</span>(length_mask)) {</span>
-<span id="cb7-34"><a href="#cb7-34" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(<span class="at">matched_answer =</span> <span class="cn">NULL</span>, <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>, <span class="at">distance =</span> <span class="cn">NA_real_</span>))</span>
-<span id="cb7-35"><a href="#cb7-35" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb7-36"><a href="#cb7-36" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-37"><a href="#cb7-37" aria-hidden="true" tabindex="-1"></a>    candidate_answers <span class="ot">&lt;-</span> clean_answers[length_mask]</span>
-<span id="cb7-38"><a href="#cb7-38" aria-hidden="true" tabindex="-1"></a>    candidate_indices <span class="ot">&lt;-</span> <span class="fu">which</span>(length_mask)</span>
-<span id="cb7-39"><a href="#cb7-39" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-40"><a href="#cb7-40" aria-hidden="true" tabindex="-1"></a>        <span class="co"># 4. Exact Coarse Filter (never drops ties)</span></span>
-<span id="cb7-41"><a href="#cb7-41" aria-hidden="true" tabindex="-1"></a>    coarse_distances <span class="ot">&lt;-</span> <span class="fu">stringdist</span>(clean_input, candidate_answers, <span class="at">method =</span> <span class="st">&quot;osa&quot;</span>)</span>
-<span id="cb7-42"><a href="#cb7-42" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-43"><a href="#cb7-43" aria-hidden="true" tabindex="-1"></a>    pair_lens_cand <span class="ot">&lt;-</span> <span class="fu">pmin</span>(total_len, <span class="fu">nchar</span>(candidate_answers))</span>
-<span id="cb7-44"><a href="#cb7-44" aria-hidden="true" tabindex="-1"></a>    max_dist_cand  <span class="ot">&lt;-</span> intercept <span class="sc">+</span> slope <span class="sc">*</span> pair_lens_cand</span>
-<span id="cb7-45"><a href="#cb7-45" aria-hidden="true" tabindex="-1"></a>    max_osa_cand   <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(pair_lens_cand <span class="sc">&lt;=</span> <span class="dv">5</span>, <span class="dv">1</span>, <span class="fu">floor</span>(max_dist_cand <span class="sc">/</span> <span class="fl">0.4</span>))</span>
-<span id="cb7-46"><a href="#cb7-46" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-47"><a href="#cb7-47" aria-hidden="true" tabindex="-1"></a>    keep_local <span class="ot">&lt;-</span> <span class="fu">which</span>(coarse_distances <span class="sc">&lt;=</span> max_osa_cand)</span>
-<span id="cb7-48"><a href="#cb7-48" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(keep_local) <span class="sc">==</span> <span class="dv">0</span>) {</span>
-<span id="cb7-49"><a href="#cb7-49" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(<span class="at">matched_answer =</span> <span class="cn">NULL</span>, <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>, <span class="at">distance =</span> <span class="cn">NA_real_</span>))</span>
-<span id="cb7-50"><a href="#cb7-50" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb7-51"><a href="#cb7-51" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-52"><a href="#cb7-52" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(keep_local) <span class="sc">&gt;</span> <span class="dv">100</span>) {</span>
-<span id="cb7-53"><a href="#cb7-53" aria-hidden="true" tabindex="-1"></a>        keep_local <span class="ot">&lt;-</span> keep_local[<span class="fu">order</span>(coarse_distances[keep_local])[<span class="dv">1</span><span class="sc">:</span><span class="dv">100</span>]]</span>
-<span id="cb7-54"><a href="#cb7-54" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb7-55"><a href="#cb7-55" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-56"><a href="#cb7-56" aria-hidden="true" tabindex="-1"></a>    shortlist_answers          <span class="ot">&lt;-</span> candidate_answers[keep_local]</span>
-<span id="cb7-57"><a href="#cb7-57" aria-hidden="true" tabindex="-1"></a>    shortlist_osa              <span class="ot">&lt;-</span> coarse_distances[keep_local]</span>
-<span id="cb7-58"><a href="#cb7-58" aria-hidden="true" tabindex="-1"></a>    shortlist_original_indices <span class="ot">&lt;-</span> candidate_indices[keep_local]</span>
-<span id="cb7-59"><a href="#cb7-59" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-60"><a href="#cb7-60" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 5. Fine Filter + Threshold Evaluation</span></span>
-<span id="cb7-61"><a href="#cb7-61" aria-hidden="true" tabindex="-1"></a>    fine_distances <span class="ot">&lt;-</span> <span class="fu">sapply</span>(shortlist_answers, <span class="cf">function</span>(ans) {</span>
-<span id="cb7-62"><a href="#cb7-62" aria-hidden="true" tabindex="-1"></a>        <span class="fu">kb_edit_distance</span>(clean_input, ans, dist_matrix)</span>
-<span id="cb7-63"><a href="#cb7-63" aria-hidden="true" tabindex="-1"></a>    })</span>
-<span id="cb7-64"><a href="#cb7-64" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-65"><a href="#cb7-65" aria-hidden="true" tabindex="-1"></a>    pair_lens <span class="ot">&lt;-</span> <span class="fu">pmin</span>(total_len, <span class="fu">nchar</span>(shortlist_answers))</span>
-<span id="cb7-66"><a href="#cb7-66" aria-hidden="true" tabindex="-1"></a>    max_dist_vec <span class="ot">&lt;-</span> intercept <span class="sc">+</span> slope <span class="sc">*</span> pair_lens</span>
-<span id="cb7-67"><a href="#cb7-67" aria-hidden="true" tabindex="-1"></a>    max_osa_vec  <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(pair_lens <span class="sc">&lt;=</span> <span class="dv">5</span>, <span class="dv">1</span>, <span class="cn">Inf</span>)</span>
-<span id="cb7-68"><a href="#cb7-68" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-69"><a href="#cb7-69" aria-hidden="true" tabindex="-1"></a>    valid_idx <span class="ot">&lt;-</span> <span class="fu">which</span>(fine_distances <span class="sc">&lt;=</span> max_dist_vec <span class="sc">&amp;</span> shortlist_osa <span class="sc">&lt;=</span> max_osa_vec)</span>
-<span id="cb7-70"><a href="#cb7-70" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-71"><a href="#cb7-71" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(valid_idx) <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
-<span id="cb7-72"><a href="#cb7-72" aria-hidden="true" tabindex="-1"></a>        best_valid <span class="ot">&lt;-</span> valid_idx[<span class="fu">which.min</span>(fine_distances[valid_idx])]</span>
-<span id="cb7-73"><a href="#cb7-73" aria-hidden="true" tabindex="-1"></a>        best_original_idx <span class="ot">&lt;-</span> shortlist_original_indices[best_valid]</span>
-<span id="cb7-74"><a href="#cb7-74" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
-<span id="cb7-75"><a href="#cb7-75" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> clean_answers[best_original_idx],</span>
-<span id="cb7-76"><a href="#cb7-76" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;corrected&quot;</span>,</span>
-<span id="cb7-77"><a href="#cb7-77" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">unname</span>(fine_distances[best_valid])</span>
-<span id="cb7-78"><a href="#cb7-78" aria-hidden="true" tabindex="-1"></a>        ))</span>
-<span id="cb7-79"><a href="#cb7-79" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb7-80"><a href="#cb7-80" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-81"><a href="#cb7-81" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">list</span>(<span class="at">matched_answer =</span> <span class="cn">NULL</span>, <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>, <span class="at">distance =</span> <span class="fu">min</span>(fine_distances, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)))</span>
-<span id="cb7-82"><a href="#cb7-82" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb7-28"><a href="#cb7-28" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (total_len <span class="sc">==</span> <span class="dv">0</span>) {</span>
+<span id="cb7-29"><a href="#cb7-29" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-30"><a href="#cb7-30" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="cn">NULL</span>, </span>
+<span id="cb7-31"><a href="#cb7-31" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>, </span>
+<span id="cb7-32"><a href="#cb7-32" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="cn">NA_real_</span>,</span>
+<span id="cb7-33"><a href="#cb7-33" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> <span class="cn">NA_real_</span>,</span>
+<span id="cb7-34"><a href="#cb7-34" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid =</span> <span class="dv">0</span>L</span>
+<span id="cb7-35"><a href="#cb7-35" aria-hidden="true" tabindex="-1"></a>        ))</span>
+<span id="cb7-36"><a href="#cb7-36" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-37"><a href="#cb7-37" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-38"><a href="#cb7-38" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 1. Exact match check (fastest path)</span></span>
+<span id="cb7-39"><a href="#cb7-39" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (clean_input <span class="sc">%in%</span> clean_answers) {</span>
+<span id="cb7-40"><a href="#cb7-40" aria-hidden="true" tabindex="-1"></a>        exact_idx <span class="ot">&lt;-</span> <span class="fu">which</span>(clean_answers <span class="sc">==</span> clean_input)[<span class="dv">1</span>]</span>
+<span id="cb7-41"><a href="#cb7-41" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-42"><a href="#cb7-42" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> clean_answers[exact_idx], </span>
+<span id="cb7-43"><a href="#cb7-43" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;exact&quot;</span>, </span>
+<span id="cb7-44"><a href="#cb7-44" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="dv">0</span>,</span>
+<span id="cb7-45"><a href="#cb7-45" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> <span class="cn">NA_real_</span>,</span>
+<span id="cb7-46"><a href="#cb7-46" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid =</span> <span class="dv">0</span>L</span>
+<span id="cb7-47"><a href="#cb7-47" aria-hidden="true" tabindex="-1"></a>        ))</span>
+<span id="cb7-48"><a href="#cb7-48" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-49"><a href="#cb7-49" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-50"><a href="#cb7-50" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 2. Global distractor veto</span></span>
+<span id="cb7-51"><a href="#cb7-51" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (clean_input <span class="sc">%in%</span> clean_other) {</span>
+<span id="cb7-52"><a href="#cb7-52" aria-hidden="true" tabindex="-1"></a>        exact_idx <span class="ot">&lt;-</span> <span class="fu">which</span>(clean_other <span class="sc">==</span> clean_input)[<span class="dv">1</span>]</span>
+<span id="cb7-53"><a href="#cb7-53" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-54"><a href="#cb7-54" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> clean_other[exact_idx], </span>
+<span id="cb7-55"><a href="#cb7-55" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;reject (dif meaning)&quot;</span>, </span>
+<span id="cb7-56"><a href="#cb7-56" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="dv">0</span>,</span>
+<span id="cb7-57"><a href="#cb7-57" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> <span class="cn">NA_real_</span>,</span>
+<span id="cb7-58"><a href="#cb7-58" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid =</span> <span class="dv">0</span>L</span>
+<span id="cb7-59"><a href="#cb7-59" aria-hidden="true" tabindex="-1"></a>        ))</span>
+<span id="cb7-60"><a href="#cb7-60" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-61"><a href="#cb7-61" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-62"><a href="#cb7-62" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 3. Generous length pruning (handles multi-deletion phrases before exact Step 5 evaluation)</span></span>
+<span id="cb7-63"><a href="#cb7-63" aria-hidden="true" tabindex="-1"></a>    prune_dist <span class="ot">&lt;-</span> <span class="fu">ceiling</span>(<span class="fu">max</span>(<span class="dv">1</span>, intercept <span class="sc">+</span> slope <span class="sc">*</span> (total_len <span class="sc">+</span> <span class="dv">2</span>)))</span>
+<span id="cb7-64"><a href="#cb7-64" aria-hidden="true" tabindex="-1"></a>    answer_lens <span class="ot">&lt;-</span> <span class="fu">nchar</span>(clean_answers)</span>
+<span id="cb7-65"><a href="#cb7-65" aria-hidden="true" tabindex="-1"></a>    length_mask <span class="ot">&lt;-</span> <span class="fu">abs</span>(answer_lens <span class="sc">-</span> total_len) <span class="sc">&lt;=</span> prune_dist</span>
+<span id="cb7-66"><a href="#cb7-66" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-67"><a href="#cb7-67" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="sc">!</span><span class="fu">any</span>(length_mask)) {</span>
+<span id="cb7-68"><a href="#cb7-68" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-69"><a href="#cb7-69" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="cn">NULL</span>, </span>
+<span id="cb7-70"><a href="#cb7-70" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>, </span>
+<span id="cb7-71"><a href="#cb7-71" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="cn">NA_real_</span>,</span>
+<span id="cb7-72"><a href="#cb7-72" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> <span class="cn">NA_real_</span>,</span>
+<span id="cb7-73"><a href="#cb7-73" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid =</span> <span class="dv">0</span>L</span>
+<span id="cb7-74"><a href="#cb7-74" aria-hidden="true" tabindex="-1"></a>        ))</span>
+<span id="cb7-75"><a href="#cb7-75" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-76"><a href="#cb7-76" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-77"><a href="#cb7-77" aria-hidden="true" tabindex="-1"></a>    candidate_answers <span class="ot">&lt;-</span> clean_answers[length_mask]</span>
+<span id="cb7-78"><a href="#cb7-78" aria-hidden="true" tabindex="-1"></a>    candidate_indices <span class="ot">&lt;-</span> <span class="fu">which</span>(length_mask)</span>
+<span id="cb7-79"><a href="#cb7-79" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-80"><a href="#cb7-80" aria-hidden="true" tabindex="-1"></a>        <span class="co"># 4. Exact Coarse Filter (never drops ties)</span></span>
+<span id="cb7-81"><a href="#cb7-81" aria-hidden="true" tabindex="-1"></a>    coarse_distances <span class="ot">&lt;-</span> <span class="fu">stringdist</span>(clean_input, candidate_answers, <span class="at">method =</span> <span class="st">&quot;osa&quot;</span>)</span>
+<span id="cb7-82"><a href="#cb7-82" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-83"><a href="#cb7-83" aria-hidden="true" tabindex="-1"></a>    pair_lens_cand <span class="ot">&lt;-</span> <span class="fu">pmin</span>(total_len, <span class="fu">nchar</span>(candidate_answers))</span>
+<span id="cb7-84"><a href="#cb7-84" aria-hidden="true" tabindex="-1"></a>    max_dist_cand  <span class="ot">&lt;-</span> intercept <span class="sc">+</span> slope <span class="sc">*</span> pair_lens_cand</span>
+<span id="cb7-85"><a href="#cb7-85" aria-hidden="true" tabindex="-1"></a>    max_osa_cand   <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(pair_lens_cand <span class="sc">&lt;=</span> <span class="dv">5</span>, <span class="dv">1</span>, <span class="fu">floor</span>(max_dist_cand <span class="sc">/</span> <span class="fl">0.4</span>))</span>
+<span id="cb7-86"><a href="#cb7-86" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-87"><a href="#cb7-87" aria-hidden="true" tabindex="-1"></a>    keep_local <span class="ot">&lt;-</span> <span class="fu">which</span>(coarse_distances <span class="sc">&lt;=</span> max_osa_cand)</span>
+<span id="cb7-88"><a href="#cb7-88" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(keep_local) <span class="sc">==</span> <span class="dv">0</span>) {</span>
+<span id="cb7-89"><a href="#cb7-89" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-90"><a href="#cb7-90" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="cn">NULL</span>, </span>
+<span id="cb7-91"><a href="#cb7-91" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>, </span>
+<span id="cb7-92"><a href="#cb7-92" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="cn">NA_real_</span>,</span>
+<span id="cb7-93"><a href="#cb7-93" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> <span class="cn">NA_real_</span>,</span>
+<span id="cb7-94"><a href="#cb7-94" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid =</span> <span class="dv">0</span>L</span>
+<span id="cb7-95"><a href="#cb7-95" aria-hidden="true" tabindex="-1"></a>        ))</span>
+<span id="cb7-96"><a href="#cb7-96" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-97"><a href="#cb7-97" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-98"><a href="#cb7-98" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(keep_local) <span class="sc">&gt;</span> <span class="dv">100</span>) {</span>
+<span id="cb7-99"><a href="#cb7-99" aria-hidden="true" tabindex="-1"></a>        keep_local <span class="ot">&lt;-</span> keep_local[<span class="fu">order</span>(coarse_distances[keep_local])[<span class="dv">1</span><span class="sc">:</span><span class="dv">100</span>]]</span>
+<span id="cb7-100"><a href="#cb7-100" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-101"><a href="#cb7-101" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-102"><a href="#cb7-102" aria-hidden="true" tabindex="-1"></a>    shortlist_answers          <span class="ot">&lt;-</span> candidate_answers[keep_local]</span>
+<span id="cb7-103"><a href="#cb7-103" aria-hidden="true" tabindex="-1"></a>    shortlist_osa              <span class="ot">&lt;-</span> coarse_distances[keep_local]</span>
+<span id="cb7-104"><a href="#cb7-104" aria-hidden="true" tabindex="-1"></a>    shortlist_original_indices <span class="ot">&lt;-</span> candidate_indices[keep_local]</span>
+<span id="cb7-105"><a href="#cb7-105" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-106"><a href="#cb7-106" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 5. Fine Filter + Threshold Evaluation</span></span>
+<span id="cb7-107"><a href="#cb7-107" aria-hidden="true" tabindex="-1"></a>    fine_distances <span class="ot">&lt;-</span> <span class="fu">sapply</span>(shortlist_answers, <span class="cf">function</span>(ans) {</span>
+<span id="cb7-108"><a href="#cb7-108" aria-hidden="true" tabindex="-1"></a>        <span class="fu">kb_edit_distance</span>(clean_input, ans, dist_matrix)</span>
+<span id="cb7-109"><a href="#cb7-109" aria-hidden="true" tabindex="-1"></a>    })</span>
+<span id="cb7-110"><a href="#cb7-110" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-111"><a href="#cb7-111" aria-hidden="true" tabindex="-1"></a>    pair_lens <span class="ot">&lt;-</span> <span class="fu">pmin</span>(total_len, <span class="fu">nchar</span>(shortlist_answers))</span>
+<span id="cb7-112"><a href="#cb7-112" aria-hidden="true" tabindex="-1"></a>    max_dist_vec <span class="ot">&lt;-</span> intercept <span class="sc">+</span> slope <span class="sc">*</span> pair_lens</span>
+<span id="cb7-113"><a href="#cb7-113" aria-hidden="true" tabindex="-1"></a>    max_osa_vec  <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(pair_lens <span class="sc">&lt;=</span> <span class="dv">5</span>, <span class="dv">1</span>, <span class="cn">Inf</span>)</span>
+<span id="cb7-114"><a href="#cb7-114" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-115"><a href="#cb7-115" aria-hidden="true" tabindex="-1"></a>    valid_idx <span class="ot">&lt;-</span> <span class="fu">which</span>(fine_distances <span class="sc">&lt;=</span> max_dist_vec <span class="sc">&amp;</span> shortlist_osa <span class="sc">&lt;=</span> max_osa_vec)</span>
+<span id="cb7-116"><a href="#cb7-116" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-117"><a href="#cb7-117" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(valid_idx) <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
+<span id="cb7-118"><a href="#cb7-118" aria-hidden="true" tabindex="-1"></a>        word_ok   <span class="ot">&lt;-</span> <span class="fu">map_lgl</span>(shortlist_answers[valid_idx], \(ans) <span class="fu">passes_word_check</span>(clean_input, ans, dist_matrix, intercept, slope))</span>
+<span id="cb7-119"><a href="#cb7-119" aria-hidden="true" tabindex="-1"></a>        valid_idx <span class="ot">&lt;-</span> valid_idx[word_ok]</span>
+<span id="cb7-120"><a href="#cb7-120" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-121"><a href="#cb7-121" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-122"><a href="#cb7-122" aria-hidden="true" tabindex="-1"></a>    second_best_dist <span class="ot">&lt;-</span> <span class="cf">if</span> (<span class="fu">length</span>(fine_distances) <span class="sc">&gt;=</span> <span class="dv">2</span>) <span class="fu">unname</span>(<span class="fu">sort</span>(fine_distances)[<span class="dv">2</span>]) <span class="cf">else</span> <span class="cn">NA_real_</span></span>
+<span id="cb7-123"><a href="#cb7-123" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-124"><a href="#cb7-124" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(valid_idx) <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
+<span id="cb7-125"><a href="#cb7-125" aria-hidden="true" tabindex="-1"></a>        best_valid <span class="ot">&lt;-</span> valid_idx[<span class="fu">which.min</span>(fine_distances[valid_idx])]</span>
+<span id="cb7-126"><a href="#cb7-126" aria-hidden="true" tabindex="-1"></a>        best_original_idx <span class="ot">&lt;-</span> shortlist_original_indices[best_valid]</span>
+<span id="cb7-127"><a href="#cb7-127" aria-hidden="true" tabindex="-1"></a>        <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-128"><a href="#cb7-128" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> clean_answers[best_original_idx],</span>
+<span id="cb7-129"><a href="#cb7-129" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="st">&quot;corrected&quot;</span>,</span>
+<span id="cb7-130"><a href="#cb7-130" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">unname</span>(fine_distances[best_valid]),</span>
+<span id="cb7-131"><a href="#cb7-131" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> second_best_dist,</span>
+<span id="cb7-132"><a href="#cb7-132" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid =</span> <span class="fu">length</span>(valid_idx)</span>
+<span id="cb7-133"><a href="#cb7-133" aria-hidden="true" tabindex="-1"></a>        ))</span>
+<span id="cb7-134"><a href="#cb7-134" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb7-135"><a href="#cb7-135" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-136"><a href="#cb7-136" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">list</span>(</span>
+<span id="cb7-137"><a href="#cb7-137" aria-hidden="true" tabindex="-1"></a>        <span class="at">matched_answer =</span> <span class="cn">NULL</span>,</span>
+<span id="cb7-138"><a href="#cb7-138" aria-hidden="true" tabindex="-1"></a>        <span class="at">confidence =</span> <span class="st">&quot;rejected&quot;</span>,</span>
+<span id="cb7-139"><a href="#cb7-139" aria-hidden="true" tabindex="-1"></a>        <span class="at">distance =</span> <span class="fu">min</span>(fine_distances, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb7-140"><a href="#cb7-140" aria-hidden="true" tabindex="-1"></a>        <span class="at">second_best_distance =</span> second_best_dist,</span>
+<span id="cb7-141"><a href="#cb7-141" aria-hidden="true" tabindex="-1"></a>        <span class="at">num_valid =</span> <span class="dv">0</span>L</span>
+<span id="cb7-142"><a href="#cb7-142" aria-hidden="true" tabindex="-1"></a>    ))</span>
+<span id="cb7-143"><a href="#cb7-143" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <hr>
@@ -2987,43 +3048,43 @@ window.Quarto = {
 <td style="text-align: right;">1</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">3864</td>
+<td style="text-align: right;">3863</td>
 <td style="text-align: left;">32.1%</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">1</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">6309</td>
-<td style="text-align: left;">52.4%</td>
+<td style="text-align: right;">5608</td>
+<td style="text-align: left;">46.5%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">1</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
-<td style="text-align: right;">1876</td>
-<td style="text-align: left;">15.6%</td>
+<td style="text-align: right;">2578</td>
+<td style="text-align: left;">21.4%</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">2</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">92944</td>
-<td style="text-align: left;">37.1%</td>
+<td style="text-align: right;">90993</td>
+<td style="text-align: left;">36.3%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">2</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">545</td>
+<td style="text-align: right;">520</td>
 <td style="text-align: left;">0.2%</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">2</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
-<td style="text-align: right;">157327</td>
-<td style="text-align: left;">62.7%</td>
+<td style="text-align: right;">159303</td>
+<td style="text-align: left;">63.5%</td>
 </tr>
 </tbody>
 </table>
@@ -3056,17 +3117,19 @@ window.Quarto = {
 <span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a>        <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
 <span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a>        <span class="at">confidence     =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
 <span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a>        <span class="at">distance       =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
-<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a>        <span class="at">prompt_id      =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
-<span id="cb18-22"><a href="#cb18-22" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb18-23"><a href="#cb18-23" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
-<span id="cb18-24"><a href="#cb18-24" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
-<span id="cb18-25"><a href="#cb18-25" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb18-26"><a href="#cb18-26" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(fp_oov_results, <span class="st">&quot;saved/fp_out_autocorrect.csv&quot;</span>)</span>
+<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a>        <span class="at">prompt_id      =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id),</span>
+<span id="cb18-22"><a href="#cb18-22" aria-hidden="true" tabindex="-1"></a>        <span class="at">second_best_distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>second_best_distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
+<span id="cb18-23"><a href="#cb18-23" aria-hidden="true" tabindex="-1"></a>        <span class="at">num_valid            =</span> <span class="fu">map_int</span>(results, \(r) r<span class="sc">$</span>num_valid <span class="sc">%||%</span> <span class="dv">0</span>L)</span>
+<span id="cb18-24"><a href="#cb18-24" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb18-25"><a href="#cb18-25" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
+<span id="cb18-26"><a href="#cb18-26" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
 <span id="cb18-27"><a href="#cb18-27" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb18-28"><a href="#cb18-28" aria-hidden="true" tabindex="-1"></a>fp_oov_results <span class="sc">|&gt;</span></span>
-<span id="cb18-29"><a href="#cb18-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence) <span class="sc">|&gt;</span></span>
-<span id="cb18-30"><a href="#cb18-30" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb18-31"><a href="#cb18-31" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb18-28"><a href="#cb18-28" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(fp_oov_results, <span class="st">&quot;saved/fp_out_autocorrect.csv&quot;</span>)</span>
+<span id="cb18-29"><a href="#cb18-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-30"><a href="#cb18-30" aria-hidden="true" tabindex="-1"></a>fp_oov_results <span class="sc">|&gt;</span></span>
+<span id="cb18-31"><a href="#cb18-31" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence) <span class="sc">|&gt;</span></span>
+<span id="cb18-32"><a href="#cb18-32" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb18-33"><a href="#cb18-33" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
@@ -3080,13 +3143,13 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">corrected</td>
-<td style="text-align: right;">15008</td>
-<td style="text-align: left;">11.2%</td>
+<td style="text-align: right;">12678</td>
+<td style="text-align: left;">9.5%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">rejected</td>
-<td style="text-align: right;">118655</td>
-<td style="text-align: left;">88.8%</td>
+<td style="text-align: right;">120985</td>
+<td style="text-align: left;">90.5%</td>
 </tr>
 </tbody>
 </table>
@@ -3114,22 +3177,24 @@ window.Quarto = {
 <span id="cb19-14"><a href="#cb19-14" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
 <span id="cb19-15"><a href="#cb19-15" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
 <span id="cb19-16"><a href="#cb19-16" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
-<span id="cb19-17"><a href="#cb19-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">prompt_id =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
-<span id="cb19-18"><a href="#cb19-18" aria-hidden="true" tabindex="-1"></a>        )</span>
-<span id="cb19-19"><a href="#cb19-19" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
-<span id="cb19-20"><a href="#cb19-20" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
-<span id="cb19-21"><a href="#cb19-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb19-22"><a href="#cb19-22" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(msr_test, <span class="st">&quot;saved/msr_autocorrect.csv&quot;</span>)</span>
+<span id="cb19-17"><a href="#cb19-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">prompt_id =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id),</span>
+<span id="cb19-18"><a href="#cb19-18" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>second_best_distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
+<span id="cb19-19"><a href="#cb19-19" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid            =</span> <span class="fu">map_int</span>(results, \(r) r<span class="sc">$</span>num_valid <span class="sc">%||%</span> <span class="dv">0</span>L)</span>
+<span id="cb19-20"><a href="#cb19-20" aria-hidden="true" tabindex="-1"></a>        )</span>
+<span id="cb19-21"><a href="#cb19-21" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
+<span id="cb19-22"><a href="#cb19-22" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
 <span id="cb19-23"><a href="#cb19-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb19-24"><a href="#cb19-24" aria-hidden="true" tabindex="-1"></a>msr_test <span class="sc">|&gt;</span></span>
-<span id="cb19-25"><a href="#cb19-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
-<span id="cb19-26"><a href="#cb19-26" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> fix,</span>
-<span id="cb19-27"><a href="#cb19-27" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> typo <span class="sc">%in%</span> all_clean_answers</span>
-<span id="cb19-28"><a href="#cb19-28" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
-<span id="cb19-29"><a href="#cb19-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(is_real_word) <span class="sc">|&gt;</span></span>
-<span id="cb19-30"><a href="#cb19-30" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence, is_correct) <span class="sc">|&gt;</span></span>
-<span id="cb19-31"><a href="#cb19-31" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb19-32"><a href="#cb19-32" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb19-24"><a href="#cb19-24" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(msr_test, <span class="st">&quot;saved/msr_autocorrect.csv&quot;</span>)</span>
+<span id="cb19-25"><a href="#cb19-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-26"><a href="#cb19-26" aria-hidden="true" tabindex="-1"></a>msr_test <span class="sc">|&gt;</span></span>
+<span id="cb19-27"><a href="#cb19-27" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb19-28"><a href="#cb19-28" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> fix,</span>
+<span id="cb19-29"><a href="#cb19-29" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> typo <span class="sc">%in%</span> all_clean_answers</span>
+<span id="cb19-30"><a href="#cb19-30" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb19-31"><a href="#cb19-31" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(is_real_word) <span class="sc">|&gt;</span></span>
+<span id="cb19-32"><a href="#cb19-32" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence, is_correct) <span class="sc">|&gt;</span></span>
+<span id="cb19-33"><a href="#cb19-33" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb19-34"><a href="#cb19-34" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
@@ -3147,15 +3212,15 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">85</td>
-<td style="text-align: left;">9.4%</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: left;">8.8%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">683</td>
-<td style="text-align: left;">75.8%</td>
+<td style="text-align: right;">636</td>
+<td style="text-align: left;">70.6%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">FALSE</td>
@@ -3168,8 +3233,8 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
-<td style="text-align: right;">125</td>
-<td style="text-align: left;">13.9%</td>
+<td style="text-align: right;">178</td>
+<td style="text-align: left;">19.8%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">TRUE</td>
@@ -3212,22 +3277,24 @@ window.Quarto = {
 <span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
 <span id="cb20-15"><a href="#cb20-15" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
 <span id="cb20-16"><a href="#cb20-16" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
-<span id="cb20-17"><a href="#cb20-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">prompt_id =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id)</span>
-<span id="cb20-18"><a href="#cb20-18" aria-hidden="true" tabindex="-1"></a>        )</span>
-<span id="cb20-19"><a href="#cb20-19" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
-<span id="cb20-20"><a href="#cb20-20" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
-<span id="cb20-21"><a href="#cb20-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-22"><a href="#cb20-22" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(github_test, <span class="st">&quot;saved/github_autocorrect.csv&quot;</span>)</span>
+<span id="cb20-17"><a href="#cb20-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">prompt_id =</span> <span class="fu">first</span>(x<span class="sc">$</span>prompt_id),</span>
+<span id="cb20-18"><a href="#cb20-18" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>second_best_distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
+<span id="cb20-19"><a href="#cb20-19" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid            =</span> <span class="fu">map_int</span>(results, \(r) r<span class="sc">$</span>num_valid <span class="sc">%||%</span> <span class="dv">0</span>L)</span>
+<span id="cb20-20"><a href="#cb20-20" aria-hidden="true" tabindex="-1"></a>        )</span>
+<span id="cb20-21"><a href="#cb20-21" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
+<span id="cb20-22"><a href="#cb20-22" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
 <span id="cb20-23"><a href="#cb20-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-24"><a href="#cb20-24" aria-hidden="true" tabindex="-1"></a>github_test <span class="sc">|&gt;</span></span>
-<span id="cb20-25"><a href="#cb20-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
-<span id="cb20-26"><a href="#cb20-26" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> correction,</span>
-<span id="cb20-27"><a href="#cb20-27" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> typo <span class="sc">%in%</span> all_clean_answers</span>
-<span id="cb20-28"><a href="#cb20-28" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
-<span id="cb20-29"><a href="#cb20-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(is_real_word) <span class="sc">|&gt;</span></span>
-<span id="cb20-30"><a href="#cb20-30" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence, is_correct) <span class="sc">|&gt;</span></span>
-<span id="cb20-31"><a href="#cb20-31" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb20-32"><a href="#cb20-32" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb20-24"><a href="#cb20-24" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(github_test, <span class="st">&quot;saved/github_autocorrect.csv&quot;</span>)</span>
+<span id="cb20-25"><a href="#cb20-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-26"><a href="#cb20-26" aria-hidden="true" tabindex="-1"></a>github_test <span class="sc">|&gt;</span></span>
+<span id="cb20-27"><a href="#cb20-27" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb20-28"><a href="#cb20-28" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> correction,</span>
+<span id="cb20-29"><a href="#cb20-29" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> typo <span class="sc">%in%</span> all_clean_answers</span>
+<span id="cb20-30"><a href="#cb20-30" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb20-31"><a href="#cb20-31" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(is_real_word) <span class="sc">|&gt;</span></span>
+<span id="cb20-32"><a href="#cb20-32" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence, is_correct) <span class="sc">|&gt;</span></span>
+<span id="cb20-33"><a href="#cb20-33" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb20-34"><a href="#cb20-34" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
@@ -3252,8 +3319,8 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">362</td>
-<td style="text-align: left;">83.6%</td>
+<td style="text-align: right;">349</td>
+<td style="text-align: left;">80.6%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">FALSE</td>
@@ -3266,8 +3333,8 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
-<td style="text-align: right;">58</td>
-<td style="text-align: left;">13.4%</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: left;">16.4%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">TRUE</td>
@@ -3309,22 +3376,24 @@ window.Quarto = {
 <span id="cb21-14"><a href="#cb21-14" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(</span>
 <span id="cb21-15"><a href="#cb21-15" aria-hidden="true" tabindex="-1"></a>            <span class="at">matched_answer =</span> <span class="fu">map_chr</span>(results, \(r) r<span class="sc">$</span>matched_answer <span class="sc">%||%</span> <span class="cn">NA_character_</span>),</span>
 <span id="cb21-16"><a href="#cb21-16" aria-hidden="true" tabindex="-1"></a>            <span class="at">confidence =</span> <span class="fu">map_chr</span>(results, <span class="st">&quot;confidence&quot;</span>),</span>
-<span id="cb21-17"><a href="#cb21-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>)</span>
-<span id="cb21-18"><a href="#cb21-18" aria-hidden="true" tabindex="-1"></a>        )</span>
-<span id="cb21-19"><a href="#cb21-19" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
-<span id="cb21-20"><a href="#cb21-20" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
-<span id="cb21-21"><a href="#cb21-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb21-22"><a href="#cb21-22" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(multi_test, <span class="st">&quot;saved/nlpaug_multi_autocorrect.csv&quot;</span>)</span>
+<span id="cb21-17"><a href="#cb21-17" aria-hidden="true" tabindex="-1"></a>            <span class="at">distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
+<span id="cb21-18"><a href="#cb21-18" aria-hidden="true" tabindex="-1"></a>            <span class="at">second_best_distance =</span> <span class="fu">map_dbl</span>(results, \(r) r<span class="sc">$</span>second_best_distance <span class="sc">%||%</span> <span class="cn">NA_real_</span>),</span>
+<span id="cb21-19"><a href="#cb21-19" aria-hidden="true" tabindex="-1"></a>            <span class="at">num_valid            =</span> <span class="fu">map_int</span>(results, \(r) r<span class="sc">$</span>num_valid <span class="sc">%||%</span> <span class="dv">0</span>L)</span>
+<span id="cb21-20"><a href="#cb21-20" aria-hidden="true" tabindex="-1"></a>        )</span>
+<span id="cb21-21"><a href="#cb21-21" aria-hidden="true" tabindex="-1"></a>}) <span class="sc">|&gt;</span></span>
+<span id="cb21-22"><a href="#cb21-22" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bind_rows</span>()</span>
 <span id="cb21-23"><a href="#cb21-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb21-24"><a href="#cb21-24" aria-hidden="true" tabindex="-1"></a>multi_test <span class="sc">|&gt;</span></span>
-<span id="cb21-25"><a href="#cb21-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
-<span id="cb21-26"><a href="#cb21-26" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> answer,</span>
-<span id="cb21-27"><a href="#cb21-27" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> nlpaug_typo <span class="sc">%in%</span> all_clean_answers</span>
-<span id="cb21-28"><a href="#cb21-28" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
-<span id="cb21-29"><a href="#cb21-29" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(is_real_word) <span class="sc">|&gt;</span></span>
-<span id="cb21-30"><a href="#cb21-30" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence, is_correct) <span class="sc">|&gt;</span></span>
-<span id="cb21-31"><a href="#cb21-31" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb21-32"><a href="#cb21-32" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb21-24"><a href="#cb21-24" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(multi_test, <span class="st">&quot;saved/nlpaug_multi_autocorrect.csv&quot;</span>)</span>
+<span id="cb21-25"><a href="#cb21-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-26"><a href="#cb21-26" aria-hidden="true" tabindex="-1"></a>multi_test <span class="sc">|&gt;</span></span>
+<span id="cb21-27"><a href="#cb21-27" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(</span>
+<span id="cb21-28"><a href="#cb21-28" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_correct =</span> matched_answer <span class="sc">==</span> answer,</span>
+<span id="cb21-29"><a href="#cb21-29" aria-hidden="true" tabindex="-1"></a>        <span class="at">is_real_word =</span> nlpaug_typo <span class="sc">%in%</span> all_clean_answers</span>
+<span id="cb21-30"><a href="#cb21-30" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb21-31"><a href="#cb21-31" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(is_real_word) <span class="sc">|&gt;</span></span>
+<span id="cb21-32"><a href="#cb21-32" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(confidence, is_correct) <span class="sc">|&gt;</span></span>
+<span id="cb21-33"><a href="#cb21-33" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">pct =</span> scales<span class="sc">::</span><span class="fu">percent</span>(n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">accuracy =</span> <span class="fl">0.1</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb21-34"><a href="#cb21-34" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
@@ -3342,15 +3411,15 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">282</td>
-<td style="text-align: left;">74.2%</td>
+<td style="text-align: right;">214</td>
+<td style="text-align: left;">56.3%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
-<td style="text-align: right;">98</td>
-<td style="text-align: left;">25.8%</td>
+<td style="text-align: right;">166</td>
+<td style="text-align: left;">43.7%</td>
 </tr>
 </tbody>
 </table>
@@ -3429,8 +3498,8 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">362</td>
-<td style="text-align: left;">83.6%</td>
+<td style="text-align: right;">349</td>
+<td style="text-align: left;">80.6%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">GitHub Typo Corpus</td>
@@ -3445,8 +3514,8 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
-<td style="text-align: right;">58</td>
-<td style="text-align: left;">13.4%</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: left;">16.4%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">GitHub Typo Corpus</td>
@@ -3469,16 +3538,16 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">FALSE</td>
-<td style="text-align: right;">85</td>
-<td style="text-align: left;">9.4%</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: left;">8.8%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">683</td>
-<td style="text-align: left;">75.8%</td>
+<td style="text-align: right;">636</td>
+<td style="text-align: left;">70.6%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
@@ -3493,8 +3562,8 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
-<td style="text-align: right;">125</td>
-<td style="text-align: left;">13.9%</td>
+<td style="text-align: right;">178</td>
+<td style="text-align: left;">19.8%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
@@ -3517,16 +3586,16 @@ window.Quarto = {
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
-<td style="text-align: right;">282</td>
-<td style="text-align: left;">74.2%</td>
+<td style="text-align: right;">214</td>
+<td style="text-align: left;">56.3%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Multi-Word (nlpaug)</td>
 <td style="text-align: left;">FALSE</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
-<td style="text-align: right;">98</td>
-<td style="text-align: left;">25.8%</td>
+<td style="text-align: right;">166</td>
+<td style="text-align: left;">43.7%</td>
 </tr>
 </tbody>
 </table>
@@ -3581,7 +3650,7 @@ window.Quarto = {
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
 <td style="text-align: right;">14</td>
-<td style="text-align: left;">55.2%</td>
+<td style="text-align: left;">53.6%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">GitHub Typo Corpus</td>
@@ -3602,7 +3671,7 @@ window.Quarto = {
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
 <td style="text-align: right;">14</td>
-<td style="text-align: left;">13.1%</td>
+<td style="text-align: left;">14.7%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
@@ -3616,7 +3685,7 @@ window.Quarto = {
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
 <td style="text-align: right;">11</td>
-<td style="text-align: left;">72.8%</td>
+<td style="text-align: left;">66.0%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">MSR Keystroke Pairs</td>
@@ -3637,21 +3706,21 @@ window.Quarto = {
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
 <td style="text-align: right;">11</td>
-<td style="text-align: left;">6.6%</td>
+<td style="text-align: left;">13.5%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Multi-Word (nlpaug)</td>
 <td style="text-align: left;">corrected</td>
 <td style="text-align: left;">TRUE</td>
 <td style="text-align: right;">17</td>
-<td style="text-align: left;">81.4%</td>
+<td style="text-align: left;">58.8%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Multi-Word (nlpaug)</td>
 <td style="text-align: left;">rejected</td>
 <td style="text-align: left;">NA</td>
 <td style="text-align: right;">17</td>
-<td style="text-align: left;">18.6%</td>
+<td style="text-align: left;">41.2%</td>
 </tr>
 </tbody>
 </table>
@@ -3684,26 +3753,26 @@ window.Quarto = {
 <tr class="odd">
 <td style="text-align: left;">Archive Collisions (No Veto)</td>
 <td style="text-align: left;">corrected</td>
-<td style="text-align: right;">103662</td>
-<td style="text-align: left;">39.4%</td>
+<td style="text-align: right;">100984</td>
+<td style="text-align: left;">38.4%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Archive Collisions (No Veto)</td>
 <td style="text-align: left;">rejected</td>
-<td style="text-align: right;">159203</td>
-<td style="text-align: left;">60.6%</td>
+<td style="text-align: right;">161881</td>
+<td style="text-align: left;">61.6%</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">OOV OSA &lt;= 2 Near-Misses</td>
 <td style="text-align: left;">corrected</td>
-<td style="text-align: right;">15008</td>
-<td style="text-align: left;">11.2%</td>
+<td style="text-align: right;">12678</td>
+<td style="text-align: left;">9.5%</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">OOV OSA &lt;= 2 Near-Misses</td>
 <td style="text-align: left;">rejected</td>
-<td style="text-align: right;">118655</td>
-<td style="text-align: left;">88.8%</td>
+<td style="text-align: right;">120985</td>
+<td style="text-align: left;">90.5%</td>
 </tr>
 </tbody>
 </table>
@@ -3715,7 +3784,7 @@ window.Quarto = {
 <section id="thoughts-limitations-future-work" class="level2" data-number="8">
 <h2 data-number="8" class="anchored" data-anchor-id="thoughts-limitations-future-work"><span class="header-section-number">8</span> Thoughts, Limitations &amp; Future Work</h2>
 <ul>
-<li><strong>Global Distractor Veto vs. Over-Blocking:</strong> Adding high-frequency English words (<code>wordfreq</code> top 20k) and dropping <code>&quot;deep cut&quot;</code> / <code>&quot;krillion&quot;</code> tiers from <code>clean_other</code> sharply reduced false corrections on common words (<code>&quot;full&quot;</code>, <code>&quot;none&quot;</code>, <code>&quot;hear&quot;</code>) while recovering real typos previously blocked by niche aliases (<code>&quot;fae&quot;</code> → <code>&quot;face&quot;</code>). On hard out-of-vocabulary <code>OSA &lt;= 2</code> near-misses (<code>fp_oov_results</code>), the edit-distance rules alone still rejected <strong>88.8%</strong> (<code>118,655 / 133,663</code>), letting only <strong>11.2</strong> (<code>15,008</code>) through.</li>
+<li><strong>Global Distractor Veto vs. Over-Blocking:</strong> Adding high-frequency English words (<code>wordfreq</code> top 20k) and dropping <code>&quot;deep cut&quot;</code> / <code>&quot;krillion&quot;</code> tiers from <code>clean_other</code> sharply reduced false corrections on common words (<code>&quot;full&quot;</code>, <code>&quot;none&quot;</code>, <code>&quot;hear&quot;</code>) while recovering real typos previously blocked by niche aliases (<code>&quot;fae&quot;</code> → <code>&quot;face&quot;</code>). On hard out-of-vocabulary <code>OSA &lt;= 2</code> near-misses (<code>fp_oov_results</code>), the edit-distance rules alone still rejected <strong>88.8%</strong> (<code>118,655 / 133,663</code>), letting only <strong>11.2%</strong> (<code>15,008</code>) through.</li>
 <li><strong>Exact Shortlist &amp; Tie-Breaking in Huge Prompts:</strong> Filtering candidates by the exact <code>0.4 * OSA &lt;= max_dist(L)</code> lower bound avoids arbitrary top-15 tie drops in prompts with thousands of short answers, and pre-sorting <code>clean_answers</code> by <code>points</code> ascending (via <code>prep_prompt_answers()</code>) breaks ties in favor of common answers over obscure ones.</li>
 <li><strong>Phonetic &amp; Orthographic Errors:</strong> Keyboard distance excels on motor slips (<code>&quot;s4ephen colbret&quot;</code> → <code>&quot;stephen colbert&quot;</code>) but cannot rescue pronunciation-based misspellings like <code>&quot;fuschia&quot;</code> → <code>&quot;fuchsia&quot;</code>. Adding Double Metaphone as a secondary discount (guarded by <code>clean_other</code> to prevent homophones like <code>&quot;bear&quot;</code>/<code>&quot;bare&quot;</code>) is a natural next improvement.</li>
 <li><strong>Keyboard Layouts &amp; Singular/Plural Variants:</strong> Users on mobile swipe or non-QWERTY layouts (e.g., Dvorak, AZERTY) won’t follow QWERTY adjacency weights, and singular/plural pairs (<code>&quot;dogs&quot;</code> vs <code>&quot;dog&quot;</code>) can still trigger <code>&quot;reject (dif meaning)&quot;</code> if the plural appeared in another prompt.</li>

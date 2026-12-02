@@ -1,0 +1,74 @@
+```{r}
+library(tidyverse)
+library(stringdist)
+```
+
+```{r}
+fp_oov_results <- read_csv(file = "saved/fp_out_autocorrect.csv")
+```
+
+```{r}
+fp_oov_analysis <- fp_oov_results |>
+    mutate(
+        input_len = nchar(oov_input),
+        match_len = nchar(matched_answer),
+        osa_dist  = if_else(
+            confidence == "corrected",
+            stringdist(oov_input, matched_answer, method = "osa"),
+            NA_real_
+        )
+    )
+```
+
+```{r}
+fp_oov_analysis |>
+    group_by(prompt_id) |>
+    summarize(
+        n_total = n(),
+        n_fp = sum(confidence == "corrected"),
+        fp_rate = n_fp / n_total,
+        .groups = "drop"
+    ) |>
+    ggplot(aes(x = reorder(prompt_id, fp_rate), y = fp_rate, size = n_fp)) +
+    geom_point(color = "steelblue") +
+    coord_flip() +
+    scale_y_continuous(labels = scales::percent) +
+    labs(title = "OOV False-Positive Rate by Prompt", x = NULL, y = "FP Rate", size = "FP Count") +
+    theme_minimal()
+```
+
+```{r}
+fp_oov_analysis |>
+    filter(input_len <= 25) |>
+    group_by(input_len) |>
+    summarize(
+        n_total = n(),
+        fp_rate = mean(confidence == "corrected"),
+        .groups = "drop"
+    ) |>
+    ggplot(aes(x = input_len, y = fp_rate)) +
+    geom_col(fill = "coral") +
+    scale_y_continuous(labels = scales::percent) +
+    labs(title = "OOV False-Positive Rate by Input Length", x = "Input Length (chars)", y = "FP Rate") +
+    theme_minimal()
+```
+
+```{r}
+fp_oov_analysis |>
+    filter(confidence == "corrected", !is.na(osa_dist)) |>
+    mutate(osa_group = if_else(osa_dist >= 3, "3+", as.character(osa_dist))) |>
+    ggplot(aes(x = distance)) +
+    geom_histogram(binwidth = 0.1, fill = "midnightblue", color = "white") +
+    facet_wrap(~ osa_group, scales = "free_y", labeller = label_both) +
+    labs(title = "Keyboard Distance of OOV False Positives by OSA Edit Distance", x = "kb_dist", y = "Count") +
+    theme_minimal()
+```
+
+```{r}
+set.seed(42)
+fp_oov_analysis |>
+    filter(confidence == "corrected", input_len >= 9) |>
+    slice_sample(n = 30) |>
+    select(prompt_id, oov_input, matched_answer, osa_dist, distance) |>
+    knitr::kable()
+```
