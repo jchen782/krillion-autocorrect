@@ -604,6 +604,25 @@ bind_rows(
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     ungroup() |>
     knitr::kable()
+
+bind_rows(
+    msr_test    |> transmute(dataset = "MSR Keystroke Pairs", confidence, is_correct = matched_answer == fix, prompt_id),
+    github_test |> transmute(dataset = "GitHub Typo Corpus",  confidence, is_correct = matched_answer == correction, prompt_id),
+    multi_test  |> transmute(dataset = "Multi-Word (nlpaug)", confidence, is_correct = matched_answer == answer, prompt_id)
+) |>
+    count(dataset, prompt_id, confidence, is_correct) |>
+    group_by(dataset, prompt_id) |>
+    mutate(prompt_pct = n / sum(n)) |>
+    ungroup() |>
+    group_by(dataset) |>
+    complete(prompt_id, nesting(confidence, is_correct), fill = list(n = 0, prompt_pct = 0)) |>
+    group_by(dataset, confidence, is_correct) |>
+    summarize(
+        prompts = n_distinct(prompt_id),
+        macro_pct = scales::percent(mean(prompt_pct), accuracy = 0.1),
+        .groups = "drop"
+    ) |>
+    knitr::kable()
 ```
 
 ---
