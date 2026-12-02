@@ -1,4 +1,28 @@
+---
+title: "Custom Autocorrect"
+last-modified: "2026-12-02"
+format: 
+    html:
+        toc: true
+        toc-depth: 3
+        number-sections: true
+        theme: cosmo
+        code-fold: true
+        embed-resources: true
+    pdf:
+        documentclass: article
+        geometry: margin=1in
+
+execute:
+    echo: true
+    warning: false
+    message: false
+---
+
 ```{r}
+#| message: false
+#| label: loading-packages
+
 library(tidyverse)
 library(stringi)
 library(stringdist)
@@ -6,13 +30,21 @@ library(reticulate)
 library(yyjsonr)
 ```
 
+
+## Global Lexicon
 ```{python}
+#| message: false
+#| label: most-common-en-words
+
 import wordfreq
 
 common_words = wordfreq.top_n_list("en", 20000)
 ```
 
 ```{r}
+#| message: false
+#| label: str-cleaning-and-global-lexicon
+
 normalize_str <- function(x) {
     clean_x <- x |>
         stri_trans_nfc() |>
@@ -34,27 +66,20 @@ krillion_data <- read_csv("/Users/joshuachen/krillion/saved/krillion_responses.c
 all_clean_answers <- unique(normalize_str(c(krillion_data |> filter(tier != "deep cut", tier != "krillion") |> pull(answer), py$common_words)))
 ```
 
-```{r}
-# wiki_titles <- read_lines(file = "/Users/joshuachen/Documents/enwiki-latest-all-titles-in-ns0", progress = show_progress()) 
-# print("file read")
-# wiki_titles <- data.frame(name = wiki_titles)
-```
 
+## Key Distances & Wagner-Fischer
 ```{r}
-# krill_answers <- krillion_data |>
-#     distinct(answer) |>
-#     select(answer) |>
-#     full_join(wiki_titles, by = join_by("answer" == "name"))
+#| label: key-distance-matrix
 
-# rm(krillion_data, wiki_titles)
-```
-
-```{r}
 dist_matrix <- readRDS("keyboards/qwerty_matrix.rds")
 dist_matrix <- dist_matrix * 0.4
+
+colnames(dist_matrix)
 ```
 
 ```{r}
+#| label: kb-edit-distance-funct
+
 kb_edit_distance <- function(a, b, key_cost, indel = 1, sub_cap = 1.2, transpose = 0.5) {
     x <- strsplit(a, "")[[1]]
     y <- strsplit(b, "")[[1]]
@@ -80,22 +105,35 @@ kb_edit_distance <- function(a, b, key_cost, indel = 1, sub_cap = 1.2, transpose
 }
 ```
 
+
+## Krillion Archive Sample
 ```{r}
+#| label: sample-krillion-prompts
+
 set.seed(123)
 sampled_groups <- sample(unique(krillion_data$prompt_id), size = 20)
 
 test_set <- krillion_data |>
     filter(prompt_id %in% sampled_groups) |>
     group_split(prompt_id)
+
+test_set |>
+    bind_rows() |>
+    distinct(prompt_id, prompt_txt)
 ```
 
+
+## False Positive Checks
 ```{python}
+#| label: symspell-rapid-deletion-check
+#| output: false
+
 from symspellpy import SymSpell, Verbosity
 
 sym_spell = SymSpell(max_dictionary_edit_distance=2, prefix_length=7)
 for term in r.all_clean_answers:
     if term:
-        sym_spell.create_dictionary_entry(term, 1)
+        _ = sym_spell.create_dictionary_entry(term, 1)
 
 def symspell_check(text):
     matches = sym_spell.lookup(
@@ -108,6 +146,8 @@ def symspell_check(text):
 ```
 
 ```{r}
+#| label: sample-false-positives
+
 false_positive_set <- map(test_set, function(x) {
     clean_test <- unique(normalize_str(x$answer))
 
@@ -125,6 +165,8 @@ false_positive_set <- map(test_set, function(x) {
 ```
 
 ```{r}
+#| label: false-positive-results
+
 false_positive_kb <- false_positive_set |>
     mutate(
         kb_dist = map2_dbl(key, term, \(a, b) kb_edit_distance(a, b, dist_matrix)),
@@ -137,7 +179,14 @@ false_positive_kb |>
     count(distance, is_kb_near)
 ```
 
+
+## Typo Databases
+### Microsoft Research Spelling-Correction Data
+[download link](https://www.microsoft.com/en-us/download/details.aspx?id=52418)
+
 ```{r}
+#| label: reading-msr-data
+
 msr_typo <- read_tsv(
     "/Users/joshuachen/Downloads/MSR Spelling Correction Data/en_keystroke_pairs.sorted.txt",
     col_names = c("typo", "fix")
@@ -148,9 +197,16 @@ msr_typo <- read_tsv(
         fix = normalize_str(fix)
     ) |>
     filter(typo != "", fix != "", typo != fix)
+
+head(msr_typo, n=10)
 ```
 
+
+### Github Typo Corpus
+[github repo](https://github.com/mhagiwara/github-typo-corpus)
 ```{r}
+#| label: reading-github-typo-data
+
 github_typo <- read_ndjson_file("/Users/joshuachen/Documents/github-typo-corpus.v1.0.0.jsonl") |>
     as_tibble()
 
@@ -192,9 +248,60 @@ github_word_typos <- github_typo_clean |>
     ) |>
     filter(typo != correction, nchar(typo) > 1, nchar(correction) > 1) |>
     count(typo, correction, sort = TRUE)
+
+head(github_word_typos, n=10)
+```
+
+
+### Generating Multi-Word Typos
+```{python}
+#| label: nlpaug-typo-gen
+
+import random
+import numpy as np
+import nlpaug.augmenter.char as nac
+
+random.seed(42)
+np.random.seed(42)
+
+# Each augmenter applies 1 realistic edit to 1 word (or set aug_word_max=2 for harder tests)
+augmenters = [
+    nac.KeyboardAug(aug_char_min=1, aug_char_max=1, aug_word_min=1, aug_word_max=1, include_special_char=False),
+    nac.RandomCharAug(action="swap",   aug_char_min=1, aug_char_max=1, aug_word_min=1, aug_word_max=1),
+    nac.RandomCharAug(action="delete", aug_char_min=1, aug_char_max=1, aug_word_min=1, aug_word_max=1),
+    nac.RandomCharAug(action="insert", aug_char_min=1, aug_char_max=1, aug_word_min=1, aug_word_max=1),
+]
+
+def typo_gen(text):
+    aug = random.choice(augmenters)
+    return aug.augment(text)[0]
 ```
 
 ```{r}
+#| label: generating-multi-word-typos
+
+set.seed(123)
+
+test_multi_typo <- test_set |>
+    bind_rows() |>
+    filter(grepl(" ", answer) == TRUE) |>
+    slice_sample(n = 400) |>
+    rowwise() |>
+    mutate(
+        nlpaug_typo = py$typo_gen(py$typo_gen(answer)) |>
+            normalize_str()
+    ) |>
+    ungroup()
+
+head(test_multi_typo, n=10)
+```
+
+
+## Logistic Regression
+```{r}
+#| label: positive-negative-logistic
+#| execute: false
+
 positives <- msr_typo |>
     distinct(typo, fix) |>
     # Optional: filter to lengths that match your archive (e.g. L <= 15)
@@ -216,6 +323,10 @@ combined <- bind_rows(positives, negatives)
 ```
 
 ```{r}
+#| label: logistic-reg
+#| execute: false
+#| output: false
+
 fit <- glm(is_typo ~ kb_dist + L, data = combined, family = binomial)
 b <- coef(fit)
 
@@ -227,7 +338,11 @@ slope     <- -b["L"] / b["kb_dist"]
 cat(sprintf("max_dist(L) = %.3f + %.3f * L\n", intercept, slope))
 ```
 
+
+## Autocorrect System
 ```{r}
+#| label: autocorrect-function
+
 autocorrect_optimized <- function(input, clean_answers, dist_matrix, clean_other = setdiff(all_clean_answers, clean_answers)) {
     clean_input <- normalize_str(input)
     total_len <- nchar(clean_input)
@@ -251,7 +366,7 @@ autocorrect_optimized <- function(input, clean_answers, dist_matrix, clean_other
     # In Step 2 (Length Pruning): use a generous upper bound based on total_len
     
     # prune_dist <- max(1, intercept + slope * total_len)
-    prune_dist <- max(1, 0.957 + 0.059 * total_len)
+    prune_dist <- ceiling(max(1, 0.957 + 0.059 * (total_len + 2)))
     answer_lens <- nchar(clean_answers)
     length_mask <- abs(answer_lens - total_len) <= prune_dist
 
@@ -296,7 +411,12 @@ autocorrect_optimized <- function(input, clean_answers, dist_matrix, clean_other
 }
 ```
 
+
+## Benchmarking
+### Testing Against Own Archive
 ```{r}
+#| label: false-positive-benchmark
+
 test_df <- bind_rows(test_set)
 
 fp_results <- map(group_split(false_positive_set, prompt_id), function(x) {
@@ -324,7 +444,11 @@ fp_results <- map(group_split(false_positive_set, prompt_id), function(x) {
 fp_results |> count(distance, confidence)
 ```
 
+
+### Testing Against MSR
 ```{r}
+#| label: msr-benchmark
+
 msr_test <- map(test_set, function(x) {
     clean_test <- unique(normalize_str(x$answer))
     clean_other <- setdiff(all_clean_answers, clean_test)
@@ -348,7 +472,11 @@ msr_test <- map(test_set, function(x) {
 write_csv(msr_test, "saved/msr_autocorrect.csv")
 ```
 
+
+### Testing Against Github Typo Corpus
 ```{r}
+#| label: github-benchmark
+
 github_test <- map(test_set, function(x) {
     clean_test <- unique(normalize_str(x$answer))
     clean_other <- setdiff(all_clean_answers, clean_test)
@@ -370,4 +498,31 @@ github_test <- map(test_set, function(x) {
     bind_rows()
 
 write_csv(github_test, "saved/github_autocorrect.csv")
+```
+
+### Tesing Against Multi-Typos
+```{r}
+#| label: nlpaug-multi-benchmark
+
+multi_test <- map(test_set, function(x) {
+    clean_test <- unique(normalize_str(x$answer))
+    clean_other <- setdiff(all_clean_answers, clean_test)
+    # Only test typos whose intended word ("fix") is actually in this prompt
+    prompt_typos <- test_multi_typo |>
+        filter(answer %in% clean_test)
+    if (nrow(prompt_typos) == 0) return(tibble())
+    results <- map(prompt_typos$nlpaug_typo, function(y) {
+        autocorrect_optimized(y, clean_test, dist_matrix, clean_other)
+    })
+    prompt_typos |>
+        mutate(
+            matched_answer = map_chr(results, \(r) r$matched_answer %||% NA_character_),
+            confidence = map_chr(results, "confidence"),
+            distance = map_dbl(results, \(r) r$distance %||% NA_real_),
+            prompt_id = first(x$prompt_id)
+        )
+}) |>
+    bind_rows()
+
+write_csv(multi_test, "saved/nlpaug_multi_autocorrect.csv")
 ```

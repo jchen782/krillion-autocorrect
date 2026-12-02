@@ -1,11 +1,13 @@
 # used ai to generate snippet based on my crappy incoherent code in archive_test
-# also because i lwk only have real-world experience with R
+# also because i lwk only have real-world experience with R (not a cs major at all)
 
+import math
 import re
 import unicodedata
 
 import clavier_lib as clavier
 from rapidfuzz.distance import OSA
+import wordfreq
 
 
 def normalize_str(text: str) -> str:
@@ -27,12 +29,24 @@ def build_key_costs(layout: str = "qwerty", scale: float = 0.4) -> dict[tuple[st
     }
 
 
+def build_global_distractors(
+    archive_answers: list[str],
+    prompt_answers: set[str],
+    top_n_english: int = 20000,
+) -> set[str]:
+    """Combine non-niche archive answers with top common English words, excluding prompt_answers."""
+    common_words = wordfreq.top_n_list("en", top_n_english)
+    normalized = {normalize_str(w) for w in (*archive_answers, *common_words)}
+    normalized.discard("")
+    return normalized - prompt_answers
+
+
 def kb_edit_distance(
     a: str,
     b: str,
     key_cost: dict[tuple[str, str], float],
     indel: float = 1.0,
-    sub_cap: float = 1.0,
+    sub_cap: float = 1.2,
     transpose: float = 0.5,
 ) -> float:
     n, m = len(a), len(b)
@@ -77,8 +91,8 @@ def autocorrect(
     if clean_input in global_distractors:
         return {"matched_answer": clean_input, "confidence": "reject (dif meaning)", "distance": 0.0}
 
-    # 3. Length pruning + fast C++ OSA shortlist
-    prune_dist = max(1.0, intercept + slope * total_len)
+    # 3. Generous length pruning + fast C++ OSA shortlist
+    prune_dist = math.ceil(max(1.0, intercept + slope * (total_len + 2)))
     candidates = [ans for ans in prompt_answers if abs(len(ans) - total_len) <= prune_dist]
     if not candidates:
         return {"matched_answer": None, "confidence": "rejected", "distance": None}
@@ -111,7 +125,9 @@ def autocorrect(
 if __name__ == "__main__":
     key_cost = build_key_costs("qwerty")
     prompt_answers = {"sea donkey", "threebanded sheephead", "spade toothed whale"}
-    global_distractors = {"sea monkey", "full", "none"} - prompt_answers
+    archive_non_niche = ["sea monkey", "guitar", "sitar"]
+    global_distractors = build_global_distractors(archive_non_niche, prompt_answers)
 
     print(autocorrect("sea monkey", prompt_answers, global_distractors, key_cost))
     print(autocorrect("sade tppthed whale", prompt_answers, global_distractors, key_cost))
+    print(autocorrect("full", prompt_answers, global_distractors, key_cost))

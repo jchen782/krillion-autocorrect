@@ -1,1 +1,4 @@
 /.venv
+/autocorrect_report_cache
+/.quarto/
+**/*.quarto_ipynb
