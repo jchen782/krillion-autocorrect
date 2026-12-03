@@ -1,0 +1,10 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Krillion Autocorrect"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home

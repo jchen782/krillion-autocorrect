@@ -1,6 +1,6 @@
 ---
 title: "Custom Autocorrect for Krillion.io"
-last-modified: "2026-12-02"
+last-modified: "2026-12-03"
 format:
     html:
         toc: true
@@ -268,24 +268,45 @@ autocorrect_optimized <- function(
 
 ---
 
-## Evaluation Datasets (20 Prompts)
+## Evaluation Datasets (All Prompts)
 
-The evaluation uses a fixed sample of 20 Krillion prompts (`set.seed(123)`). Each external corpus covers the subset of prompts with matching cases. The archive lexicon is built from the full snapshot, so it can contain answers published after the date of a sampled prompt.
+The typo-recovery benchmarks (`MSR`, `GitHub`, and `Multi-Word`) run across all prompts in the Krillion archive. Each external corpus covers the subset of prompts with matching cases. For runtime efficiency, the SymSpell collision and OOV false-positive benchmarks use a fixed 20-prompt sample (`set.seed(123)`). The archive lexicon is built from the full snapshot, so it can contain answers published after the date of a given prompt.
 
 ```{r}
 #| label: sample-krillion-prompts
 
-set.seed(123)
-sampled_groups <- sample(unique(krillion_data$prompt_id), size = 20)
-
 test_set <- krillion_data |>
-    filter(prompt_id %in% sampled_groups) |>
     group_split(prompt_id)
+
+set.seed(123)
+fp_sampled_groups <- sample(unique(krillion_data$prompt_id), size = 200)
+fp_test_set <- krillion_data |>
+    filter(prompt_id %in% fp_sampled_groups) |>
+    group_split(prompt_id)
+
+fp_test_set |>
+    bind_rows() |>
+    distinct(prompt_id, prompt_txt) |>
+    summarize(total_prompts = n()) |>
+    knitr::kable()
+
+fp_test_set |>
+    bind_rows() |>
+    distinct(prompt_id, prompt_txt) |>
+    slice_head(n = 10) |>
+    knitr::kable(caption = "First 10 Prompts in False Positive Evaluation Set")
 
 test_set |>
     bind_rows() |>
     distinct(prompt_id, prompt_txt) |>
+    summarize(total_prompts = n()) |>
     knitr::kable()
+
+test_set |>
+    bind_rows() |>
+    distinct(prompt_id, prompt_txt) |>
+    slice_head(n = 10) |>
+    knitr::kable(caption = "First 10 Prompts in Evaluation Set")
 ```
 
 ### Archive Collision Pairs (SymSpell)
@@ -317,7 +338,7 @@ def symspell_check(text):
 #| label: sample-false-positives
 #| cache: true
 
-false_positive_set <- map(test_set, function(x) {
+false_positive_set <- map(fp_test_set, function(x) {
     clean_test <- prep_prompt_answers(x)
 
     map(clean_test, py$symspell_check) |>
@@ -329,7 +350,7 @@ false_positive_set <- map(test_set, function(x) {
             prompt_txt = first(x$prompt_txt),
             prompt_id = first(x$prompt_id)
         )
-}) |>
+}, .progress = TRUE) |>
     bind_rows()
 ```
 
@@ -477,7 +498,7 @@ SymSpell finds near neighbors of accepted strings. A guess can be near several a
 archive_guesses <- false_positive_set |>
     distinct(prompt_id, term)
 
-fp_results <- map_dfr(test_set, function(prompt) {
+fp_results <- map_dfr(fp_test_set, function(prompt) {
     clean_test <- prep_prompt_answers(prompt)
     clean_other <- setdiff(all_clean_answers, clean_test)
     guesses <- filter(archive_guesses, prompt_id == first(prompt$prompt_id))
@@ -491,7 +512,7 @@ fp_results <- map_dfr(test_set, function(prompt) {
                 autocorrect_optimized(guess, clean_test, dist_matrix, clean_other)$confidence
             })
         )
-})
+}, .progress = TRUE)
 
 fp_results |>
     pivot_longer(c(without_veto, with_veto), names_to = "lexicon_check", values_to = "outcome") |>
@@ -514,7 +535,7 @@ Here we run `oov_near` (`deep cut` / `krillion` terms within `OSA <= 2` of a pro
 #| cache: true
 #| dependson: autocorrect-function
 
-fp_oov_results <- map(test_set, function(x) {
+fp_oov_results <- map(fp_test_set, function(x) {
     clean_test <- prep_prompt_answers(x)
     clean_other <- setdiff(all_clean_answers, clean_test)
 
@@ -538,10 +559,10 @@ fp_oov_results <- map(test_set, function(x) {
         second_best_distance = map_dbl(results, \(r) r$second_best_distance %||% NA_real_),
         num_valid            = map_int(results, \(r) r$num_valid %||% 0L)
     )
-}) |>
+}, .progress = TRUE) |>
     bind_rows()
 
-write_csv(fp_oov_results, "saved/fp_out_autocorrect.csv")
+write_csv(fp_oov_results, "saved/fp_out_autocorrect_200.csv")
 
 fp_oov_results |>
     count(confidence) |>
@@ -579,7 +600,7 @@ msr_test <- map(test_set, function(x) {
 }) |>
     bind_rows()
 
-write_csv(msr_test, "saved/msr_autocorrect.csv")
+write_csv(msr_test, "saved/msr_autocorrect_all.csv")
 
 msr_test |>
     mutate(
@@ -624,7 +645,7 @@ github_test <- map(test_set, function(x) {
 }) |>
     bind_rows()
 
-write_csv(github_test, "saved/github_autocorrect.csv")
+write_csv(github_test, "saved/github_autocorrect_all.csv")
 
 github_test |>
     mutate(
@@ -667,7 +688,7 @@ multi_test <- map(test_set, function(x) {
 }) |>
     bind_rows()
 
-write_csv(multi_test, "saved/nlpaug_multi_autocorrect.csv")
+write_csv(multi_test, "saved/nlpaug_multi_autocorrect_all.csv")
 
 multi_test |>
     mutate(
@@ -731,7 +752,7 @@ typo_combined |>
         macro_pct = scales::percent(mean(prompt_pct), accuracy = 0.1),
         .groups = "drop"
     ) |>
-    knitr::kable(caption = "Macro-Averaged Results Across Sampled Prompts")
+    knitr::kable(caption = "Macro-Averaged Results Across Prompts")
 
 # False corrections among selected off-prompt guesses.
 bind_rows(

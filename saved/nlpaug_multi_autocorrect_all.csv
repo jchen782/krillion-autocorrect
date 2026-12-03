@@ -1,0 +1,387 @@
+date,prompt_txt,tier,answer,points,prompt_num,prompt_id,nlpaug_typo,matched_answer,confidence,distance,second_best_distance,num_valid
+2026-07-24,Name a Shakespeare play,rare,henry viii,60,7,2026-07-24 7,hery ivii,NA,rejected,1.5,NA,0
+2026-07-30,Name an ancient civilization,rare,akkadian empire,60,7,2026-07-30 7,akadian jempire,NA,rejected,2,NA,0
+2026-08-08,Name a country that no longer exists,deep cut,north vietnam,85,1,2026-08-08 1,north vemtnam,NA,rejected,2,NA,0
+2026-08-08,Name a space mission or program,schooler,apollo 13,30,5,2026-08-08 5,apolo 13,apollo 13,corrected,1,NA,1
+2026-08-08,Name a golfer who has won a major championship,deep cut,inbee park,85,6,2026-08-08 6,inebe prk,NA,rejected,1.5,NA,0
+2026-08-16,Name a sea,rare,adriatic sea,60,2,2026-08-16 2,arixtic sea,NA,rejected,1.5656854249492382,NA,0
+2026-08-21,Name a famous person named Michael,plankton,michael scott,10,5,2026-08-21 5,mitcael scott,NA,rejected,2,NA,0
+2026-08-23,Name a sports movie,deep cut,lady bloodfight,85,6,2026-08-23 6,lady blodofigth,lady bloodfight,corrected,1,NA,1
+2026-08-23,Name a sports movie,deep cut,early man,85,6,2026-08-23 6,aeryl man,early man,corrected,1,NA,1
+2026-08-28,Name a famous museum,deep cut,wallace collection,85,7,2026-08-28 7,wavllace collec tion,wallace collection,corrected,2,NA,1
+2026-08-30,Name a curry,deep cut,moru curry,85,3,2026-08-30 3,m1oru xurry,moru curry,corrected,1.4,NA,1
+2026-09-01,Name an animal whose name starts with B (breeds count too),rare,beluga whale,60,2,2026-09-01 2,beluga hwle,NA,rejected,1.5,NA,0
+2026-09-01,Name an animal whose name starts with B (breeds count too),deep cut,bhutanese raven,85,2,2026-09-01 2,bhuanese arven,bhutanese raven,corrected,1.5,NA,1
+2026-09-01,Name an animal whose name starts with B (breeds count too),deep cut,buru white eye,85,2,2026-09-01 2,bru whtie eye,buru white eye,corrected,1.5,NA,1
+2026-09-01,Name a deep fried food,deep cut,deep fried kool aid,85,3,2026-09-01 3,eep fried kook aid,deep fried kool aid,corrected,1.4,NA,1
+2026-09-01,"Name an American airline (U.S.-based, past or present)",deep cut,south pacific air lines,85,7,2026-09-01 7,outh pacific air linems,south pacific air lines,corrected,2,NA,1
+2026-09-01,"Name an American airline (U.S.-based, past or present)",deep cut,american trans oceanic company,85,7,2026-09-01 7,american tgans oceanic cmopany,american trans oceanic company,corrected,1.0656854249492382,NA,1
+2026-09-03,Name an astronaut or cosmonaut,deep cut,david wolf,85,5,2026-09-03 5,david wlf,david wolf,corrected,1,NA,1
+2026-09-03,Name a block in Minecraft,deep cut,polished basalt,85,6,2026-09-03 6,polihed basalt,polished basalt,corrected,1,NA,1
+2026-09-04,Name a living mammal native to Africa,deep cut,gambian pouched rat,85,2,2026-09-04 2,gambian pouhed rat,gambian pouched rat,corrected,1,NA,1
+2026-09-04,Name a living mammal native to Africa,deep cut,mongoose lemur,85,2,2026-09-04 2,mognoose lmur,mongoose lemur,corrected,1.5,NA,1
+2026-09-04,Name an American fast food chain,deep cut,tony lukes,85,3,2026-09-04 3,tojy lueks,tony lukes,corrected,1.0656854249492382,NA,1
+2026-09-06,Name a Disney song,deep cut,todo puede cambiar,85,4,2026-09-06 4,toeo puede canbiar,todo puede cambiar,corrected,0.8,NA,1
+2026-09-06,Name a Disney song,deep cut,underneath the lovely london sky,85,4,2026-09-06 4,undernath the lovely londno sky,underneath the lovely london sky,corrected,1.5,NA,1
+2026-09-06,Name a type of home or dwelling,deep cut,storybook house,85,6,2026-09-06 6,storybolok hose,NA,rejected,2,NA,0
+2026-09-07,Name a Mario character,deep cut,captain fishook,85,4,2026-09-07 4,cxptain fisjook,captain fishook,corrected,0.9656854249492381,NA,1
+2026-09-08,Name an animal with a shell,deep cut,diamondback terrapin,85,2,2026-09-08 2,diamondback terrrain,NA,rejected,2,NA,0
+2026-09-08,Name a war fought in the 20th century,deep cut,1967 opium war,85,5,2026-09-08 5,1967 opicu war,NA,rejected,2,NA,0
+2026-09-08,Name a war fought in the 20th century,deep cut,first cod war,85,5,2026-09-08 5,i4st cod war,NA,rejected,1.4,NA,0
+2026-09-09,Name a city in California,deep cut,los altos,85,1,2026-09-09 1,los atls,NA,rejected,1.4,NA,0
+2026-09-09,Name a city in California,deep cut,el centro,85,1,2026-09-09 1,el cente9,el centro,corrected,0.8,NA,1
+2026-09-09,Name a carnivorous mammal,deep cut,reunion yellow bat,85,5,2026-09-09 5,reunkon eyllow bat,reunion yellow bat,corrected,0.9,NA,1
+2026-09-10,Name a type of skincare product,deep cut,rice cream,85,3,2026-09-10 3,ri2ce crem,NA,rejected,2,NA,0
+2026-09-10,Name a video game that has earned over $1 billion,deep cut,toon blast,85,4,2026-09-10 4,tob blast,toy blast,corrected,0.894427190999916,NA,1
+2026-09-10,Name a literary genre,deep cut,fashion journalism,85,7,2026-09-10 7,fashion journaljs,NA,rejected,1.5656854249492382,NA,0
+2026-09-11,"Name a sacred text of Christianity, Islam, Judaism, Hinduism, or Buddhism",deep cut,greek gospel of the egyptians,85,2,2026-09-11 2,greek gospel of the egyltians,greek gospel of the egyptians,corrected,0.5656854249492381,NA,1
+2026-09-11,Name a part of the human brain,deep cut,lateral dorsal nucleus,85,5,2026-09-11 5,lateracl dorsal ncleus,lateral dorsal nucleus,corrected,2,NA,1
+2026-09-12,Name a delivery service,deep cut,fresh meal plan,85,2,2026-09-12 2,frseh meal pla,fresh meal plan,corrected,1.5,NA,1
+2026-09-12,Name a word for a huge number (million or bigger),deep cut,nil indian numbering,85,4,2026-09-12 4,nil inrian numberong,nil indian numbering,corrected,0.9656854249492381,NA,1
+2026-09-12,Name a tool you would find in a toolbox,deep cut,speed handle,85,5,2026-09-12 5,speex hanlde,speed handle,corrected,1.0656854249492382,NA,1
+2026-09-13,Name a Google product,deep cut,bare metal solution,85,1,2026-09-13 1,baer metal oslution,bare metal solution,corrected,1,NA,1
+2026-09-13,Name a Google product,deep cut,cloud interconnect,85,1,2026-09-13 1,cloud in terconnec4t,cloud interconnect,corrected,2,NA,1
+2026-09-14,Name a mammal that lives underground,deep cut,chinese bamboo rat,85,2,2026-09-14 2,chines bamobo rat,chinese bamboo rat,corrected,1.5,NA,1
+2026-09-14,Name a mammal that lives underground,deep cut,amur hedgehog,85,2,2026-09-14 2,mafur hedgehog,NA,rejected,1.5,NA,0
+2026-09-14,Name an office supply,deep cut,zip disk,85,5,2026-09-14 5,zip dijs,NA,rejected,2,NA,0
+2026-09-19,Name an area in a school,deep cut,sensory path,85,1,2026-09-19 1,sensomry payh,sensory path,corrected,1.4,NA,1
+2026-09-19,Name an area in a school,deep cut,tech office,85,1,2026-09-19 1,tech ffkce,NA,rejected,1.4,NA,0
+2026-09-19,Name a Queen song,deep cut,through the night,85,4,2026-09-19 4,throucgh the inght,through the night,corrected,1.5,NA,1
+2026-09-20,Name a type of door,deep cut,milk door,85,1,2026-09-20 1,8milk soor,milk door,corrected,1.4,NA,1
+2026-09-23,Name a way to prepare eggs,deep cut,brazo de mercedes,85,1,2026-09-23 1,brazo de mfercedies,NA,rejected,2,NA,0
+2026-09-23,Name a celebrity chef,deep cut,mat follas,85,3,2026-09-23 3,mat oflls,NA,rejected,1.5,NA,0
+2026-09-23,Name a celebrity chef,schooler,emeril lagasse,30,3,2026-09-23 3,emeril algtasse,NA,rejected,1.5,NA,0
+2026-09-23,Name a building material,deep cut,delft tile,85,4,2026-09-23 4,delft trlie,NA,rejected,1.5,NA,0
+2026-09-23,Name a phone carrier,deep cut,aerial communications,85,5,2026-09-23 5,eril communications,NA,rejected,2,NA,0
+2026-09-23,Name a phone carrier,deep cut,handyvertrag de,85,5,2026-09-23 5,hndyvzertrag de,NA,rejected,2,NA,0
+2026-09-24,"Name a US city with over 100,000 people",rare,sterling heights,60,1,2026-09-24 1,sterping heighst,sterling heights,corrected,1.0656854249492382,NA,1
+2026-09-24,Name an animal without the letter A in its name (breeds count too),deep cut,emins gerbil,85,5,2026-09-24 5,emins egrvil,emins gerbil,corrected,0.9,NA,1
+2026-09-24,Name an animal without the letter A in its name (breeds count too),deep cut,junin slender opossum,85,5,2026-09-24 5,junin sleqnder opossum,junin slender opossum,corrected,1,NA,1
+2026-09-24,Name an animal without the letter A in its name (breeds count too),deep cut,indus river dolphin,85,5,2026-09-24 5,indus yrive3 dolphin,NA,rejected,1.5656854249492382,NA,0
+2026-09-24,Name an animal without the letter A in its name (breeds count too),deep cut,sunset lorikeet,85,5,2026-09-24 5,sonuset lorikeet,NA,rejected,1.5,NA,0
+2026-09-24,Name an animal without the letter A in its name (breeds count too),deep cut,bridled titmouse,85,5,2026-09-24 5,bridlrd itmouse,bridled titmouse,corrected,1.4,NA,1
+2026-09-24,Name an animal without the letter A in its name (breeds count too),deep cut,moonshine shrew,85,5,2026-09-24 5,monohine shrew,NA,rejected,1.5,NA,0
+2026-09-25,Name an international airport (must say full name),deep cut,general tunde idiagbon international airport,85,5,2026-09-25 5,general tunde idiagbon itnernational iarport,general tunde idiagbon international airport,corrected,1,NA,1
+2026-09-25,Name a stock trading term,deep cut,turtle trading,85,7,2026-09-25 7,mturtle rading,NA,rejected,2,NA,0
+2026-09-26,Name a deodorant brand,deep cut,leader price,85,2,2026-09-26 2,ldader pric,leader price,corrected,1.4,NA,1
+2026-09-26,Name something with wheels that isn't a vehicle,deep cut,engine hoist,85,3,2026-09-26 3,engfi0ne hoist,NA,rejected,2,NA,0
+2026-09-26,Name a shade of red (pinks don't count),deep cut,signal red,85,4,2026-09-26 4,siagnl red,NA,rejected,2,NA,0
+2026-09-26,Name a shade of red (pinks don't count),deep cut,fluorescent red,85,4,2026-09-26 4,fluoresqchent red,NA,rejected,2,NA,0
+2026-09-26,Name a state or province anywhere in the world (must be officially called a state or province),deep cut,tarnobrzeg voivodeship,85,5,2026-09-26 5,tarnobrzeg v5oivode ship,tarnobrzeg voivodeship,corrected,2,NA,1
+2026-09-26,Name a real-life melee weapon,deep cut,langgai tinggang,85,6,2026-09-26 6,langgai itnggagg,langgai tinggang,corrected,1.0656854249492382,NA,1
+2026-09-27,Name a fruit or vegetable that starts with S,deep cut,sante potato,85,1,2026-09-27 1,samte otato,sante potato,corrected,1.4,NA,1
+2026-09-27,Name a fruit or vegetable that starts with S,deep cut,sandringham apple,85,1,2026-09-27 1,sandrigham spple,sandringham apple,corrected,1.4,NA,1
+2026-09-27,Name a fruit or vegetable that starts with S,deep cut,stokes purple sweet potato,85,1,2026-09-27 1,stokes rpurple eweet potato,stokes purple sweet potato,corrected,1.5656854249492382,NA,1
+2026-09-28,Name something used to block the sun,deep cut,drop down sun visor,85,3,2026-09-28 3,drop down sun viskr,drop down sun visor,corrected,0.5656854249492381,NA,1
+2026-09-28,"Name a part of an airplane, inside or out (anything built in or mounted)",deep cut,lightning protection,85,5,2026-09-28 5,lightning prmotectino,lightning protection,corrected,1.5,NA,1
+2026-09-28,Name a body part people have more than two of (like fingers),deep cut,pseudounipolar neurons,85,6,2026-09-28 6,pseud0unipomlar neurons,pseudounipolar neurons,corrected,1.5656854249492382,NA,1
+2026-09-28,Name a body part people have more than two of (like fingers),deep cut,oxyphil cells,85,6,2026-09-28 6,oypuil cells,NA,rejected,1.5656854249492382,NA,0
+2026-09-29,Name something sold in a tube,deep cut,gel moisturizer,85,1,2026-09-29 1,gel moistur zer,NA,rejected,2,NA,0
+2026-09-29,Name a type of chair,deep cut,swivel recliner,85,3,2026-09-29 3,swivel reclkner,swivel recliner,corrected,0.4,NA,1
+2026-09-29,Name a type of chair,deep cut,ax chair,85,3,2026-09-29 3,ax chzri,ax chair,corrected,0.9,NA,1
+2026-09-29,Name a standard type of insurance policy (all vehicles count as one type),deep cut,livestock insurance,85,4,2026-09-29 4,livestock insurajec,livestock insurance,corrected,1.0656854249492382,NA,1
+2026-09-29,Name a song with over a billion streams on Spotify,deep cut,gata only,85,5,2026-09-29 5,gaat noly,gata only,corrected,1,NA,1
+2026-09-29,Name a song with over a billion streams on Spotify,deep cut,kiss it better,85,5,2026-09-29 5,kiss it begtte,NA,rejected,1.6,NA,0
+2026-09-29,Name a song with over a billion streams on Spotify,rare,happier than ever,60,5,2026-09-29 5,ahppier than e8ver,happier than ever,corrected,1.5,NA,1
+2026-09-29,Name a song with over a billion streams on Spotify,deep cut,numb encore,85,5,2026-09-29 5,umb ecnore,numb encore,corrected,1.5,NA,1
+2026-09-29,Name a song with over a billion streams on Spotify,rare,the lazy song,60,5,2026-09-29 5,the lazh song,the lazy song,corrected,0.4,NA,1
+2026-09-30,Name a power tool,plankton,circular saw,10,4,2026-09-30 4,cyirular saw,NA,rejected,2,NA,0
+2026-10-01,Name a music festival,deep cut,chaos festival,85,3,2026-10-01 3,caho festival,camp bestival,corrected,1.5313708498984764,NA,1
+2026-10-01,Name a music festival,deep cut,country under trees,85,3,2026-10-01 3,country jnder rtees,country under trees,corrected,0.9,NA,1
+2026-10-01,Name a music festival,deep cut,winter ends,85,3,2026-10-01 3,wniter nds,winter ends,corrected,1.5,NA,1
+2026-10-01,Name a music festival,deep cut,au fest,85,3,2026-10-01 3,au fexet,NA,rejected,1.4,NA,0
+2026-10-01,Name a music festival,deep cut,live earth,85,3,2026-10-01 3,lcive eaorth,NA,rejected,2,NA,0
+2026-10-01,Name a music festival,deep cut,other side promotions psych weekender,85,3,2026-10-01 3,othe side promotionc psych weekender,other side promotions psych weekender,corrected,1.5656854249492382,NA,1
+2026-10-01,Name a music festival,deep cut,badlands music festival,85,3,2026-10-01 3,badlands mubsic festiv al,badlands music festival,corrected,2,NA,1
+2026-10-01,Name a music festival,deep cut,dani duhovne glazbe cro patria,85,3,2026-10-01 3,dani dhvne glazbe cro patria,NA,rejected,2,NA,0
+2026-10-01,Name a music festival,deep cut,big boss festival,85,3,2026-10-01 3,big bos s fe stival,NA,rejected,2,NA,0
+2026-10-01,Name a music festival,deep cut,sommo fest,85,3,2026-10-01 3,sommo itfest,NA,rejected,2,NA,0
+2026-10-01,Name a music festival,deep cut,airbeat one,85,3,2026-10-01 3,aiebea one,NA,rejected,1.4,NA,0
+2026-10-01,Name a music festival,deep cut,internationale jazztage frankenthal,85,3,2026-10-01 3,interniaonale jazztage frankenthal,NA,rejected,3,NA,0
+2026-10-01,Name a music festival,deep cut,fantasy beach festival,85,3,2026-10-01 3,fantasy beach e2stival,fantasy beach festival,corrected,1.1313708498984762,NA,1
+2026-10-01,Name a music festival,deep cut,liverpool loves,85,3,2026-10-01 3,livrepool 2loves,liverpool loves,corrected,1.5,NA,1
+2026-10-01,Name a music festival,deep cut,texas music festival,85,3,2026-10-01 3,texas music fmestdival,NA,rejected,2,NA,0
+2026-10-01,Name a music festival,deep cut,todd in the hole festival,85,3,2026-10-01 3,todd in the hole fe9stical,todd in the hole festival,corrected,1.4,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,yellow headed grass miner,85,7,2026-10-01 7,gelolw headed grass miner,yellow headed grass miner,corrected,1.0656854249492382,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,red bordered pyriform scale,85,7,2026-10-01 7,red borderrjd pyriform scale,red bordered pyriform scale,corrected,1.4,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,red margined glossodoris,85,7,2026-10-01 7,red mqrfined glossodoris,red margined glossodoris,corrected,0.8,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,fulvous harvest mouse,85,7,2026-10-01 7,fulvos harvest omuse,fulvous harvest mouse,corrected,1.5,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,blue speckled sucking dorid,85,7,2026-10-01 7,blue speuckled sucking odrid,blue speckled sucking dorid,corrected,1.5,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,grey rhebok,85,7,2026-10-01 7,grey hrebo,NA,rejected,1.5,NA,0
+2026-10-01,Name an animal with a color in its name,deep cut,ruby dancer,85,7,2026-10-01 7,udby dancer,NA,rejected,2,NA,0
+2026-10-01,Name an animal with a color in its name,deep cut,rose winged stick insect,85,7,2026-10-01 7,ros winged stick insect,rose winged stick insect,corrected,1,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,puerto rican yellow,85,7,2026-10-01 7,peto rican yellow,NA,rejected,2,NA,0
+2026-10-01,Name an animal with a color in its name,deep cut,grey ant blue,85,7,2026-10-01 7,grqey ant blke,grey ant blue,corrected,1.5656854249492382,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,green bark anole,85,7,2026-10-01 7,greeh ba rk anole,green bark anole,corrected,1.4,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,brown comb jelly,85,7,2026-10-01 7,b5own comb nelly,brown comb jelly,corrected,1.1313708498984762,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,lemon pansy,85,7,2026-10-01 7,lemon paonst,NA,rejected,1.4,NA,0
+2026-10-01,Name an animal with a color in its name,deep cut,bukit white bellied rat,85,7,2026-10-01 7,bukit dhit bellied rat,NA,rejected,1.5656854249492382,NA,0
+2026-10-01,Name an animal with a color in its name,deep cut,brown scrub robin,85,7,2026-10-01 7,brown scru b robij,brown scrub robin,corrected,1.5656854249492382,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,white pipe calcareous sponge,85,7,2026-10-01 7,wihte pipe calcaerous sponge,white pipe calcareous sponge,corrected,1,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,little orange tip,85,7,2026-10-01 7,litle roange tip,little orange tip,corrected,1.5,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,whiteheads trogon,85,7,2026-10-01 7,whiteheads troo,NA,rejected,2,NA,0
+2026-10-01,Name an animal with a color in its name,deep cut,longsnout blacksmelt,85,7,2026-10-01 7,longsnojt blacksemlt,longsnout blacksmelt,corrected,0.9,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,red sea flathead,85,7,2026-10-01 7,red sea flatehaed,NA,rejected,1.5,NA,0
+2026-10-01,Name an animal with a color in its name,deep cut,white polled heath,85,7,2026-10-01 7,white polld heat,NA,rejected,2,NA,0
+2026-10-01,Name an animal with a color in its name,deep cut,crimson threadtail,85,7,2026-10-01 7,ycrimson threadtnail,crimson threadtail,corrected,2,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,argentinean rose tarantula,85,7,2026-10-01 7,argentinean rsoe tarapntula,argentinean rose tarantula,corrected,1.5,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,amber stone,85,7,2026-10-01 7,smber sone,amber stone,corrected,1.4,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,red underwing,85,7,2026-10-01 7,red u nderwinv,red underwing,corrected,1.5656854249492382,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,blue star,85,7,2026-10-01 7,bue star,blue star,corrected,1,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,freemans blue skipper,85,7,2026-10-01 7,freemvans blue skipepr,freemans blue skipper,corrected,1.5,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,brown cup coral,85,7,2026-10-01 7,brown cup cqoral,brown cup coral,corrected,1,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,yellow cheeked gibbon,85,7,2026-10-01 7,yellow cheekd gpibbon,yellow cheeked gibbon,corrected,2,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,yellow faced waxtail,85,7,2026-10-01 7,yellow facrd waxatil,yellow faced waxtail,corrected,0.9,NA,1
+2026-10-01,Name an animal with a color in its name,rare,blue swimmer crab,60,7,2026-10-01 7,blue ewimm3r crab,blue swimmer crab,corrected,0.9656854249492381,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,pacific blacklet,85,7,2026-10-01 7,pacifiec blackelt,pacific blacklet,corrected,1.5,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,green meshweaver,85,7,2026-10-01 7,green meshweaveaf,green meshweaver,corrected,1.4,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,black finned armoured gurnard,85,7,2026-10-01 7,nlack finned armoured gugnard,black finned armoured gurnard,corrected,0.9656854249492381,NA,1
+2026-10-01,Name an animal with a color in its name,deep cut,montane tiny greenbul,85,7,2026-10-01 7,omntzne tiny greenbul,montane tiny greenbul,corrected,0.9,NA,1
+2026-10-02,Name a place in the Harry Potter universe,deep cut,st davids hospital,85,1,2026-10-02 1,st davods hspital,st davids hospital,corrected,1.4,NA,1
+2026-10-02,Name a place in the Harry Potter universe,deep cut,forest of dean ruins,85,1,2026-10-02 1,ftirest of dean ruins,NA,rejected,1.4,NA,0
+2026-10-02,Name a place in the Harry Potter universe,deep cut,grawps clearing,85,1,2026-10-02 1,grawps clerxing,NA,rejected,2,NA,0
+2026-10-02,Name a place in the Harry Potter universe,deep cut,campaign room,85,1,2026-10-02 1,campaignn orom,campaign room,corrected,1.5,NA,1
+2026-10-02,Name a type of shot in a sport (like a free throw),deep cut,drag shot,85,2,2026-10-02 2,crag shot,drag shot,corrected,0.4,NA,1
+2026-10-02,Name a part of a shoe,deep cut,achilles flare,85,3,2026-10-02 3,achilles flar,achilles flare,corrected,1,NA,1
+2026-10-02,Name a standard type of tax (currently levied in at least one country),rare,gift tax,60,6,2026-10-02 6,gsift tax,gift tax,corrected,1,NA,1
+2026-10-03,"Name a board, card or hand game made for exactly two players",deep cut,princess jing,85,6,2026-10-03 6,princess jng,princess jing,corrected,1,NA,1
+2026-10-03,"Name a board, card or hand game made for exactly two players",deep cut,adas library,85,6,2026-10-03 6,a5ads library,NA,rejected,1.5,NA,0
+2026-10-03,"Name a board, card or hand game made for exactly two players",deep cut,sunrise of victory the 1942 campaign in russia,85,6,2026-10-03 6,sunrise of vitcory the 1942 campaign in rsusia,sunrise of victory the 1942 campaign in russia,corrected,1,NA,1
+2026-10-04,Name a YouTuber with more than 10 million subscribers,deep cut,adam w,85,1,2026-10-04 1,ada52m w,NA,rejected,2,NA,0
+2026-10-04,Name a gas station chain,deep cut,usa gasoline,85,2,2026-10-04 2,usa gaonsline,NA,rejected,3,NA,0
+2026-10-05,Name an artist with at least 1 million monthly listeners on Spotify,deep cut,10 years,85,1,2026-10-05 1,10 yearbd,NA,rejected,1.4,NA,0
+2026-10-05,Name an artist with at least 1 million monthly listeners on Spotify,deep cut,a m turaz,85,1,2026-10-05 1,a m turalz,a m turaz,corrected,1,NA,1
+2026-10-05,Name an artist with at least 1 million monthly listeners on Spotify,deep cut,john murphy,85,1,2026-10-05 1,jo4hn mirphy,john murphy,corrected,1.4,NA,1
+2026-10-05,Name something you can do with a keyboard shortcut (like copy with Ctrl+C),deep cut,toggle airplane mode,85,5,2026-10-05 5,toggle airlane mode,toggle airplane mode,corrected,1,NA,1
+2026-10-05,Name something you can do with a keyboard shortcut (like copy with Ctrl+C),deep cut,go to definition,85,5,2026-10-05 5,go to def7nitikn,go to definition,corrected,1.1313708498984762,NA,1
+2026-10-06,Name a home safety device (like a smoke detector),deep cut,non slip strips,85,4,2026-10-06 4,non slul strips,non slip strips,corrected,0.9656854249492381,NA,1
+2026-10-07,Name a stand-up comedian,deep cut,gene taylor,85,3,2026-10-07 3,gne aylor,NA,rejected,2,NA,0
+2026-10-07,Name a stand-up comedian,deep cut,chloe alison escott,85,3,2026-10-07 3,culxoe alison escott,NA,rejected,1.5656854249492382,NA,0
+2026-10-07,Name a stand-up comedian,deep cut,okan seese,85,3,2026-10-07 3,oka sesse,NA,rejected,1.5656854249492382,NA,0
+2026-10-07,Name a stand-up comedian,schooler,gabriel iglesias,30,3,2026-10-07 3,g abrifel iglesias,NA,rejected,2,NA,0
+2026-10-07,Name a stand-up comedian,deep cut,danny mcwilliams,85,3,2026-10-07 3,adny mcwilliams,NA,rejected,1.5,NA,0
+2026-10-07,Name a stand-up comedian,deep cut,untouchable comedy duo,85,3,2026-10-07 3,untochable cosmedy duo,untouchable comedy duo,corrected,2,NA,1
+2026-10-07,Name a stand-up comedian,rare,louie anderson,60,3,2026-10-07 3,iuie anderson,NA,rejected,1.4,NA,0
+2026-10-07,Name a stand-up comedian,deep cut,brian copeland,85,3,2026-10-07 3,briqn bcopeland,brian copeland,corrected,1.4,NA,1
+2026-10-07,Name a stand-up comedian,deep cut,amy hetherington,85,3,2026-10-07 3,amy hetherigtnon,NA,rejected,1.8601126159491541,NA,0
+2026-10-08,Name a sports car brand,deep cut,nova sports cars,85,1,2026-10-08 1,onva sportw cars,nova sports cars,corrected,0.9,NA,1
+2026-10-08,"Name something that uses a filter (physical filters, not photo filters)",deep cut,rock saw,85,2,2026-10-08 2,rck saw,rock saw,corrected,1,NA,1
+2026-10-08,"Name something that uses a filter (physical filters, not photo filters)",deep cut,dissolution tester,85,2,2026-10-08 2,dissolution etsetr,dissolution tester,corrected,1,NA,1
+2026-10-08,Name a symptom of a cold or flu,deep cut,febrile seizure,85,4,2026-10-08 4,febriil seizure,NA,rejected,2,NA,0
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,strawberry rootworm,85,2,2026-10-09 2,tsraaberry rootworm,strawberry rootworm,corrected,1.0656854249492382,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,new guinean mouse bandicoot,85,2,2026-10-09 2,new guineagn mrouse bandicoot,new guinean mouse bandicoot,corrected,2,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,moraine snowfly,85,2,2026-10-09 2,moraine synwfly,NA,rejected,2,NA,0
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,barred tiger salamander,85,2,2026-10-09 2,barerd atiger salamander,barred tiger salamander,corrected,1.5,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,burnet rose sawfly,85,2,2026-10-09 2,brnet rose sawf8ly,burnet rose sawfly,corrected,2,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,northern rocky mountains refugium caddisfly,85,2,2026-10-09 2,northern rocky kountains refugium caddisfjly,northern rocky mountains refugium caddisfly,corrected,1.5656854249492382,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,misfortunate crayfish,85,2,2026-10-09 2,misfomrtunate craufish,misfortunate crayfish,corrected,1.4,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,plain cardinalfish,85,2,2026-10-09 2,plvain c3ardinalfish,plain cardinalfish,corrected,2,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,moluccan kingfisher,85,2,2026-10-09 2,moluccan ikngbisher,moluccan kingfisher,corrected,1.0656854249492382,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,seychelles magpie robin,85,2,2026-10-09 2,seychelles magpie rbiin,NA,rejected,2,NA,0
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,ocellated snakehead,85,2,2026-10-09 2,ocellaetd snakehaed,ocellated snakehead,corrected,1,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,pleated arboreal tiger beetle,85,2,2026-10-09 2,pleated arboreal ther beetle,NA,rejected,1.4,NA,0
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,green budworm,85,2,2026-10-09 2,greme budworm,NA,rejected,2,NA,0
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,sumba jungle flycatcher,85,2,2026-10-09 2,sumba jungel flycratcher,sumba jungle flycatcher,corrected,1.5,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,spiny butterfly ray,85,2,2026-10-09 2,spin7y butterfl ray,spiny butterfly ray,corrected,2,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,mimic cardinalfish,85,2,2026-10-09 2,mimic cardinalfisiu,mimic cardinalfish,corrected,1.5656854249492382,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,rainforest snake mantis,85,2,2026-10-09 2,rainforest snaek hantis,rainforest snake mantis,corrected,1.0656854249492382,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,naked faced spiderhunter,85,2,2026-10-09 2,naked faed spiderhnuter,naked faced spiderhunter,corrected,1.5,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,giant waterflea,85,2,2026-10-09 2,gianh watefrlea,giant waterflea,corrected,1.0656854249492382,NA,1
+2026-10-09,Name an animal named after another animal (like seahorse),deep cut,chinchilla giganta,85,2,2026-10-09 2,chinchilla giagna,NA,rejected,1.5,NA,0
+2026-10-09,Name an email service (like Gmail),deep cut,postmaster co uk,85,6,2026-10-09 6,postsmter co uk,NA,rejected,3,NA,0
+2026-10-10,Name a vegetable that's botanically a fruit,deep cut,hilda tomato,85,2,2026-10-10 2,hilda toyqmato,NA,rejected,2,NA,0
+2026-10-10,Name a vegetable that's botanically a fruit,deep cut,mcmurray cherry tomato,85,2,2026-10-10 2,mcmurray che4ry tomat,mcmurray cherry tomato,corrected,1.4,NA,1
+2026-10-10,Name a vegetable that's botanically a fruit,deep cut,leveleki tf tomato,85,2,2026-10-10 2,levelki tf tomatgo,leveleki tf tomato,corrected,2,NA,1
+2026-10-10,Name a vegetable that's botanically a fruit,deep cut,harvest ace pumpkin,85,2,2026-10-10 2,arvest ace pupkin,NA,rejected,2,NA,0
+2026-10-10,Name a vegetable that's botanically a fruit,deep cut,geante de tezier tomato,85,2,2026-10-10 2,geante de tzeier otmato,geante de tezier tomato,corrected,1,NA,1
+2026-10-10,Name a vegetable that's botanically a fruit,deep cut,kurakao tomato,85,2,2026-10-10 2,kurakao totmo,NA,rejected,3,NA,0
+2026-10-10,Name a vegetable that's botanically a fruit,deep cut,white queen tomato,85,2,2026-10-10 2,whi6e queen 5omato,white queen tomato,corrected,0.9656854249492381,NA,1
+2026-10-10,Name a vegetable that's botanically a fruit,deep cut,errud breadfruit,85,2,2026-10-10 2,rerud breadrruit,errud breadfruit,corrected,0.9,NA,1
+2026-10-10,Name a vegetable that's botanically a fruit,deep cut,grosse kirschpflaume tomato,85,2,2026-10-10 2,grosse kirshpflaume tmoato,grosse kirschpflaume tomato,corrected,1.5,NA,1
+2026-10-10,Name a body part people have exactly two of (like ears),deep cut,gracile fasciculi,85,3,2026-10-10 3,grzcile fascicui,gracile fasciculi,corrected,1.4,NA,1
+2026-10-10,Name a body part people have exactly two of (like ears),deep cut,posterior talocalcaneal ligaments,85,3,2026-10-10 3,posterior talocalfcaneal ligamevnts,posterior talocalcaneal ligaments,corrected,2,NA,1
+2026-10-10,Name a body part people have exactly two of (like ears),deep cut,brodmann area 8,85,3,2026-10-10 3,brodmagn area 8,brodmann area 8,corrected,0.5656854249492381,0.9656854249492381,5
+2026-10-10,"Name a city with the word ""City"" in its name (like Mexico City)",deep cut,10th of ramadan city,85,4,2026-10-10 4,10th of rahadan cty,10th of ramadan city,corrected,1.5656854249492382,NA,1
+2026-10-10,"Name a city with the word ""City"" in its name (like Mexico City)",deep cut,promise city,85,4,2026-10-10 4,rpomise ciyt,promise city,corrected,1,NA,1
+2026-10-10,Name an animal whose name ends in Y,deep cut,normans shovelnose ray,85,7,2026-10-10 7,normans shoevlonse ray,normans shovelnose ray,corrected,1,NA,1
+2026-10-10,Name an animal whose name ends in Y,deep cut,allegany firefly,85,7,2026-10-10 7,allegamy frefly,allegany firefly,corrected,1.4,NA,1
+2026-10-10,Name an animal whose name ends in Y,deep cut,stevenss mantidfly,85,7,2026-10-10 7,stevenss ma8jntidfly,NA,rejected,2,NA,0
+2026-10-10,Name an animal whose name ends in Y,deep cut,plumiers stone biting goby,85,7,2026-10-10 7,pl umirs stone biting goby,plumiers stone biting goby,corrected,2,NA,1
+2026-10-10,Name an animal whose name ends in Y,deep cut,brownboy goby,85,7,2026-10-10 7,bronboy gowby,NA,rejected,2,NA,0
+2026-10-10,Name an animal whose name ends in Y,deep cut,royal blue pansy,85,7,2026-10-10 7,royal bluf p1ansy,royal blue pansy,corrected,1.5656854249492382,NA,1
+2026-10-10,Name an animal whose name ends in Y,deep cut,atlantic devil ray,85,7,2026-10-10 7,atlantic dev8l ray,atlantic devil ray,corrected,0.4,NA,1
+2026-10-10,Name an animal whose name ends in Y,deep cut,two striped black fly,85,7,2026-10-10 7,two steiped blacl fly,two striped black fly,corrected,0.8,NA,1
+2026-10-10,Name an animal whose name ends in Y,deep cut,blackedge whipray,85,7,2026-10-10 7,blakegde whipray,NA,rejected,1.5,NA,0
+2026-10-10,Name an animal whose name ends in Y,deep cut,hogmouth anchovy,85,7,2026-10-10 7,hogmoh anchovy,NA,rejected,2,NA,0
+2026-10-10,Name an animal whose name ends in Y,deep cut,oriental forestfly,85,7,2026-10-10 7,orientl forsetfly,oriental forestfly,corrected,1.5,NA,1
+2026-10-10,Name an animal whose name ends in Y,deep cut,mutated black fly,85,7,2026-10-10 7,mutatdd balck fly,mutated black fly,corrected,0.9,NA,1
+2026-10-10,Name an animal whose name ends in Y,deep cut,green alder sawfly,85,7,2026-10-10 7,reen aledr sawfly,green alder sawfly,corrected,1.5,NA,1
+2026-10-11,Name a sport that is a race (fastest to the finish wins),schooler,speed skating,30,6,2026-10-11 6,speed ksting,NA,rejected,1.4,NA,0
+2026-10-11,Name a sport that is a race (fastest to the finish wins),deep cut,10 mile run,85,6,2026-10-11 6,10 mille run,10 mile run,corrected,1,NA,1
+2026-10-12,Name a job-search website or app (like LinkedIn),deep cut,shpe career center,85,1,2026-10-12 1,shse career center,ashe career center,corrected,0.9,NA,1
+2026-10-12,Name a job-search website or app (like LinkedIn),deep cut,omotenashi hr,85,1,2026-10-12 1,omtoenasqhi hr,omotenashi hr,corrected,1.5,NA,1
+2026-10-12,Name a job-search website or app (like LinkedIn),deep cut,e span,85,1,2026-10-12 1,e san,e span,corrected,1,NA,1
+2026-10-12,Name a job-search website or app (like LinkedIn),deep cut,workisjob com,85,1,2026-10-12 1,tworkisjob com,workisjob com,corrected,1,NA,1
+2026-10-12,Name a job-search website or app (like LinkedIn),deep cut,wasta job,85,1,2026-10-12 1,dwata job,NA,rejected,1.5313708498984764,NA,0
+2026-10-12,Name a job-search website or app (like LinkedIn),deep cut,inside higher ed careers,85,1,2026-10-12 1,inide hgiher ed careers,inside higher ed careers,corrected,1.5,NA,1
+2026-10-12,Name a job-search website or app (like LinkedIn),deep cut,guidable jobs,85,1,2026-10-12 1,guidkatble jobs,NA,rejected,2,NA,0
+2026-10-12,Name a job-search website or app (like LinkedIn),deep cut,agentsia po zaetostta,85,1,2026-10-12 1,agentsia po xaaetostta,agentsia po zaetostta,corrected,1.4,NA,1
+2026-10-12,Name a hotel brand,deep cut,thalassa sea spa,85,4,2026-10-12 4,thalasrqsa sea spa,NA,rejected,2,NA,0
+2026-10-12,Name a hotel brand,rare,hollywood casino,60,4,2026-10-12 4,hollywood xaino,NA,rejected,1.4,NA,0
+2026-10-12,Name a hotel brand,deep cut,fresh hotels,85,4,2026-10-12 4,frehs otels,fresh hotels,corrected,1.5,NA,1
+2026-10-12,Name a feature on YouTube,deep cut,reply suggestions,85,7,2026-10-12 7,reyl suggestions,NA,rejected,1.5,NA,0
+2026-10-13,"Name an Amazon product, service or company Amazon owns",deep cut,amazon now,85,1,2026-10-13 1,lamaon now,NA,rejected,2,NA,0
+2026-10-13,Name a fruit or vegetable that starts with B,deep cut,bluecrop blueberry,85,2,2026-10-13 2,bluecrop blheberr,NA,rejected,1.5656854249492382,NA,0
+2026-10-13,Name a fruit or vegetable that starts with B,deep cut,brads atomic grape tomato,85,2,2026-10-13 2,bdrs atomic grape tomato,NA,rejected,2.1313708498984765,NA,0
+2026-10-13,Name a fruit or vegetable that starts with B,deep cut,baobab fruit,85,2,2026-10-13 2,babozb fruit,baobab fruit,corrected,0.9,NA,1
+2026-10-13,Name a driving or traffic offence,deep cut,no stopping violation,85,3,2026-10-13 3,no stoppin violation,no stopping violation,corrected,1,NA,1
+2026-10-13,Name a fictional character played by more than one actor in live-action movies,deep cut,john brooke,85,4,2026-10-13 4,uonh brooke,john brooke,corrected,0.9,NA,1
+2026-10-13,Name a fictional character played by more than one actor in live-action movies,deep cut,victor frankenstein,85,4,2026-10-13 4,vistor rfankenstein,victor frankenstein,corrected,1.0656854249492382,NA,1
+2026-10-14,Name a type of powder,plankton,powdered sugar,10,6,2026-10-14 6,powdered sur,NA,rejected,2,NA,0
+2026-10-14,Name a type of powder,deep cut,gulab jamun mix,85,6,2026-10-14 6,gulab uamunn mix,NA,rejected,1.4,NA,0
+2026-10-14,Name a type of powder,deep cut,fish masala,85,6,2026-10-14 6,fisn maxala,fish masala,corrected,0.8,NA,1
+2026-10-15,Name a type of astronomical object found in space (like an asteroid),deep cut,helium strong star,85,1,2026-10-15 1,helium strng satr,helium strong star,corrected,1.5,NA,1
+2026-10-15,Name a type of astronomical object found in space (like an asteroid),deep cut,interstellar shell,85,1,2026-10-15 1,interstllqr shell,interstellar shell,corrected,1.4,NA,1
+2026-10-15,"Name a city south of the equator with over 100,000 people (by metro area)",deep cut,sao leopoldo,85,5,2026-10-15 5,sao leoldo,NA,rejected,2,NA,0
+2026-10-15,Name an app or service meant for editing photos,deep cut,topaz adjust,85,6,2026-10-15 6,topnxz adjust,NA,rejected,1.5656854249492382,NA,0
+2026-10-15,Name an app or service meant for editing photos,deep cut,retouch me,85,6,2026-10-15 6,roetoucm me,NA,rejected,1.5656854249492382,NA,0
+2026-10-16,Name a feature a modern car can have (like cruise control),deep cut,hands free sliding doors,85,3,2026-10-16 3,hamds free sliding odors,hands free sliding doors,corrected,0.9,NA,1
+2026-10-17,Name a way to prepare potatoes,deep cut,aloo phing,85,1,2026-10-17 1,aloo phdijg,NA,rejected,1.5656854249492382,NA,0
+2026-10-17,Name a way to prepare potatoes,deep cut,ajo de la mano,85,1,2026-10-17 1,ajo de la m ano,ajo de la mano,corrected,1,NA,1
+2026-10-17,Name a superhero team,deep cut,a la brava,85,7,2026-10-17 7,a la br ava,a la brava,corrected,1,NA,1
+2026-10-18,Name a perfume or fragrance brand,deep cut,max schwarzlose,85,3,2026-10-18 3,max swarzlose,NA,rejected,2,NA,0
+2026-10-18,Name a perfume or fragrance brand,deep cut,one of those,85,3,2026-10-18 3,one of thvosbe,NA,rejected,2,NA,0
+2026-10-18,Name a perfume or fragrance brand,deep cut,von sono,85,3,2026-10-18 3,von sno,von sono,corrected,1,NA,1
+2026-10-18,Name a perfume or fragrance brand,deep cut,david naman,85,3,2026-10-18 3,adavid cnaman,NA,rejected,2,NA,0
+2026-10-18,Name a perfume or fragrance brand,deep cut,tom ross,85,3,2026-10-18 3,tom rsis,NA,rejected,2,NA,0
+2026-10-18,Name a perfume or fragrance brand,deep cut,parfum the lab,85,3,2026-10-18 3,parbmu the lab,parfum the lab,corrected,1.0656854249492382,NA,1
+2026-10-18,Name a perfume or fragrance brand,deep cut,cult gaia,85,3,2026-10-18 3,cult gacia,cult gaia,corrected,1,NA,1
+2026-10-18,Name a perfume or fragrance brand,deep cut,academie scientifique de beaute,85,3,2026-10-18 3,acmademie scientkfique de beaute,academie scientifique de beaute,corrected,1.4,NA,1
+2026-10-18,Name a perfume or fragrance brand,deep cut,sonoran rosie,85,3,2026-10-18 3,onoran rosi,NA,rejected,2,NA,0
+2026-10-18,Name a perfume or fragrance brand,deep cut,house of fanatics,85,3,2026-10-18 3,haouce of fanatics,NA,rejected,1.5656854249492382,NA,0
+2026-10-18,Name a perfume or fragrance brand,deep cut,florence by mills,85,3,2026-10-18 3,florence by mljls,NA,rejected,1.365685424949238,NA,0
+2026-10-18,Name a perfume or fragrance brand,deep cut,long winter soap co,85,3,2026-10-18 3,long winter msopa co,NA,rejected,1.5,NA,0
+2026-10-18,Name a Fortnite character or skin (sidekicks/pets don't count),deep cut,double agent wildcard,85,6,2026-10-18 6,double age wildcard,NA,rejected,2,NA,0
+2026-10-19,"Name a female artist with over 500,000 monthly listeners on Spotify",deep cut,layton greene,85,1,2026-10-19 1,iaytn greene,NA,rejected,1.5656854249492382,NA,0
+2026-10-19,"Name a female artist with over 500,000 monthly listeners on Spotify",deep cut,khloe rose,85,1,2026-10-19 1,kh6oe rose,NA,rejected,1.4422205101855958,NA,0
+2026-10-19,"Name a female artist with over 500,000 monthly listeners on Spotify",deep cut,tanya tucker,85,1,2026-10-19 1,atnya tucke8r,tanya tucker,corrected,1.5,NA,1
+2026-10-19,"Name a female artist with over 500,000 monthly listeners on Spotify",rare,sasha alex sloan,60,1,2026-10-19 1,sasha aex solan,sasha alex sloan,corrected,1.5,NA,1
+2026-10-19,"Name a foul or rule violation in soccer, basketball, American football, cricket, rugby or ice hockey",deep cut,wearing tape on the hands in an altercation,85,2,2026-10-19 2,wearinmg ape on the hands in an altercation,wearing tape on the hands in an altercation,corrected,2,NA,1
+2026-10-19,"Name a foul or rule violation in soccer, basketball, American football, cricket, rugby or ice hockey",deep cut,goaltender playing beyond the center red line,85,2,2026-10-19 2,goaltender playing beyond the cetnre red line,goaltender playing beyond the center red line,corrected,1,NA,1
+2026-10-19,Name a university in the US or UK,deep cut,moravian university,85,4,2026-10-19 4,moradioan university,NA,rejected,1.5656854249492382,NA,0
+2026-10-20,Name a mammal smaller than a house cat,deep cut,eastern mole vole,85,5,2026-10-20 5,eastehrn mol4 vole,eastern mole vole,corrected,1.5656854249492382,NA,1
+2026-10-20,Name a mammal smaller than a house cat,deep cut,brandts myotis,85,5,2026-10-20 5,brandts myits,NA,rejected,1.4,NA,0
+2026-10-20,Name a mammal smaller than a house cat,deep cut,great pipistrelle,85,5,2026-10-20 5,great ipipstrelle,great pipistrelle,corrected,1,NA,1
+2026-10-20,Name a mammal smaller than a house cat,rare,black tailed prairie dog,60,5,2026-10-20 5,brlac tailed prairie dog,NA,rejected,2,NA,0
+2026-10-20,Name a mammal smaller than a house cat,deep cut,busuanga squirrel,85,5,2026-10-20 5,b6suana squirrel,NA,rejected,1.5656854249492382,NA,0
+2026-10-20,Name a mammal smaller than a house cat,deep cut,sao paulo grass mouse,85,5,2026-10-20 5,sao paul grsas mouse,sao paulo grass mouse,corrected,1.5,NA,1
+2026-10-20,Name a mammal smaller than a house cat,deep cut,chuuk flying fox,85,5,2026-10-20 5,chuuk flyin4g fox,chuuk flying fox,corrected,1,NA,1
+2026-10-20,Name an internet service provider,deep cut,citizens telephone,85,6,2026-10-20 6,cjitizens teelphone,citizens telephone,corrected,1.5,NA,1
+2026-10-20,Name an internet service provider,deep cut,wireless internet services,85,6,2026-10-20 6,wirelses internet sevrvices,wireless internet services,corrected,1.5,NA,1
+2026-10-20,Name an internet service provider,deep cut,comms west,85,6,2026-10-20 6,commx w0est,comms west,corrected,1.4,NA,1
+2026-10-20,Name an internet service provider,deep cut,hankins information technology,85,6,2026-10-20 6,hankins informaion tevhnology,hankins information technology,corrected,1.4,NA,1
+2026-10-20,Name an internet service provider,deep cut,spark systems,85,6,2026-10-20 6,saprk sysetms,spark systems,corrected,1,NA,1
+2026-10-20,Name an internet service provider,deep cut,imizu cable network,85,6,2026-10-20 6,imizu c able netork,imizu cable network,corrected,2,NA,1
+2026-10-21,Name a food you have to shell or crack open before eating,deep cut,kumamoto oyster,85,3,2026-10-21 3,kumamot oysfer,kumamoto oyster,corrected,1.5656854249492382,NA,1
+2026-10-21,Name a vehicle that doesn't travel on wheels,deep cut,heavy cruiser,85,4,2026-10-21 4,heavy ruiesr,NA,rejected,1.5,NA,0
+2026-10-21,Name a body part people have exactly one of (like the nose),deep cut,left coronary artery,85,5,2026-10-21 5,lefut coronary a3rtery,left coronary artery,corrected,2,NA,1
+2026-10-22,"Name a character from Attack on Titan, One Piece or Naruto",deep cut,sunny springer,85,1,2026-10-22 1,usnny springr,sunny springer,corrected,1.5,NA,1
+2026-10-22,"Name a character from Attack on Titan, One Piece or Naruto",deep cut,tsuzumi sarugaku,85,1,2026-10-22 1,uzumi sarugaku,NA,rejected,2,NA,0
+2026-10-22,"Name a character from Attack on Titan, One Piece or Naruto",deep cut,sky ninja executive,85,1,2026-10-22 1,sky eninja executiev,sky ninja executive,corrected,1.5,NA,1
+2026-10-22,"Name a job with median annual pay over $100,000 in the US",deep cut,speech pathology professor,85,2,2026-10-22 2,w9eech pathology professor,speech pathology professor,corrected,0.9656854249492381,NA,1
+2026-10-22,"Name a job with median annual pay over $100,000 in the US",deep cut,market research manager,85,2,2026-10-22 2,matket research mandager,market research manager,corrected,1.4,NA,1
+2026-10-22,Name a game with a number in its name (sequels and 3D variants don't count),deep cut,bomber a game of daylight bombing of europe 1943 1944,85,3,2026-10-22 3,bomber a game of daylight bombing of eurpe 1943 a1944,bomber a game of daylight bombing of europe 1943 1944,corrected,2,NA,1
+2026-10-22,Name a game with a number in its name (sequels and 3D variants don't count),deep cut,bratz 4 real,85,3,2026-10-22 3,brata 4 rea,bratz 4 real,corrected,1.4,NA,1
+2026-10-22,Name a game with a number in its name (sequels and 3D variants don't count),deep cut,bandits at zero,85,3,2026-10-22 3,bandtis at zer,bandits at zero,corrected,1.5,NA,1
+2026-10-22,Name a game with a number in its name (sequels and 3D variants don't count),deep cut,b 17 queen of the skies,85,3,2026-10-22 3,b 17 qfueen of the s kies,b 17 queen of the skies,corrected,2,NA,1
+2026-10-22,Name a game with a number in its name (sequels and 3D variants don't count),deep cut,2 hand casino holdem,85,3,2026-10-22 3,2 hand casino hilxdem,NA,rejected,1.4,NA,0
+2026-10-22,Name a game with a number in its name (sequels and 3D variants don't count),rare,warhammer 40 000,60,3,2026-10-22 3,warhajjer 40 000,warhammer 40 000,corrected,0.8,NA,1
+2026-10-22,"Name a field, art or skill ending in -graphy",deep cut,antegrade pyelography,85,4,2026-10-22 4,anetgdade pyelography,antegrade pyelography,corrected,1.0656854249492382,NA,1
+2026-10-22,"Name a South Asian dish (India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives, Afghanistan)",deep cut,gongura mutton,85,7,2026-10-22 7,gnogura muton,gongura mutton,corrected,1.5,NA,1
+2026-10-22,"Name a South Asian dish (India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives, Afghanistan)",deep cut,tamatar gosht,85,7,2026-10-22 7,tahatar golsht,tamatar gosht,corrected,1.5656854249492382,NA,1
+2026-10-23,Name a branded fast-food menu item (like the Big Mac).,deep cut,shrimply the best mac,85,1,2026-10-23 1,hsrimply the bets mac,shrimply the best mac,corrected,1,NA,1
+2026-10-23,Name a branded fast-food menu item (like the Big Mac).,deep cut,milk bar birthday cake churros,85,1,2026-10-23 1,mlik bar birthday cake churroz,milk bar birthday cake churros,corrected,1.0656854249492382,NA,1
+2026-10-23,Name an upper-body gym exercise (strength exercises only; no full-body moves).,deep cut,grasshopper push up,85,4,2026-10-23 4,grasshoper push up,grasshopper push up,corrected,1,NA,1
+2026-10-23,Name a Nintendo Wii game.,deep cut,the ant bully,85,5,2026-10-23 5,the ant b ulyl,the ant bully,corrected,1.5,NA,1
+2026-10-23,Name a Nintendo Wii game.,rare,dead space extraction,60,5,2026-10-23 5,dead space xtracion,NA,rejected,2,NA,0
+2026-10-23,Name a rap song with over 100 million Spotify streams.,deep cut,si me gano un grammy,85,6,2026-10-23 6,si me gajo un gramm6y,si me gano un grammy,corrected,1.5656854249492382,NA,1
+2026-10-23,Name a rap song with over 100 million Spotify streams.,deep cut,ball w o you,85,6,2026-10-23 6,h6ball w o you,NA,rejected,2,NA,0
+2026-10-23,Name a rap song with over 100 million Spotify streams.,deep cut,1942 flows,85,6,2026-10-23 6,1492 lfows,1942 flows,corrected,1,NA,1
+2026-10-23,Name a rap song with over 100 million Spotify streams.,deep cut,po encima,85,6,2026-10-23 6,po eima,NA,rejected,2,NA,0
+2026-10-23,Name a rap song with over 100 million Spotify streams.,deep cut,ohne mein team,85,6,2026-10-23 6,ohen mein eam,ohne mein team,corrected,1.5,NA,1
+2026-10-23,Name a rap song with over 100 million Spotify streams.,rare,toosie slide,60,6,2026-10-23 6,toosie lide,toosie slide,corrected,1,NA,1
+2026-10-23,Name a rap song with over 100 million Spotify streams.,deep cut,follow you,85,6,2026-10-23 6,foluoow you,NA,rejected,1.4,NA,0
+2026-10-23,Name a machine traditionally operated by inserting coins.,deep cut,keno machine,85,7,2026-10-23 7,k eno macbine,keno machine,corrected,1.5656854249492382,NA,1
+2026-10-24,Name a movie first released in theaters in 2026,deep cut,el set lamma,85,1,2026-10-24 1,el set lxmm,NA,rejected,1.5656854249492382,NA,0
+2026-10-24,Name a movie first released in theaters in 2026,deep cut,mommy blue,85,1,2026-10-24 1,momy glue,mommy blue,corrected,1.4,NA,1
+2026-10-24,Name something with a spinning blade,rare,crop duster,60,2,2026-10-24 2,cfrop dus5er,crop duster,corrected,1.4,NA,1
+2026-10-24,Name something with a spinning blade,deep cut,tourist submarine,85,2,2026-10-24 2,tourist ubmarie,NA,rejected,2,NA,0
+2026-10-24,"Name a book that has sold at least 500,000 copies worldwide.",deep cut,the institute,85,3,2026-10-24 3,the instit7t,the institute,corrected,1.4,NA,1
+2026-10-24,"Name a book that has sold at least 500,000 copies worldwide.",deep cut,the braid la tresse,85,3,2026-10-24 3,the brid la tersse,the braid la tresse,corrected,1.5,NA,1
+2026-10-24,"Name a book that has sold at least 500,000 copies worldwide.",deep cut,the inner game of tennis,85,3,2026-10-24 3,the inner game of teni,NA,rejected,2,NA,0
+2026-10-24,"Name a book that has sold at least 500,000 copies worldwide.",deep cut,vegas sunrise,85,3,2026-10-24 3,vdgsa sunrise,vegas sunrise,corrected,0.9,NA,1
+2026-10-25,Name a song that has reached number one on the Billboard Hot 100,deep cut,feel like makin love,85,3,2026-10-25 3,efel like mauin love,feel like makin love,corrected,1.0656854249492382,NA,1
+2026-10-25,Name a national park anywhere in the world,deep cut,bungonia national park,85,4,2026-10-25 4,bungonai 7national park,bungonia national park,corrected,1.5,NA,1
+2026-10-25,Name a national park anywhere in the world,deep cut,limeburners creek national park,85,4,2026-10-25 4,limeburners creek nationaml pakr,limeburners creek national park,corrected,1.5,NA,1
+2026-10-25,Name a national park anywhere in the world,deep cut,babia gora,85,4,2026-10-25 4,babia ygorq,NA,rejected,1.4,NA,0
+2026-10-25,Name a national park anywhere in the world,deep cut,curonian spit national park lithuania,85,4,2026-10-25 4,curoncian spit national pafk lithuania,curonian spit national park lithuania,corrected,1.4,NA,1
+2026-10-25,Name a national park anywhere in the world,deep cut,ndere island national park,85,4,2026-10-25 4,nere iland national park,ndere island national park,corrected,2,NA,1
+2026-10-25,"Name a TV comedy (tagged Comedy on IMDb, 1,000+ votes)",deep cut,welcome to the family,85,5,2026-10-25 5,welcome to the fafmiyl,NA,rejected,1.5,NA,0
+2026-10-25,"Name a TV comedy (tagged Comedy on IMDb, 1,000+ votes)",deep cut,best of luck nikki,85,5,2026-10-25 5,est of luck nikii,best of luck nikki,corrected,1.4,NA,1
+2026-10-25,"Name a TV comedy (tagged Comedy on IMDb, 1,000+ votes)",deep cut,search party,85,5,2026-10-25 5,saersh party,search party,corrected,1.0656854249492382,NA,1
+2026-10-25,"Name a TV comedy (tagged Comedy on IMDb, 1,000+ votes)",deep cut,flatbush misdemeanors,85,5,2026-10-25 5,fkatb ush misdemeanors,flatbush misdemeanors,corrected,1.4,NA,1
+2026-10-25,Name a player currently on an English Premier League or NFL team,deep cut,brashard smith,85,7,2026-10-25 7,brashard sm3ifh,NA,rejected,1.5656854249492382,NA,0
+2026-10-25,Name a player currently on an English Premier League or NFL team,deep cut,quinton bell,85,7,2026-10-25 7,quintln bedll,quinton bell,corrected,1.4,NA,1
+2026-10-25,Name a player currently on an English Premier League or NFL team,deep cut,denzel burke,85,7,2026-10-25 7,renzel ubrke,denzel burke,corrected,1.0656854249492382,NA,1
+2026-10-26,Name a city whose name ends in -ton,deep cut,givat washington,85,2,2026-10-26 2,giat washiggton,givat washington,corrected,1.5656854249492382,NA,1
+2026-10-26,Name something traditionally expressed as a percentage (like body fat),deep cut,route participation,85,3,2026-10-26 3,rotue prticipation,route participation,corrected,1.5,NA,1
+2026-10-26,Name a Latin American dish,deep cut,doce de mangaba,85,5,2026-10-26 5,oce de mangaa,NA,rejected,2,NA,0
+2026-10-26,Name a Latin American dish,deep cut,doce de jaca,85,5,2026-10-26 5,dice de jacz,doce de jaca,corrected,0.8,NA,1
+2026-10-26,Name a Latin American dish,deep cut,salsa de gusanos de nopal,85,5,2026-10-26 5,sals de gusanos de nopal,salsa de gusanos de nopal,corrected,1,NA,1
+2026-10-26,Name a Latin American dish,deep cut,atol de pujagua,85,5,2026-10-26 5,atol de punabgua,NA,rejected,1.5656854249492382,NA,0
+2026-10-26,Name a Latin American dish,deep cut,relleno de puerco,85,5,2026-10-26 5,relleno de uperco,relleno de puerco,corrected,0.5,NA,1
+2026-10-26,Name a phone setting you can switch on and off,deep cut,message sounds,85,7,2026-10-26 7,essge sounds,NA,rejected,2,NA,0
+2026-10-27,Name a bird that lives in or by water,deep cut,sooty gull,85,1,2026-10-27 1,osoty 9gull,sooty gull,corrected,1.5,NA,1
+2026-10-27,"Name a boy band or girl group with over 500,000 monthly listeners on Spotify",deep cut,apo hiking society,85,4,2026-10-27 4,apo ieking society,NA,rejected,2,NA,0
+2026-10-28,Name a pasta dish,deep cut,bang bang shrimp pasta,85,1,2026-10-28 1,banr bang shrimp pastx,bang bang shrimp pasta,corrected,1.1313708498984762,NA,1
+2026-10-28,Name a part of the human head,deep cut,sphenopalatine vein,85,2,2026-10-28 2,suphenopalayine vein,sphenopalatine vein,corrected,1.4,NA,1
+2026-10-29,Name a French or British food,deep cut,welsh leeks,85,1,2026-10-29 1,wels8h lee4ks,NA,rejected,2,NA,0
+2026-10-29,Name a French or British food,deep cut,soor plooms,85,1,2026-10-29 1,s oor ploms,NA,rejected,2,NA,0
+2026-10-29,Name a French or British food,deep cut,roast pork,85,1,2026-10-29 1,roasr prk,roast pork,corrected,1.4,NA,1
+2026-10-29,Name a French or British food,deep cut,beurre manie,85,1,2026-10-29 1,beurre mahir,beurre manie,corrected,0.8,NA,1
+2026-10-29,Name a strategy board game,deep cut,web starship,85,3,2026-10-29 3,web stzrshwip,web starship,corrected,1.4,NA,1
+2026-10-29,Name a strategy board game,deep cut,in a grove,85,3,2026-10-29 3,in a 3ove,NA,rejected,1.5656854249492382,NA,0
+2026-10-29,Name a strategy board game,deep cut,less like chess but less,85,3,2026-10-29 3,less like chdess but ldss,less like chess but less,corrected,1.4,NA,1
+2026-10-29,Name a strategy board game,deep cut,barbarossa army group north,85,3,2026-10-29 3,barbarossa army gfoup jorth,barbarossa army group north,corrected,0.9656854249492381,NA,1
+2026-10-29,Name a strategy board game,deep cut,frantic frankfurt,85,3,2026-10-29 3,frantic fankfusrt,NA,rejected,2,NA,0
+2026-10-29,Name a strategy board game,deep cut,buffalo chess,85,3,2026-10-29 3,buffao ychess,NA,rejected,2,NA,0
+2026-10-29,Name a strategy board game,deep cut,welcome to your perfect home,85,3,2026-10-29 3,welcome to oyur perfct home,welcome to your perfect home,corrected,1.5,NA,1
+2026-10-29,Name a strategy board game,deep cut,lucky numbers,85,3,2026-10-29 3,lqucky numbers,lucky numbers,corrected,1,NA,1
+2026-10-29,"Name someone who has been a teammate of Lionel Messi, Cristiano Ronaldo, LeBron James or Tom Brady",deep cut,jeremiah ledbetter,85,6,2026-10-29 6,jeremiah edbetter,jeremiah ledbetter,corrected,1,NA,1
+2026-10-29,"Name someone who has been a teammate of Lionel Messi, Cristiano Ronaldo, LeBron James or Tom Brady",deep cut,david gray,85,6,2026-10-29 6,davxid grkay,NA,rejected,2,NA,0
+2026-10-29,"Name someone who has been a teammate of Lionel Messi, Cristiano Ronaldo, LeBron James or Tom Brady",deep cut,moise kean,85,6,2026-10-29 6,moise lk6ean,NA,rejected,2,NA,0
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,el recuenco,85,2,2026-10-30 2,el rdcenco,NA,rejected,1.4,NA,0
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,la pierre,85,2,2026-10-30 2,la perr3,NA,rejected,1.4,NA,0
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,le haut corlay,85,2,2026-10-30 2,le hauht ocrlay,le haut corlay,corrected,1.5,NA,1
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,las josefinas,85,2,2026-10-30 2,las jlsefinas,las josefinas,corrected,0.4,NA,1
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,el senor de la tierra,85,2,2026-10-30 2,el sehr de la tierra,NA,rejected,1.4,NA,0
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,los aguajes,85,2,2026-10-30 2,los auajeis,NA,rejected,2,NA,0
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,la guerranderie,85,2,2026-10-30 2,la guerrander28e,la guerranderie,corrected,1.4,NA,1
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,el awamer,85,2,2026-10-30 2,el awmae,NA,rejected,1.4,NA,0
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,el verraco,85,2,2026-10-30 2,el vderaco,el verraco,corrected,0.8,NA,1
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,las puentes decimoquinto sector,85,2,2026-10-30 2,las puetes dezcimoquinto sector,las puentes decimoquinto sector,corrected,2,NA,1
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,el assil,85,2,2026-10-30 2,el acskil,NA,rejected,1.5656854249492382,NA,0
+2026-10-30,"Name a city whose name starts with the word Los, Las, La, Le, El or The",deep cut,el placer,85,2,2026-10-30 2,el lpace5,el placer,corrected,1.0656854249492382,NA,1
+2026-10-30,Name something used to grip or pick things up,deep cut,curved tweezers,85,3,2026-10-30 3,curvde tweezesr,curved tweezers,corrected,1,NA,1
+2026-10-30,Name something used to grip or pick things up,deep cut,vacuum lifter,85,3,2026-10-30 3,facuum liftre,vacuum lifter,corrected,0.9,NA,1
+2026-10-30,Name something used to grip or pick things up,deep cut,post hole digger,85,3,2026-10-30 3,post ohlke digger,NA,rejected,1.5,NA,0
+2026-10-30,"Name a non-human character from Star Wars, the MCU, or Lord of the Rings",deep cut,ferpil wallaway,85,4,2026-10-30 4,fcerpil wallawa y,NA,rejected,2,NA,0
+2026-10-30,"Name a non-human character from Star Wars, the MCU, or Lord of the Rings",deep cut,ro thran,85,4,2026-10-30 4,ro tht4ran,NA,rejected,2,NA,0
+2026-10-30,"Name a non-human character from Star Wars, the MCU, or Lord of the Rings",deep cut,the scrabbler,85,4,2026-10-30 4,the scrabler,the scrabbler,corrected,1,NA,1
+2026-10-30,"Name a non-human character from Star Wars, the MCU, or Lord of the Rings",deep cut,lefry kaonai,85,4,2026-10-30 4,elfry kaon0ai,lefry kaonai,corrected,1.5,NA,1
+2026-10-30,"Name a non-human character from Star Wars, the MCU, or Lord of the Rings",deep cut,oklane viss,85,4,2026-10-30 4,oklanze vics,oklane viss,corrected,1.5656854249492382,NA,1
+2026-10-30,"Name a non-human character from Star Wars, the MCU, or Lord of the Rings",deep cut,gaden ko,85,4,2026-10-30 4,apden ko,NA,rejected,2,NA,0
+2026-10-30,"Name a non-human character from Star Wars, the MCU, or Lord of the Rings",deep cut,jonkah rremset,85,4,2026-10-30 4,jonkah rrmet,NA,rejected,2,NA,0
+2026-10-30,"Name a non-human character from Star Wars, the MCU, or Lord of the Rings",deep cut,aach een,85,4,2026-10-30 4,aav een,NA,rejected,1.4,NA,0
+2026-10-30,"Name a non-human character from Star Wars, the MCU, or Lord of the Rings",deep cut,gedron hix,85,4,2026-10-30 4,g edrron hix,NA,rejected,2,NA,0
+2026-10-30,"Name a nail care product or tool (types, not brands)",deep cut,nail stamping kit,85,5,2026-10-30 5,anil ctamping kit,nail stamping kit,corrected,1.0656854249492382,NA,1
