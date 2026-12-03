@@ -1,10 +1,33 @@
+---
+title: "Custom Autocorrect for Krillion.io"
+last-modified: "2026-12-03"
+format:
+    html:
+        toc: true
+        toc-depth: 3
+        number-sections: true
+        theme: cosmo
+        code-fold: true
+        embed-resources: true
+    pdf:
+        documentclass: article
+        geometry: margin=1in
+execute:
+    echo: true
+    warning: false
+    message: false
+project:
+    type: website
+---
+
+
 ```{r}
 library(tidyverse)
 library(stringdist)
 ```
 
 ```{r}
-fp_oov_results <- read_csv(file = "saved/fp_out_autocorrect.csv")
+fp_oov_results <- read_csv(file = "saved/fp_out_autocorrect_200.csv")
 ```
 
 ```{r}
@@ -21,19 +44,38 @@ fp_oov_analysis <- fp_oov_results |>
 ```
 
 ```{r}
-fp_oov_analysis |>
+prompt_fp_summary <- fp_oov_analysis |>
     group_by(prompt_id) |>
     summarize(
         n_total = n(),
         n_fp = sum(confidence == "corrected"),
         fp_rate = n_fp / n_total,
         .groups = "drop"
-    ) |>
+    )
+
+prompt_fp_summary |>
+    ggplot(aes(x = fp_rate)) +
+    geom_histogram(binwidth = 0.025, fill = "steelblue", color = "white") +
+    scale_x_continuous(labels = scales::percent) +
+    labs(
+        title = "Distribution of OOV False-Positive Rate Across Prompts",
+        x = "FP Rate",
+        y = "Number of Prompts"
+    ) +
+    theme_minimal()
+
+prompt_fp_summary |>
+    slice_max(fp_rate, n = 20, with_ties = FALSE) |>
     ggplot(aes(x = reorder(prompt_id, fp_rate), y = fp_rate, size = n_fp)) +
     geom_point(color = "steelblue") +
     coord_flip() +
     scale_y_continuous(labels = scales::percent) +
-    labs(title = "OOV False-Positive Rate by Prompt", x = NULL, y = "FP Rate", size = "FP Count") +
+    labs(
+        title = "Top 20 Prompts by OOV False-Positive Rate",
+        x = NULL,
+        y = "FP Rate",
+        size = "FP Count"
+    ) +
     theme_minimal()
 ```
 
