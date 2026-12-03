@@ -1,6 +1,11 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "!archive/"
+    - "!keyboards/"
+    - "!initial_test.qmd"
 
 website:
   title: "Krillion Autocorrect"
@@ -8,6 +13,5 @@ website:
     left:
       - href: index.qmd
         text: Home
-    left:
       - href: oov_testing.qmd
         text: OOV False Positive Tests

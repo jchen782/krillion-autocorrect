@@ -200,7 +200,7 @@ date,prompt_txt,tier,answer,points,prompt_num,prompt_id,nlpaug_typo,matched_answ
 2026-10-10,Name a vegetable that's botanically a fruit,deep cut,grosse kirschpflaume tomato,85,2,2026-10-10 2,grosse kirshpflaume tmoato,grosse kirschpflaume tomato,corrected,1.5,NA,1
 2026-10-10,Name a body part people have exactly two of (like ears),deep cut,gracile fasciculi,85,3,2026-10-10 3,grzcile fascicui,gracile fasciculi,corrected,1.4,NA,1
 2026-10-10,Name a body part people have exactly two of (like ears),deep cut,posterior talocalcaneal ligaments,85,3,2026-10-10 3,posterior talocalfcaneal ligamevnts,posterior talocalcaneal ligaments,corrected,2,NA,1
-2026-10-10,Name a body part people have exactly two of (like ears),deep cut,brodmann area 8,85,3,2026-10-10 3,brodmagn area 8,brodmann area 8,corrected,0.5656854249492381,0.9656854249492381,5
+2026-10-10,Name a body part people have exactly two of (like ears),deep cut,brodmann area 8,85,3,2026-10-10 3,brodmagn area 8,NA,rejected (ambiguous),0.5656854249492381,0.9656854249492381,5
 2026-10-10,"Name a city with the word ""City"" in its name (like Mexico City)",deep cut,10th of ramadan city,85,4,2026-10-10 4,10th of rahadan cty,10th of ramadan city,corrected,1.5656854249492382,NA,1
 2026-10-10,"Name a city with the word ""City"" in its name (like Mexico City)",deep cut,promise city,85,4,2026-10-10 4,rpomise ciyt,promise city,corrected,1,NA,1
 2026-10-10,Name an animal whose name ends in Y,deep cut,normans shovelnose ray,85,7,2026-10-10 7,normans shoevlonse ray,normans shovelnose ray,corrected,1,NA,1

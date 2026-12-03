@@ -98,6 +98,7 @@ def autocorrect(
     intercept: float = 0.957,
     slope: float = 0.059,
     max_candidates: int = 100,
+    ambiguity_margin: float = 0.7,
     answer_ids: dict[str, str] | None = None,
 ) -> dict:
     """Match normalized answers or aliases. Supply their canonical IDs for scoring."""
@@ -169,7 +170,7 @@ def autocorrect(
     runner_up_dist = eligible[1][0] if len(eligible) > 1 else None
     result = dict(result, distance=best_dist, second_best_distance=runner_up_dist,
                   num_valid=len(eligible))
-    if len(best_match) <= 4 and runner_up_dist is not None and runner_up_dist - best_dist < 0.1:
+    if runner_up_dist is not None and runner_up_dist - best_dist < ambiguity_margin:
         return dict(result, confidence="rejected (ambiguous)")
     return dict(result, matched_answer=best_match, matched_answer_id=answer_id(best_match),
                 confidence="corrected")
@@ -182,5 +183,7 @@ if __name__ == "__main__":
     for guess in ("golf", "good"):
         print(guess, "without veto", autocorrect(guess, prompt_answers, set(), key_cost))
         print(guess, "with veto", autocorrect(guess, prompt_answers, distractors, key_cost))
-    print(autocorrect("sea donkey", ["sea donkey"], set(), key_cost,
-                      answer_ids={"sea donkey": "threebanded-sheephead"}))
+    print("sea donkey ->", autocorrect("sea donkey", ["sea donkey"], set(), key_cost,
+                                        answer_ids={"sea donkey": "threebanded-sheephead"}))
+    print("sea monkey ->", autocorrect("sea monkey", ["sea donkey"], set(), key_cost,
+                                        answer_ids={"sea donkey": "threebanded-sheephead"}))

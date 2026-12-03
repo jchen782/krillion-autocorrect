@@ -26,7 +26,7 @@ Krillion can accept thousands of answers and aliases for a single prompt. The [K
 
 This prototype accepts exact prompt matches first. It then blocks fuzzy correction when the normalized guess appears in a separate lexicon. Guesses that pass these checks are scored using keyboard-weighted edit distance.
 
-On the archived prompt “Name a rock or mineral,” the prototype corrects both `golf` and `good` to `gold` with the lexicon check disabled, and rejects both with it enabled. `golf` illustrates the kind of wrong guess the check can protect. `good` is a labeled typo for `gold` in the Microsoft Research corpus and illustrates the cost. Keyboard scoring alone rejects the FAQ's `sea monkey` example in a single-alias check.
+On the archived prompt “Name a rock or mineral,” the prototype corrects both `golf` and `good` to `gold` with the lexicon check disabled, and rejects both with it enabled. `golf` illustrates the kind of wrong guess the check can protect. `good` is a labeled typo for `gold` in the Microsoft Research corpus and illustrates the cost. Keyboard scoring alone rejects the FAQ's `sea monkey` example against `sea donkey` in a single-alias check (`kb_dist = 1.65` vs `1.55` full-phrase cutoff and `1.31` per-word cutoff on `monkey` → `donkey`).
 
 ---
 
@@ -95,6 +95,17 @@ all_clean_answers <- c(
     normalize_str() |>
     unique() |>
     discard(~ .x == "")
+
+make_hash_set <- function(keys) {
+    keys <- unique(keys[nzchar(keys)])
+    env <- new.env(hash = TRUE, parent = emptyenv(), size = max(1L, length(keys)))
+    if (length(keys) > 0L) {
+        list2env(setNames(rep(list(TRUE), length(keys)), keys), envir = env)
+    }
+    env
+}
+
+all_clean_set <- make_hash_set(all_clean_answers)
 ```
 
 ---
@@ -108,33 +119,119 @@ Physical key distances are pre-computed with `clavier_lib` (scaled by `0.4` so a
 
 dist_matrix <- readRDS("keyboards/qwerty_matrix.rds")
 dist_matrix <- dist_matrix * 0.4
+
+build_key_lut <- function(key_cost) {
+    lut <- rep(-1L, 256L)
+    rn <- rownames(key_cost)
+    for (k in seq_along(rn)) {
+        b <- utf8ToInt(rn[k])
+        if (length(b) == 1L && b >= 0L && b < 256L) lut[b + 1L] <- k - 1L
+    }
+    lut
+}
+
+key_lut <- build_key_lut(dist_matrix)
 ```
 
 ```{r}
 #| label: kb-edit-distance-funct
 
-kb_edit_distance <- function(a, b, key_cost, indel = 1, sub_cap = 2.0, transpose = 0.5) {
-    x <- strsplit(a, "")[[1]]
-    y <- strsplit(b, "")[[1]]
+Rcpp::cppFunction('
+double kb_edit_distance_cpp(
+    std::string a,
+    std::string b,
+    NumericMatrix key_cost,
+    IntegerVector lut,
+    double indel = 1.0,
+    double sub_cap = 2.0,
+    double transpose = 0.5
+) {
+    int n = a.size();
+    int m = b.size();
+    std::vector<double> d((n + 1) * (m + 1), 0.0);
+    int stride = m + 1;
+    for (int i = 0; i <= n; ++i) d[i * stride] = i * indel;
+    for (int j = 0; j <= m; ++j) d[j] = j * indel;
 
-    n <- length(x)
-    m <- length(y)
-
-    d <- matrix(0, n + 1, m + 1)
-    d[, 1] <- (0:n) * indel
-    d[1, ] <- (0:m) * indel
-
-    known <- rownames(key_cost)
-    for (i in seq_len(n)) for (j in seq_len(m)) {
-        sub <- if (x[i] == y[j]) 0
-            else if (x[i] %in% known && y[j] %in% known) min(sub_cap, key_cost[x[i], y[j]])
-            else sub_cap
-        d[i + 1, j + 1] <- min(d[i, j + 1] + indel, d[i + 1, j] + indel, d[i, j] + sub)
-        if (i > 1 && j > 1 && x[i] == y[j - 1] && x[i - 1] == y[j]) {
-            d[i + 1, j + 1] <- min(d[i + 1, j + 1], d[i - 1, j - 1] + transpose)
+    for (int i = 1; i <= n; ++i) {
+        unsigned char ca = static_cast<unsigned char>(a[i - 1]);
+        int ia = lut[ca];
+        for (int j = 1; j <= m; ++j) {
+            unsigned char cb = static_cast<unsigned char>(b[j - 1]);
+            double sub = 0.0;
+            if (ca != cb) {
+                int ib = lut[cb];
+                if (ia >= 0 && ib >= 0) {
+                    double kc = key_cost(ia, ib);
+                    sub = (kc < sub_cap) ? kc : sub_cap;
+                } else {
+                    sub = sub_cap;
+                }
+            }
+            double v = std::min(d[(i - 1) * stride + j] + indel, d[i * stride + (j - 1)] + indel);
+            v = std::min(v, d[(i - 1) * stride + (j - 1)] + sub);
+            if (i > 1 && j > 1 && a[i - 1] == b[j - 2] && a[i - 2] == b[j - 1]) {
+                v = std::min(v, d[(i - 2) * stride + (j - 2)] + transpose);
+            }
+            d[i * stride + j] = v;
         }
     }
-    return(d[n + 1, m + 1])
+    return d[n * stride + m];
+}
+')
+
+Rcpp::cppFunction('
+NumericVector kb_edit_distances_cpp(
+    std::string a,
+    CharacterVector candidates,
+    NumericMatrix key_cost,
+    IntegerVector lut,
+    double indel = 1.0,
+    double sub_cap = 2.0,
+    double transpose = 0.5
+) {
+    int k_len = candidates.size();
+    NumericVector out(k_len);
+    int n = a.size();
+    for (int idx = 0; idx < k_len; ++idx) {
+        std::string b = Rcpp::as<std::string>(candidates[idx]);
+        int m = b.size();
+        std::vector<double> d((n + 1) * (m + 1), 0.0);
+        int stride = m + 1;
+        for (int i = 0; i <= n; ++i) d[i * stride] = i * indel;
+        for (int j = 0; j <= m; ++j) d[j] = j * indel;
+        for (int i = 1; i <= n; ++i) {
+            unsigned char ca = static_cast<unsigned char>(a[i - 1]);
+            int ia = lut[ca];
+            for (int j = 1; j <= m; ++j) {
+                unsigned char cb = static_cast<unsigned char>(b[j - 1]);
+                double sub = 0.0;
+                if (ca != cb) {
+                    int ib = lut[cb];
+                    if (ia >= 0 && ib >= 0) {
+                        double kc = key_cost(ia, ib);
+                        sub = (kc < sub_cap) ? kc : sub_cap;
+                    } else {
+                        sub = sub_cap;
+                    }
+                }
+                double v = std::min(d[(i - 1) * stride + j] + indel, d[i * stride + (j - 1)] + indel);
+                v = std::min(v, d[(i - 1) * stride + (j - 1)] + sub);
+                if (i > 1 && j > 1 && a[i - 1] == b[j - 2] && a[i - 2] == b[j - 1]) {
+                    v = std::min(v, d[(i - 2) * stride + (j - 2)] + transpose);
+                }
+                d[i * stride + j] = v;
+            }
+        }
+        out[idx] = d[n * stride + m];
+    }
+    return out;
+}
+')
+
+kb_edit_distance <- function(a, b, key_cost = dist_matrix, indel = 1, sub_cap = 2.0, transpose = 0.5) {
+    lut <- if (identical(key_cost, dist_matrix)) key_lut else build_key_lut(key_cost)
+    kb_edit_distance_cpp(a, b, key_cost, lut, indel, sub_cap, transpose)
 }
 ```
 
@@ -152,7 +249,7 @@ The prototype uses `max_dist(L) = 0.957 + 0.059 * L`, with `L` equal to the shor
 2. Reject guesses found in the off-prompt lexicon. A rejection sets `vetoed_input` and leaves both match fields empty.
 3. Prune candidates by length, then use unweighted optimal string alignment (OSA) distance as a lower bound on weighted distance for the bundled QWERTY matrix. For pairs of length five or less, require at most one OSA edit. Score at most 100 candidates, ordered by OSA when the cap applies.
 4. Apply the weighted cutoff. For phrases with the same number of words, also check the edit budget of each aligned word.
-5. Rank eligible matches by weighted distance and keep the best alias for each canonical answer. Reject a match of four characters or fewer if another eligible answer is less than 0.1 cost units away. Use shortlist order for remaining ties. The benchmark starts with answers ordered by ascending points.
+5. Rank eligible matches by weighted distance and keep the best alias for each canonical answer. Reject a match of any length if another eligible canonical answer is less than `0.7` cost units away (`ambiguity_margin = 0.7`, selected via 5-fold prompt-disjoint cross-validation). Use shortlist order for remaining ties. The benchmark starts with answers ordered by ascending points.
 
 Pass `answer_ids` as a named character vector keyed by normalized answer or alias, with one stable ID per scored answer. For example, both `sea donkey` and `threebanded sheephead` can map to the same ID. `matched_answer` records the accepted normalized string and `matched_answer_id` is the scoring key. The canonical-answer benchmark defaults to using the normalized answer itself as the ID because the archive export has no ID column.
 
@@ -182,7 +279,11 @@ autocorrect_optimized <- function(
     clean_other = setdiff(all_clean_answers, clean_answers),
     intercept = 0.957,
     slope = 0.059,
-    answer_ids = NULL
+    ambiguity_margin = 0.7,
+    answer_ids = NULL,
+    answer_set = NULL,
+    other_set = NULL,
+    answer_lens = NULL
 ) {
     clean_input <- normalize_str(input)
     total_len <- nchar(clean_input)
@@ -201,7 +302,12 @@ autocorrect_optimized <- function(
         if (is.null(answer_ids)) answer else answer_ids[[answer]]
     }
 
-    if (clean_input %in% clean_answers) {
+    in_answers <- if (!is.null(answer_set)) {
+        exists(clean_input, envir = answer_set, inherits = FALSE)
+    } else {
+        clean_input %in% clean_answers
+    }
+    if (in_answers) {
         result$matched_answer <- clean_input
         result$matched_answer_id <- answer_id(clean_input)
         result$confidence <- "exact"
@@ -209,19 +315,25 @@ autocorrect_optimized <- function(
         return(result)
     }
 
-    if (clean_input %in% clean_other) {
+    in_other <- if (!is.null(other_set)) {
+        exists(clean_input, envir = other_set, inherits = FALSE)
+    } else {
+        clean_input %in% clean_other
+    }
+    if (in_other) {
         result$vetoed_input <- clean_input
         result$confidence <- "reject (dif meaning)"
         return(result)
     }
 
     prune_dist <- ceiling(max(1, intercept + slope * (total_len + 2)))
-    answer_lens <- nchar(clean_answers)
-    candidates <- clean_answers[abs(answer_lens - total_len) <= prune_dist]
-    if (length(candidates) == 0) return(result)
+    if (is.null(answer_lens)) answer_lens <- nchar(clean_answers)
+    cand_idx <- which(abs(answer_lens - total_len) <= prune_dist)
+    if (length(cand_idx) == 0) return(result)
+    candidates <- clean_answers[cand_idx]
 
     coarse_distances <- stringdist(clean_input, candidates, method = "osa")
-    pair_lens <- pmin(total_len, nchar(candidates))
+    pair_lens <- pmin(total_len, answer_lens[cand_idx])
     max_dist <- intercept + slope * pair_lens
     max_osa <- ifelse(pair_lens <= 5, 1, floor(max_dist / 0.4))
 
@@ -232,7 +344,7 @@ autocorrect_optimized <- function(
     }
 
     shortlist <- candidates[keep]
-    fine_distances <- map_dbl(shortlist, \(ans) kb_edit_distance(clean_input, ans, dist_matrix))
+    fine_distances <- kb_edit_distances_cpp(clean_input, shortlist, dist_matrix, key_lut)
     valid <- which(fine_distances <= max_dist[keep])
     valid <- valid[map_lgl(shortlist[valid], \(ans) {
         passes_word_check(clean_input, ans, dist_matrix, intercept, slope)
@@ -253,7 +365,7 @@ autocorrect_optimized <- function(
     result$distance <- fine_distances[best]
     if (length(distinct) > 1) {
         result$second_best_distance <- fine_distances[distinct[2]]
-        if (nchar(best_answer) <= 4 && result$second_best_distance - result$distance < 0.1) {
+        if (result$second_best_distance - result$distance < ambiguity_margin) {
             result$confidence <- "rejected (ambiguous)"
             return(result)
         }
@@ -264,6 +376,38 @@ autocorrect_optimized <- function(
     result$confidence <- "corrected"
     result
 }
+
+classify_outcome <- function(confidence, matched_answer, target) {
+    case_when(
+        confidence == "exact" & matched_answer == target     ~ "exact (target)",
+        confidence == "exact"                                ~ "exact (other valid answer)",
+        confidence == "corrected" & matched_answer == target ~ "corrected (right)",
+        confidence == "corrected"                            ~ "corrected (wrong)",
+        TRUE                                                 ~ confidence
+    )
+}
+```
+
+```{r}
+#| label: faq-demo
+
+tibble(
+    example = c("golf (no veto)", "golf (veto)", "good (no veto)", "good (veto)", "sea monkey vs sea donkey"),
+    res = list(
+        autocorrect_optimized("golf", "gold", dist_matrix, character(0)),
+        autocorrect_optimized("golf", "gold", dist_matrix, setdiff(all_clean_answers, "gold")),
+        autocorrect_optimized("good", "gold", dist_matrix, character(0)),
+        autocorrect_optimized("good", "gold", dist_matrix, setdiff(all_clean_answers, "gold")),
+        autocorrect_optimized("sea monkey", "sea donkey", dist_matrix, character(0))
+    )
+) |>
+    mutate(
+        confidence = map_chr(res, "confidence"),
+        matched_answer = map_chr(res, \(r) r$matched_answer %||% NA_character_),
+        distance = round(map_dbl(res, \(r) r$distance %||% NA_real_), 3)
+    ) |>
+    select(-res) |>
+    knitr::kable(caption = "Worked Examples from Overview")
 ```
 
 ---
@@ -368,6 +512,17 @@ oov_pool <- krillion_data |>
     normalize_str() |>
     unique() |>
     discard(~ .x == "")
+
+make_hash_set <- function(keys) {
+    keys <- unique(keys[nzchar(keys)])
+    env <- new.env(hash = TRUE, parent = emptyenv(), size = max(1L, length(keys)))
+    if (length(keys) > 0L) {
+        list2env(setNames(rep(list(TRUE), length(keys)), keys), envir = env)
+    }
+    env
+}
+
+all_clean_set <- make_hash_set(all_clean_answers)
 ```
 
 ```{python}
@@ -387,6 +542,8 @@ def symspell_oov_check(text):
 
 
 ### External Single-Word Typo Corpora (MSR & GitHub)
+
+MSR keystroke pairs are kept frequency-weighted (repeating pairs according to keystroke-log frequency), whereas the GitHub Typo Corpus is deduplicated into unique `(typo, correction)` pairs via `count()`. Because both metrics can differ slightly on high-frequency typos, the MSR benchmark reports both frequency-weighted and `(typo, fix, prompt_id)`-deduplicated totals.
 
 ```{r}
 #| label: reading-msr-data
@@ -500,16 +657,19 @@ archive_guesses <- false_positive_set |>
 
 fp_results <- map_dfr(fp_test_set, function(prompt) {
     clean_test <- prep_prompt_answers(prompt)
-    clean_other <- setdiff(all_clean_answers, clean_test)
+    answer_set <- make_hash_set(clean_test)
+    answer_lens <- nchar(clean_test)
     guesses <- filter(archive_guesses, prompt_id == first(prompt$prompt_id))
 
     guesses |>
         mutate(
             without_veto = map_chr(term, \(guess) {
-                autocorrect_optimized(guess, clean_test, dist_matrix, character(0))$confidence
+                autocorrect_optimized(guess, clean_test, dist_matrix, character(0),
+                                      answer_set = answer_set, answer_lens = answer_lens)$confidence
             }),
             with_veto = map_chr(term, \(guess) {
-                autocorrect_optimized(guess, clean_test, dist_matrix, clean_other)$confidence
+                autocorrect_optimized(guess, clean_test, dist_matrix,
+                                      answer_set = answer_set, other_set = all_clean_set, answer_lens = answer_lens)$confidence
             })
         )
 }, .progress = TRUE)
@@ -528,7 +688,7 @@ fp_results |>
 
 ### 2. Out-of-Vocabulary (OOV) Near-Miss False Positives
 
-Here we run `oov_near` (`deep cut` / `krillion` terms within `OSA <= 2` of a prompt that are in neither `clean_test` nor `clean_other`). This deliberately difficult set measures false corrections among selected near-misses. Both ordinary and ambiguous rejections count as rejected guesses.
+Here we run `oov_near` (`deep cut` / `krillion` terms within `OSA <= 2` of a prompt that are in neither `clean_test` nor `clean_other`) across the 200-prompt sample. This deliberately difficult set measures false corrections among selected near-misses. Both ordinary and ambiguous rejections count as rejected guesses. Note that this 200-prompt rate is evaluated under the current pipeline (`sub_cap = 2.0`, point-ordered ties, and any-length ambiguity rule) and is not directly comparable to earlier 20-prompt runs.
 
 ```{r}
 #| label: fp-oov-benchmark
@@ -537,18 +697,22 @@ Here we run `oov_near` (`deep cut` / `krillion` terms within `OSA <= 2` of a pro
 
 fp_oov_results <- map(fp_test_set, function(x) {
     clean_test <- prep_prompt_answers(x)
-    clean_other <- setdiff(all_clean_answers, clean_test)
+    answer_set <- make_hash_set(clean_test)
+    answer_lens <- nchar(clean_test)
 
     oov_near <- map(clean_test, py$symspell_oov_check) |>
         map(bind_rows) |>
         bind_rows() |>
         pull(term) |>
         unique() |>
-        setdiff(c(clean_test, clean_other))
+        setdiff(c(clean_test, all_clean_answers))
 
     if (length(oov_near) == 0) return(tibble())
 
-    results <- map(oov_near, \(y) autocorrect_optimized(y, clean_test, dist_matrix, clean_other))
+    results <- map(oov_near, \(y) {
+        autocorrect_optimized(y, clean_test, dist_matrix,
+                              answer_set = answer_set, other_set = all_clean_set, answer_lens = answer_lens)
+    })
 
     tibble(
         oov_input      = oov_near,
@@ -579,13 +743,15 @@ fp_oov_results |>
 
 msr_test <- map(test_set, function(x) {
     clean_test <- prep_prompt_answers(x)
-    clean_other <- setdiff(all_clean_answers, clean_test)
+    answer_set <- make_hash_set(clean_test)
+    answer_lens <- nchar(clean_test)
     prompt_typos <- msr_typo |>
         filter(fix %in% clean_test)
     if (nrow(prompt_typos) == 0) return(tibble())
 
     results <- map(prompt_typos$typo, function(y) {
-        autocorrect_optimized(y, clean_test, dist_matrix, clean_other)
+        autocorrect_optimized(y, clean_test, dist_matrix,
+                              answer_set = answer_set, other_set = all_clean_set, answer_lens = answer_lens)
     })
 
     prompt_typos |>
@@ -604,13 +770,24 @@ write_csv(msr_test, "saved/msr_autocorrect_all.csv")
 
 msr_test |>
     mutate(
-        is_correct = matched_answer == fix,
+        outcome = classify_outcome(confidence, matched_answer, fix),
         lexicon_hit = typo %in% all_clean_answers
     ) |>
     group_by(lexicon_hit) |>
-    count(confidence, is_correct) |>
+    count(outcome) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
-    knitr::kable()
+    knitr::kable(caption = "MSR Results (Frequency-Weighted)")
+
+msr_test |>
+    distinct(typo, fix, prompt_id, .keep_all = TRUE) |>
+    mutate(
+        outcome = classify_outcome(confidence, matched_answer, fix),
+        lexicon_hit = typo %in% all_clean_answers
+    ) |>
+    group_by(lexicon_hit) |>
+    count(outcome) |>
+    mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
+    knitr::kable(caption = "MSR Results (Deduplicated by Typo, Fix, and Prompt)")
 ```
 
 ### 4. GitHub Typo Corpus
@@ -624,13 +801,15 @@ msr_test |>
 
 github_test <- map(test_set, function(x) {
     clean_test <- prep_prompt_answers(x)
-    clean_other <- setdiff(all_clean_answers, clean_test)
+    answer_set <- make_hash_set(clean_test)
+    answer_lens <- nchar(clean_test)
     prompt_typos <- github_word_typos |>
         filter(correction %in% clean_test)
     if (nrow(prompt_typos) == 0) return(tibble())
 
     results <- map(prompt_typos$typo, function(y) {
-        autocorrect_optimized(y, clean_test, dist_matrix, clean_other)
+        autocorrect_optimized(y, clean_test, dist_matrix,
+                              answer_set = answer_set, other_set = all_clean_set, answer_lens = answer_lens)
     })
 
     prompt_typos |>
@@ -649,11 +828,11 @@ write_csv(github_test, "saved/github_autocorrect_all.csv")
 
 github_test |>
     mutate(
-        is_correct = matched_answer == correction,
+        outcome = classify_outcome(confidence, matched_answer, correction),
         lexicon_hit = typo %in% all_clean_answers
     ) |>
     group_by(lexicon_hit) |>
-    count(confidence, is_correct) |>
+    count(outcome) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     knitr::kable()
 ```
@@ -668,13 +847,15 @@ github_test |>
 multi_test <- map(test_set, function(x) {
     pid <- first(x$prompt_id)
     clean_test <- prep_prompt_answers(x)
-    clean_other <- setdiff(all_clean_answers, clean_test)
+    answer_set <- make_hash_set(clean_test)
+    answer_lens <- nchar(clean_test)
     prompt_typos <- test_multi_typo |>
         filter(prompt_id == pid)
     if (nrow(prompt_typos) == 0) return(tibble())
 
     results <- map(prompt_typos$nlpaug_typo, function(y) {
-        autocorrect_optimized(y, clean_test, dist_matrix, clean_other)
+        autocorrect_optimized(y, clean_test, dist_matrix,
+                              answer_set = answer_set, other_set = all_clean_set, answer_lens = answer_lens)
     })
 
     prompt_typos |>
@@ -692,11 +873,11 @@ write_csv(multi_test, "saved/nlpaug_multi_autocorrect_all.csv")
 
 multi_test |>
     mutate(
-        is_correct = matched_answer == answer,
+        outcome = classify_outcome(confidence, matched_answer, answer),
         lexicon_hit = nlpaug_typo %in% all_clean_answers
     ) |>
     group_by(lexicon_hit) |>
-    count(confidence, is_correct) |>
+    count(outcome) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     knitr::kable()
 ```
@@ -710,29 +891,26 @@ typo_combined <- bind_rows(
     msr_test |> transmute(
         dataset = "MSR Keystroke Pairs",
         prompt_id,
-        confidence,
-        is_correct = matched_answer == fix,
+        outcome = classify_outcome(confidence, matched_answer, fix),
         lexicon_hit = typo %in% all_clean_answers
     ),
     github_test |> transmute(
         dataset = "GitHub Typo Corpus",
         prompt_id,
-        confidence,
-        is_correct = matched_answer == correction,
+        outcome = classify_outcome(confidence, matched_answer, correction),
         lexicon_hit = typo %in% all_clean_answers
     ),
     multi_test |> transmute(
         dataset = "Multi-Word (nlpaug)",
         prompt_id,
-        confidence,
-        is_correct = matched_answer == answer,
+        outcome = classify_outcome(confidence, matched_answer, answer),
         lexicon_hit = nlpaug_typo %in% all_clean_answers
     )
 )
 
 # Pooled results by lexicon membership.
 typo_combined |>
-    count(dataset, lexicon_hit, confidence, is_correct) |>
+    count(dataset, lexicon_hit, outcome) |>
     group_by(dataset, lexicon_hit) |>
     mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
     ungroup() |>
@@ -740,13 +918,13 @@ typo_combined |>
 
 # 2. Macro-averaged across prompts (each prompt weighted equally)
 typo_combined |>
-    count(dataset, prompt_id, confidence, is_correct) |>
+    count(dataset, prompt_id, outcome) |>
     group_by(dataset, prompt_id) |>
     mutate(prompt_pct = n / sum(n)) |>
     ungroup() |>
     group_by(dataset) |>
-    complete(prompt_id, nesting(confidence, is_correct), fill = list(n = 0, prompt_pct = 0)) |>
-    group_by(dataset, confidence, is_correct) |>
+    complete(prompt_id, outcome, fill = list(n = 0, prompt_pct = 0)) |>
+    group_by(dataset, outcome) |>
     summarize(
         prompts = n_distinct(prompt_id),
         macro_pct = scales::percent(mean(prompt_pct), accuracy = 0.1),
