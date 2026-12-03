@@ -268,9 +268,9 @@ autocorrect_optimized <- function(
 
 ---
 
-## Evaluation Datasets (All Prompts)
+## Evaluation Datasets (All/200 Prompts)
 
-The typo-recovery benchmarks (`MSR`, `GitHub`, and `Multi-Word`) run across all prompts in the Krillion archive. Each external corpus covers the subset of prompts with matching cases. For runtime efficiency, the SymSpell collision and OOV false-positive benchmarks use a fixed 20-prompt sample (`set.seed(123)`). The archive lexicon is built from the full snapshot, so it can contain answers published after the date of a given prompt.
+The typo-recovery benchmarks (`MSR`, `GitHub`, and `Multi-Word`) run across all prompts in the Krillion archive. Each external corpus covers the subset of prompts with matching cases. For runtime efficiency, the SymSpell collision and OOV false-positive benchmarks use a fixed 200-prompt sample (`set.seed(123)`). The archive lexicon is built from the full snapshot, so it can contain answers published after the date of a given prompt.
 
 ```{r}
 #| label: sample-krillion-prompts
