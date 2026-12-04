@@ -56,7 +56,7 @@ We first classify each flagged acceptance (`confidence == "corrected"`) into thr
 
 - **`space-only`**: identical once spaces are removed (e.g., `wake surfing` vs. `wakesurfing`).
 - **`terminal-s`**: differs only by a trailing `s` (e.g., `pigeon peas` vs. `pigeon pea`).
-- **`distinct`**: genuinely different words or proper nouns (e.g., `catterton` vs. `carterton`, `maddington` vs. `haddington`).
+- **`distinct`**: everything else (not `space-only` and not `terminal-s`). This bucket still mixes true collisions (`catterton` vs. `carterton`, `maddington` vs. `haddington`) with benign spelling or entity variants (`aethiopia` vs. `ethiopia`, `mauricius` vs. `mauritius`), so `5.96%` is an upper bound on true OOV collisions pending hand-labeling.
 
 ```{r}
 #| label: variant-breakdown

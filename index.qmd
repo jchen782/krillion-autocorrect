@@ -1051,7 +1051,7 @@ bind_rows(
 
 ### Naive Baseline Comparison (`OSA <= 1` and `OSA <= 2`)
 
-To quantify what keyboard weighting, the real-word veto, and the ambiguity guard add over plain edit distance, we compare two naive baselines (`stringdist::amatch` with unweighted `OSA <= 1` and `OSA <= 2`, no veto, no ambiguity guard) against the prototype across the 200-prompt Archive Collision set, deduplicated MSR, and GitHub.
+To quantify what keyboard weighting, the real-word veto, and the ambiguity guard add over plain edit distance, we compare two naive baselines (`stringdist::amatch` with unweighted `OSA <= 1` and `OSA <= 2`, no veto, no ambiguity guard) against the prototype on the **exact same non-word, non-exact typo population** (`!(typo %in% all_clean_answers)` and not already an exact match to another valid prompt answer), plus the 200-prompt Archive Collision set (comparing naive `OSA <= 1` fairly against the prototype with the lexicon veto **off**).
 
 ```{r}
 #| label: naive-baseline
@@ -1067,12 +1067,12 @@ eval_naive_osa <- function(max_d) {
         m <- amatch(guesses, clean_test, method = "osa", maxDist = max_d)
         sum(!is.na(m))
     })
-    fp_n <- nrow(archive_guesses)
-    fp_rate <- sum(fp_acc, na.rm = TRUE) / fp_n
+    fp_rate <- sum(fp_acc, na.rm = TRUE) / nrow(archive_guesses)
 
-    # 2. MSR (deduped) & GitHub
+    # 2. Like-for-like non-word, non-exact typos on MSR (deduped) & GitHub
     run_typo_set <- function(df, tcol) {
-        res <- df |>
+        nw <- df |>
+            filter(!(typo %in% all_clean_answers), confidence != "exact") |>
             group_by(prompt_id) |>
             group_modify(\(sub, key) {
                 clean_test <- prep_prompt_answers(prompt_lookup_ans[[key$prompt_id]])
@@ -1080,17 +1080,13 @@ eval_naive_osa <- function(max_d) {
                 sub |> mutate(naive_match = clean_test[idx])
             }) |>
             ungroup()
-        non_exact <- res |> filter(!(typo %in% all_clean_answers))
-        right <- sum(non_exact$naive_match == non_exact[[tcol]], na.rm = TRUE)
-        wrong <- sum(!is.na(non_exact$naive_match) & non_exact$naive_match != non_exact[[tcol]])
-        # Include real-word typos falsely matched by naive matcher (no veto!)
-        rw <- res |> filter(typo %in% all_clean_answers, is.na(naive_match) == FALSE)
-        rw_wrong <- sum(rw$naive_match != rw[[tcol]])
-        total_wrong <- wrong + rw_wrong
-        total_right <- sum(res$naive_match == res[[tcol]], na.rm = TRUE)
+        r <- sum(nw$naive_match == nw[[tcol]], na.rm = TRUE)
+        w <- sum(!is.na(nw$naive_match) & nw$naive_match != nw[[tcol]])
+        n <- nrow(nw)
         tibble(
-            prec = total_right / (total_right + total_wrong),
-            nw_recall = right / nrow(non_exact)
+            prec = r / (r + w),
+            recall = r / n,
+            per_100 = sprintf("%.1f R / %.1f W", 100 * r / n, 100 * w / n)
         )
     }
 
@@ -1100,9 +1096,11 @@ eval_naive_osa <- function(max_d) {
         matcher = paste0("Naive OSA <= ", max_d, " (no veto / no margin)"),
         archive_collision_accept = scales::percent(fp_rate, accuracy = 0.1),
         msr_precision = scales::percent(msr_s$prec, accuracy = 0.1),
-        msr_nonword_recall = scales::percent(msr_s$nw_recall, accuracy = 0.1),
+        msr_recall = scales::percent(msr_s$recall, accuracy = 0.1),
+        msr_per_100 = msr_s$per_100,
         github_precision = scales::percent(gh_s$prec, accuracy = 0.1),
-        github_nonword_recall = scales::percent(gh_s$nw_recall, accuracy = 0.1)
+        github_recall = scales::percent(gh_s$recall, accuracy = 0.1),
+        github_per_100 = gh_s$per_100
     )
 }
 
@@ -1110,7 +1108,12 @@ proto_summary <- function(df, tcol) {
     nw <- df |> filter(!(typo %in% all_clean_answers), confidence != "exact")
     r <- sum(nw$confidence == "corrected" & nw$matched_answer == nw[[tcol]], na.rm = TRUE)
     w <- sum(nw$confidence == "corrected" & nw$matched_answer != nw[[tcol]], na.rm = TRUE)
-    tibble(prec = r / (r + w), nw_recall = r / nrow(nw))
+    n <- nrow(nw)
+    tibble(
+        prec = r / (r + w),
+        recall = r / n,
+        per_100 = sprintf("%.1f R / %.1f W", 100 * r / n, 100 * w / n)
+    )
 }
 p_msr <- proto_summary(msr_test |> distinct(typo, fix, prompt_id, .keep_all = TRUE), "fix")
 p_gh  <- proto_summary(github_test, "correction")
@@ -1119,24 +1122,32 @@ bind_rows(
     eval_naive_osa(1),
     eval_naive_osa(2),
     tibble(
-        matcher = "Prototype (kb_dist + veto + margin 0.7)",
-        archive_collision_accept = scales::percent(mean(fp_results$with_veto == "corrected"), accuracy = 0.1),
+        matcher = "Prototype (veto off, margin 0.7)",
+        archive_collision_accept = scales::percent(mean(fp_results$without_veto == "corrected"), accuracy = 0.1),
+        msr_precision = "—", msr_recall = "—", msr_per_100 = "—",
+        github_precision = "—", github_recall = "—", github_per_100 = "—"
+    ),
+    tibble(
+        matcher = "Prototype (veto on, margin 0.7)",
+        archive_collision_accept = paste0(scales::percent(mean(fp_results$with_veto == "corrected"), accuracy = 0.1), " (by construction)"),
         msr_precision = scales::percent(p_msr$prec, accuracy = 0.1),
-        msr_nonword_recall = scales::percent(p_msr$nw_recall, accuracy = 0.1),
+        msr_recall = scales::percent(p_msr$recall, accuracy = 0.1),
+        msr_per_100 = p_msr$per_100,
         github_precision = scales::percent(p_gh$prec, accuracy = 0.1),
-        github_nonword_recall = scales::percent(p_gh$nw_recall, accuracy = 0.1)
+        github_recall = scales::percent(p_gh$recall, accuracy = 0.1),
+        github_per_100 = p_gh$per_100
     )
 ) |>
-    knitr::kable(caption = "Naive Unweighted OSA Baselines vs. Prototype")
+    knitr::kable(caption = "Like-for-Like Comparison: Naive Unweighted OSA vs. Prototype (Non-Word Typos)")
 ```
 
-- **Real-word collisions (`10.7%` / `100.0%` → `0.0%`):** Even a strict `OSA <= 1` matcher without a real-word veto accepts `10.7%` of off-prompt near-misses (`100.0%` at `OSA <= 2` by construction), whereas the prototype blocks all archive-lexicon collisions (`0.0%`).
-- **Correction precision (`88.0%` / `85.1%` → `97.2%` / `98.9%`):** Without keyboard weighting, veto, and ambiguity rejection, roughly `12%–15%` of `OSA <= 1` corrections (`13.5%–20.9%` at `OSA <= 2`) land on the wrong word. Adding those safeguards cuts the wrong-correction error rate by **4×–18×**.
-- **Recall tradeoff (`81.5%` / `81.4%` → `65.9%` / `75.4%`):** Higher precision comes from conservatively rejecting ambiguous multi-candidate matches (`margin < 0.7`) and high-cost non-adjacent substitutions rather than guessing.
+- **Fair collision comparison (veto off):** Without the lexicon veto, keyboard weighting and the `0.7` ambiguity margin cut Archive Collision acceptances below plain `OSA <= 1` (`without_veto` vs. `10.7%`), while turning the veto on eliminates lexicon collisions (`0.0%` by construction since every collision guess is in `all_clean_answers`).
+- **Like-for-like precision & per-100 trade:** Evaluated on the exact same non-word, non-exact typos, the prototype substantially reduces wrong corrections per 100 typos (`W`) in exchange for rejecting a smaller number of ambiguous or far-key true corrections (`R`).
 
 ### Integration & Runtime Notes
 
-- **Largest-prompt latency (`ai_snippet.py`):** On the largest archived prompt (`2026-10-01 7`, `32,255` unique normalized answers), `ai_snippet.py` measured **`0.25 ms` median** (`2.02 ms` p95, `3.84 ms` max) across 100 mixed guesses, with a **`~5.0 MB`** Python `set` footprint for `60,800` distractor terms.
+- **Python/R parity (`ai_snippet.py` vs. R):** Tested on the first `2,000` MSR rows across `66` prompts (with `ambiguity_margin = 0.1` to match the saved CSV), `ai_snippet.py` agreed with the R pipeline on **`1,997 / 2,000` (`99.85%`)** of both `confidence` and `matched_answer` decisions.
+- **Largest-prompt latency (`ai_snippet.py`):** On the largest archived prompt (`2026-10-01 7`, `32,255` unique normalized answers), `ai_snippet.py` measured **`0.25 ms` median** (`2.02 ms` p95, `3.84 ms` max) across 100 mixed guesses, with a **`4.99 MB`** Python `set` footprint (`sys.getsizeof(set)` + all string objects) for `60,800` distractor terms.
 - **Length edge behavior:** Because `max_dist(L) = 0.957 + 0.059 * L` exceeds `sub_cap = 2.0` once `L >= 18`, any single-character substitution on strings of 18+ characters passes the distance cutoff unless blocked by the real-word veto or `ambiguity_margin`.
 - **Shortlist cap:** When more than `100` candidates pass the coarse OSA filter, only the top `100` ordered by unweighted OSA are scored with keyboard distance.
 

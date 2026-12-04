@@ -4146,7 +4146,7 @@ vertical-align: -.125em;
 <ul>
 <li><strong><code>space-only</code></strong>: identical once spaces are removed (e.g., <code>wake surfing</code> vs. <code>wakesurfing</code>).</li>
 <li><strong><code>terminal-s</code></strong>: differs only by a trailing <code>s</code> (e.g., <code>pigeon peas</code> vs. <code>pigeon pea</code>).</li>
-<li><strong><code>distinct</code></strong>: genuinely different words or proper nouns (e.g., <code>catterton</code> vs. <code>carterton</code>, <code>maddington</code> vs. <code>haddington</code>).</li>
+<li><strong><code>distinct</code></strong>: everything else (not <code>space-only</code> and not <code>terminal-s</code>). This bucket still mixes true collisions (<code>catterton</code> vs. <code>carterton</code>, <code>maddington</code> vs. <code>haddington</code>) with benign spelling or entity variants (<code>aethiopia</code> vs. <code>ethiopia</code>, <code>mauricius</code> vs. <code>mauritius</code>), so <code>5.96%</code> is an upper bound on true OOV collisions pending hand-labeling.</li>
 </ul>
 <div class="cell">
 <details class="code-fold">

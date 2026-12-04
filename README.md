@@ -43,14 +43,16 @@ Every normalized player guess goes through four steps in order:
   - **MSR Keystroke Pairs (deduplicated, `44,343` triples):** **`97.2%`** correction precision (`24,316` right / `711` wrong) and **`65.9%`** non-word typo recall (remaining non-word typos are rejected or flagged ambiguous).
   - **GitHub Typo Corpus (`37,500` pairs):** **`98.9%`** correction precision (`19,172` right / `221` wrong) and **`75.4%`** non-word typo recall.
 - **Veto behavior:** Guesses matching `global_distractors` are never autocorrected (`0%` false corrections across ~26k real-word corpus hits), though real-word typos (`good` → `gold`) are intentionally blocked unless they match an answer for today's prompt.
-- **Out-of-Vocabulary (OOV) near-misses (`~6.0%` flagged acceptance rate):** A *flagged acceptance* is an OOV `"deep cut"`/`"krillion"` near-miss (`OSA <= 2` from today's prompt and absent from `global_distractors`) that the matcher accepts (`confidence == "corrected"`). Across `996,196` such near-misses in 200 sampled prompts, `59,395` (`5.96%`) are accepted. Because `krillion_responses.csv` only lists canonical answers without official aliases, a share of those are valid spacing or plural variants (e.g., `heavy weight` → `heavyweight`), not true wrong-concept collisions.
+- **Out-of-Vocabulary (OOV) near-misses (`5.96%` upper bound):** A *flagged acceptance* is an OOV `"deep cut"`/`"krillion"` near-miss (`OSA <= 2` from today's prompt and absent from `global_distractors`) that the matcher accepts (`confidence == "corrected"`). Across `996,196` such near-misses in 200 sampled prompts, `59,395` (`5.96%`) are accepted. Because `krillion_responses.csv` only lists canonical answers without official aliases, this is an upper bound on true collisions — it includes valid spacing, plural, and spelling/entity variants (e.g., `heavy weight` → `heavyweight`, `aethiopia` → `ethiopia`).
+- **Naive baseline comparison:** See Section 7.9 of the live report for the like-for-like comparison against unweighted `OSA <= 1` / `OSA <= 2` on non-word typos and `veto off` vs. `OSA <= 1` on Archive Collisions.
 
 ---
 
 ## Integration Facts (`ai_snippet.py`)
 
+- **Python/R parity:** On `2,000` MSR rows across `66` prompts (`ambiguity_margin = 0.1`), `ai_snippet.py` matched the R pipeline on **`1,997 / 2,000` (`99.85%`)** of decisions.
 - **Latency on largest prompt (`2026-10-01 7`, `32,255` unique normalized answers):** **`0.25 ms` median**, `2.02 ms` p95, `3.84 ms` max across 100 mixed guesses in pure Python.
-- **Memory footprint:** `60,800` global distractor terms take **`~5.0 MB`** (`4.99 MB`) in a Python `set`.
+- **Memory footprint:** `60,800` global distractor terms take **`4.99 MB`** in Python (`sys.getsizeof` on the `set` plus all string objects).
 
 ---
 
