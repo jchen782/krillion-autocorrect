@@ -6121,6 +6121,11 @@ vertical-align: -.125em;
 </table>
 </div>
 </div>
+<ul>
+<li><strong>Real-word collisions (<code>10.7%</code> / <code>100.0%</code> → <code>0.0%</code>):</strong> Even a strict <code>OSA &lt;= 1</code> matcher without a real-word veto accepts <code>10.7%</code> of off-prompt near-misses (<code>100.0%</code> at <code>OSA &lt;= 2</code> by construction), whereas the prototype blocks all archive-lexicon collisions (<code>0.0%</code>).</li>
+<li><strong>Correction precision (<code>88.0%</code> / <code>85.1%</code> → <code>97.2%</code> / <code>98.9%</code>):</strong> Without keyboard weighting, veto, and ambiguity rejection, roughly <code>12%–15%</code> of <code>OSA &lt;= 1</code> corrections (<code>13.5%–20.9%</code> at <code>OSA &lt;= 2</code>) land on the wrong word. Adding those safeguards cuts the wrong-correction error rate by <strong>4×–18×</strong>.</li>
+<li><strong>Recall tradeoff (<code>81.5%</code> / <code>81.4%</code> → <code>65.9%</code> / <code>75.4%</code>):</strong> Higher precision comes from conservatively rejecting ambiguous multi-candidate matches (<code>margin &lt; 0.7</code>) and high-cost non-adjacent substitutions rather than guessing.</li>
+</ul>
 </section>
 <section id="integration-runtime-notes" class="level3" data-number="7.9">
 <h3 data-number="7.9" class="anchored" data-anchor-id="integration-runtime-notes"><span class="header-section-number">7.9</span> Integration &amp; Runtime Notes</h3>
