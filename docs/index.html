@@ -4084,7 +4084,7 @@ vertical-align: -.125em;
   <li><a href="#keyboard-weighted-edit-distance" id="toc-keyboard-weighted-edit-distance" class="nav-link" data-scroll-target="#keyboard-weighted-edit-distance"><span class="header-section-number">3</span> Keyboard-Weighted Edit Distance</a></li>
   <li><a href="#prototype-threshold" id="toc-prototype-threshold" class="nav-link" data-scroll-target="#prototype-threshold"><span class="header-section-number">4</span> Prototype Threshold</a></li>
   <li><a href="#autocorrect-pipeline" id="toc-autocorrect-pipeline" class="nav-link" data-scroll-target="#autocorrect-pipeline"><span class="header-section-number">5</span> Autocorrect Pipeline</a></li>
-  <li><a href="#evaluation-datasets-all200-prompts" id="toc-evaluation-datasets-all200-prompts" class="nav-link" data-scroll-target="#evaluation-datasets-all200-prompts"><span class="header-section-number">6</span> Evaluation Datasets (All/200 Prompts)</a>
+  <li><a href="#evaluation-datasets" id="toc-evaluation-datasets" class="nav-link" data-scroll-target="#evaluation-datasets"><span class="header-section-number">6</span> Evaluation Datasets</a>
   <ul class="collapse">
   <li><a href="#archive-collision-pairs-symspell" id="toc-archive-collision-pairs-symspell" class="nav-link" data-scroll-target="#archive-collision-pairs-symspell"><span class="header-section-number">6.1</span> Archive Collision Pairs (SymSpell)</a></li>
   <li><a href="#out-of-vocabulary-oov-near-miss-archive" id="toc-out-of-vocabulary-oov-near-miss-archive" class="nav-link" data-scroll-target="#out-of-vocabulary-oov-near-miss-archive"><span class="header-section-number">6.2</span> Out-of-Vocabulary (OOV) Near-Miss Archive</a></li>
@@ -4130,8 +4130,15 @@ vertical-align: -.125em;
 <section id="overview-problem-statement" class="level2" data-number="1">
 <h2 data-number="1" class="anchored" data-anchor-id="overview-problem-statement"><span class="header-section-number">1</span> Overview &amp; Problem Statement</h2>
 <p>Krillion can accept thousands of answers and aliases for a single prompt. The <a href="https://krillion.io/faq">Krillion FAQ</a> describes how a guess like <code>sea monkey</code> can match the nearby alias <code>sea donkey</code> and score as Threebanded Sheephead.</p>
-<p>This prototype accepts exact prompt matches first. It then blocks fuzzy correction when the normalized guess appears in a separate lexicon. Guesses that pass these checks are scored using keyboard-weighted edit distance.</p>
-<p>On the archived prompt “Name a rock or mineral,” the prototype corrects both <code>golf</code> and <code>good</code> to <code>gold</code> with the lexicon check disabled, and rejects both with it enabled. <code>golf</code> illustrates the kind of wrong guess the check can protect. <code>good</code> is a labeled typo for <code>gold</code> in the Microsoft Research corpus and illustrates the cost. Keyboard scoring alone rejects the FAQ’s <code>sea monkey</code> example against <code>sea donkey</code> in a single-alias check (<code>kb_dist = 1.65</code> vs <code>1.55</code> full-phrase cutoff and <code>1.31</code> per-word cutoff on <code>monkey</code> → <code>donkey</code>).</p>
+<p>This prototype sits in front of answer scoring and classifies every guess into one of five outcomes:</p>
+<ol type="1">
+<li><strong><code>exact</code></strong>: Matches a valid answer/alias for today’s prompt as-is.</li>
+<li><strong><code>reject (dif meaning)</code></strong>: Not valid today, but matches another known English word or archive answer — blocked so real words don’t silently snap onto the wrong answer.</li>
+<li><strong><code>corrected</code></strong>: Passes the distance and ambiguity checks and maps to a single scored answer.</li>
+<li><strong><code>rejected (ambiguous)</code></strong>: Two or more distinct valid answers pass the distance cutoff with nearly the same score (<code>margin &lt; 0.7</code>), so the matcher refuses to guess between them.</li>
+<li><strong><code>rejected</code></strong>: No valid answer is close enough.</li>
+</ol>
+<p>On the archived prompt “Name a rock or mineral,” the prototype corrects both <code>golf</code> and <code>good</code> to <code>gold</code> with the lexicon check disabled, and rejects both with it enabled. <code>golf</code> illustrates the kind of wrong guess the check prevents. <code>good</code> is a labeled typo for <code>gold</code> in the Microsoft Research corpus and illustrates the tradeoff (real-word typos are blocked). Keyboard scoring alone rejects the FAQ’s <code>sea monkey</code> example against <code>sea donkey</code> in a single-alias check (<code>kb_dist = 1.65</code> vs <code>1.55</code> full-phrase cutoff and <code>1.31</code> per-word cutoff on <code>monkey</code> → <code>donkey</code>).</p>
 <hr>
 </section>
 <section id="setup-global-lexicon" class="level2" data-number="2">
@@ -4158,7 +4165,7 @@ vertical-align: -.125em;
 </details>
 </div>
 <p>We normalize strings by transliterating accents to ASCII, lowercasing, stripping apostrophes cleanly (<code>&quot;it&#39;s&quot;</code> → <code>&quot;its&quot;</code>), replacing remaining punctuation with spaces, and squishing whitespace.</p>
-<p>For the global distractor lexicon (<code>all_clean_answers</code>), we include common English words from <code>wordfreq</code> alongside archive entries outside the <code>&quot;deep cut&quot;</code> and <code>&quot;krillion&quot;</code> tiers. This is a lexicon-membership check. A hit can be an intentional guess or a real typo.</p>
+<p>For the global distractor lexicon (<code>all_clean_answers</code>), we combine the top 20,000 common English words from <code>wordfreq</code> with Krillion archive answers <strong>excluding</strong> the <code>&quot;deep cut&quot;</code> and <code>&quot;krillion&quot;</code> rarity tiers. Excluding obscure tiers prevents rare trivia names from accidentally vetoing normal typos, and leaves those excluded terms available as an out-of-vocabulary (OOV) stress test below. Keep in mind that lexicon hits are purely dictionary lookups — a blocked guess could be either an intentional wrong guess (<code>golf</code>) or a real-word typo (<code>good</code>).</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -4562,9 +4569,16 @@ vertical-align: -.125em;
 </div>
 <hr>
 </section>
-<section id="evaluation-datasets-all200-prompts" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="evaluation-datasets-all200-prompts"><span class="header-section-number">6</span> Evaluation Datasets (All/200 Prompts)</h2>
-<p>The typo-recovery benchmarks (<code>MSR</code>, <code>GitHub</code>, and <code>Multi-Word</code>) run across all prompts in the Krillion archive. Each external corpus covers the subset of prompts with matching cases. For runtime efficiency, the SymSpell collision and OOV false-positive benchmarks use a fixed 200-prompt sample (<code>set.seed(123)</code>). The archive lexicon is built from the full snapshot, so it can contain answers published after the date of a given prompt.</p>
+<section id="evaluation-datasets" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="evaluation-datasets"><span class="header-section-number">6</span> Evaluation Datasets</h2>
+<p>Each benchmark tests a different failure mode:</p>
+<ul>
+<li><strong>Archive Collision Guesses (200 prompts):</strong> Real English words / non-obscure archive answers within 2 edits of today’s prompt — tests whether the real-word veto blocks plausible wrong words.</li>
+<li><strong>Out-of-Vocabulary (OOV) Near-Misses (200 prompts):</strong> Excluded <code>&quot;deep cut&quot;</code> / <code>&quot;krillion&quot;</code> answers within 2 edits of today’s prompt — stress-tests keyboard scoring when the lexicon veto cannot fire.</li>
+<li><strong>MSR &amp; GitHub Typo Corpora (All prompts):</strong> Real human misspellings mapped onto matching prompt answers — measures typo recovery and correction precision.</li>
+<li><strong>Synthetic Multi-Word (<code>nlpaug</code>) (All prompts):</strong> Two character perturbations applied to multi-word answers — covers phrase-length guesses missing from single-word typo corpora.</li>
+</ul>
+<p>For runtime efficiency, the two SymSpell collision/OOV searches use a fixed 200-prompt sample (<code>set.seed(123)</code>), while the external typo benchmarks run across every prompt in the archive. Because <code>all_clean_answers</code> is built from the full archive snapshot, it can include answers published after a prompt’s original date.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -4934,6 +4948,11 @@ vertical-align: -.125em;
 </section>
 <section id="benchmarks" class="level2" data-number="7">
 <h2 data-number="7" class="anchored" data-anchor-id="benchmarks"><span class="header-section-number">7</span> Benchmarks</h2>
+<p>In the typo benchmarks below, <strong><code>lexicon_hit</code></strong> splits guesses into two distinct regimes:</p>
+<ul>
+<li><code>lexicon_hit == FALSE</code>: genuine non-word typos (the main target for autocorrect recovery).</li>
+<li><code>lexicon_hit == TRUE</code>: typos that happen to spell another real word or archive answer (e.g., typing <code>good</code> for <code>gold</code>), which Step 2 intentionally vetoes (<code>reject (dif meaning)</code>) unless they are already an exact match for another valid answer today (<code>exact (other valid answer)</code>).</li>
+</ul>
 <section id="archive-collision-guesses" class="level3" data-number="7.1">
 <h3 data-number="7.1" class="anchored" data-anchor-id="archive-collision-guesses"><span class="header-section-number">7.1</span> 1. Archive Collision Guesses</h3>
 <p>SymSpell finds near neighbors of accepted strings. A guess can be near several answers, so the benchmark keeps one row per prompt and normalized guess. Any acceptance of these off-prompt guesses is a false correction. The veto-on result is zero false corrections by construction because every guess in this set is in the veto lexicon.</p>
@@ -5431,6 +5450,7 @@ vertical-align: -.125em;
 </section>
 <section id="combined-summary" class="level3" data-number="7.6">
 <h3 data-number="7.6" class="anchored" data-anchor-id="combined-summary"><span class="header-section-number">7.6</span> Combined Summary</h3>
+<p><strong>Pooled</strong> percentages weight every test guess equally (so prompts with many matching typos carry more weight), while <strong>Macro-Averaged</strong> percentages compute rates within each prompt first and then average across prompts equally.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>

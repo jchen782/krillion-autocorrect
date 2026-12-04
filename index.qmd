@@ -24,9 +24,15 @@ project:
 
 Krillion can accept thousands of answers and aliases for a single prompt. The [Krillion FAQ](https://krillion.io/faq) describes how a guess like `sea monkey` can match the nearby alias `sea donkey` and score as Threebanded Sheephead.
 
-This prototype accepts exact prompt matches first. It then blocks fuzzy correction when the normalized guess appears in a separate lexicon. Guesses that pass these checks are scored using keyboard-weighted edit distance.
+This prototype sits in front of answer scoring and classifies every guess into one of five outcomes:
 
-On the archived prompt “Name a rock or mineral,” the prototype corrects both `golf` and `good` to `gold` with the lexicon check disabled, and rejects both with it enabled. `golf` illustrates the kind of wrong guess the check can protect. `good` is a labeled typo for `gold` in the Microsoft Research corpus and illustrates the cost. Keyboard scoring alone rejects the FAQ's `sea monkey` example against `sea donkey` in a single-alias check (`kb_dist = 1.65` vs `1.55` full-phrase cutoff and `1.31` per-word cutoff on `monkey` → `donkey`).
+1. **`exact`**: Matches a valid answer/alias for today's prompt as-is.
+2. **`reject (dif meaning)`**: Not valid today, but matches another known English word or archive answer. These responses are blocked so real words don't silently snap onto the wrong answer.
+3. **`corrected`**: Passes the distance and ambiguity checks and maps to a single scored answer.
+4. **`rejected (ambiguous)`**: Two or more distinct valid answers pass the distance cutoff with nearly the same score (`margin < 0.7`), so the matcher refuses to guess between them.
+5. **`rejected`**: No valid answer is close enough.
+
+On the archived prompt “Name a rock or mineral,” the prototype corrects both `golf` and `good` to `gold` with the lexicon check disabled, and rejects both with it enabled. `golf` illustrates the kind of wrong guess the check prevents. `good` is a labeled typo for `gold` in the Microsoft Research corpus and illustrates the tradeoff (real-word typos are blocked). Keyboard scoring alone rejects the FAQ's `sea monkey` example against `sea donkey` in a single-alias check (`kb_dist = 1.65` vs `1.55` full-phrase cutoff and `1.31` per-word cutoff on `monkey` → `donkey`).
 
 ---
 
@@ -56,7 +62,7 @@ common_words = wordfreq.top_n_list("en", 20000)
 
 We normalize strings by transliterating accents to ASCII, lowercasing, stripping apostrophes cleanly (`"it's"` → `"its"`), replacing remaining punctuation with spaces, and squishing whitespace.
 
-For the global distractor lexicon (`all_clean_answers`), we include common English words from `wordfreq` alongside archive entries outside the `"deep cut"` and `"krillion"` tiers. This is a lexicon-membership check. A hit can be an intentional guess or a real typo.
+For the global distractor lexicon (`all_clean_answers`), we combine the top 20,000 common English words from `wordfreq` with Krillion archive answers **excluding** the `"deep cut"` and `"krillion"` rarity tiers. Excluding obscure tiers prevents rare trivia names from accidentally vetoing normal typos, and leaves those excluded terms available as an out-of-vocabulary (OOV) stress test below. Keep in mind that lexicon hits are purely dictionary lookups, as a blocked guess could be either an intentional wrong guess (`golf`) or a real-word typo (`good`).
 
 ```{r}
 #| label: str-cleaning-and-global-lexicon
@@ -412,9 +418,16 @@ tibble(
 
 ---
 
-## Evaluation Datasets (All/200 Prompts)
+## Evaluation Datasets
 
-The typo-recovery benchmarks (`MSR`, `GitHub`, and `Multi-Word`) run across all prompts in the Krillion archive. Each external corpus covers the subset of prompts with matching cases. For runtime efficiency, the SymSpell collision and OOV false-positive benchmarks use a fixed 200-prompt sample (`set.seed(123)`). The archive lexicon is built from the full snapshot, so it can contain answers published after the date of a given prompt.
+Each benchmark tests a different failure mode:
+
+- **Archive Collision Guesses (200 prompts):** Real English words / non-obscure archive answers within 2 edits of today's prompt — tests whether the real-word veto blocks plausible wrong words.
+- **Out-of-Vocabulary (OOV) Near-Misses (200 prompts):** Excluded `"deep cut"` / `"krillion"` answers within 2 edits of today's prompt — stress-tests keyboard scoring when the lexicon veto cannot fire.
+- **MSR & GitHub Typo Corpora (All prompts):** Real human misspellings mapped onto matching prompt answers — measures typo recovery and correction precision.
+- **Synthetic Multi-Word (`nlpaug`) (All prompts):** Two character perturbations applied to multi-word answers — covers phrase-length guesses missing from single-word typo corpora.
+
+For runtime efficiency, the two SymSpell collision/OOV searches use a fixed 200-prompt sample (`set.seed(123)`), while the external typo benchmarks run across every prompt in the archive. Because `all_clean_answers` is built from the full archive snapshot, it can include answers published after a prompt's original date.
 
 ```{r}
 #| label: sample-krillion-prompts
@@ -642,6 +655,11 @@ test_multi_typo <- test_set |>
 ---
 
 ## Benchmarks
+
+In the typo benchmarks below, **`lexicon_hit`** splits guesses into two distinct regimes:
+
+- `lexicon_hit == FALSE`: genuine non-word typos (the main target for autocorrect recovery).
+- `lexicon_hit == TRUE`: typos that happen to spell another real word or archive answer (e.g., typing `good` for `gold`), which Step 2 intentionally vetoes (`reject (dif meaning)`) unless they are already an exact match for another valid answer today (`exact (other valid answer)`).
 
 ### 1. Archive Collision Guesses
 
@@ -884,6 +902,8 @@ multi_test |>
 
 ### Combined Summary
 
+**Pooled** percentages weight every test guess equally (so prompts with many matching typos carry more weight), while **Macro-Averaged** percentages compute rates within each prompt first and then average across prompts equally.
+
 ```{r}
 #| label: benchmark-summary-table
 
@@ -1045,4 +1065,4 @@ bind_rows(
 - **Aliases and scoring.** The archive benchmark uses canonical answers. A replay with the game's aliases enabled needs the alias-to-answer mapping and should measure whether each guess resolves to the intended scored answer.
 - **Comparison with the game.** Run the current matcher and the prototype with the lexicon check both off and on against the same labeled guesses. Report false acceptances and recovered typos separately, using one guess per prompt for the near-miss sets.
 - **Evaluation scope.** These are selected near-misses and external or synthetic typo examples. They do not estimate the rate of wrong corrections during live play. A chronological replay should build each prompt's lexicon from earlier entries.
-- **Keyboard layout.** The current weights model QWERTY slips. Mobile input, other layouts, and pronunciation-based misspellings may need different scoring.
+- **Keyboard layout.** The current weights can only model QWERTY and Dvorak slips. Mobile input, other layouts, and pronunciation-based misspellings may need different scoring.

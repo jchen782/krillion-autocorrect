@@ -20,6 +20,7 @@ project:
     type: website
 ---
 
+This diagnostic report breaks down the **`~6.0%` flagged acceptance rate** observed on out-of-vocabulary (OOV) near-misses (`"deep cut"` and `"krillion"` answers excluded from the global real-word veto lexicon). Because the public archive only lists canonical answers without official aliases, it separates benign formatting/plural variants (`space-only` and `terminal-s` differences) from distinct-word collisions, displays prompt denominators (`flagged / tested`), and compares `kb_dist` distributions against genuine typos.
 
 ```{r}
 library(tidyverse)
