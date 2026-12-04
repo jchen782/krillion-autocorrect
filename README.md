@@ -1,6 +1,6 @@
 # Custom Autocorrect Prototype for Krillion.io
 
-This repository contains a typo-matching and collision-rejection prototype built for [Krillion.io](https://krillion.io) using the public prompt/answer archive (`krillion_responses.csv`, 749 prompts). It is designed to solve the **closed-set alias collision** problem described in the [Krillion FAQ](https://krillion.io/faq) — where a wrong guess like `sea monkey` can match a nearby valid alias like `sea donkey` (*Threebanded Sheephead*) — without snapping unrelated real words onto wrong answers (e.g., `golf` → `gold`).
+This repository contains a typo-matching and collision-rejection prototype built for [Krillion.io](https://krillion.io) using the answer archive with 749 prompts. It is designed to solve the **closed-set alias collision** problem described in the [Krillion FAQ](https://krillion.io/faq) — where a wrong guess like `sea monkey` can match a nearby valid alias like `sea donkey` (*Threebanded Sheephead*) — without snapping unrelated real words onto wrong answers (e.g., `golf` → `gold`).
 
 Live report (recommended over raw PDFs): **[jchen782.github.io/krillion-autocorrect](https://jchen782.github.io/krillion-autocorrect/)** (source: [index.qmd](index.qmd)) · Python reference module: **[ai_snippet.py](ai_snippet.py)**
 
