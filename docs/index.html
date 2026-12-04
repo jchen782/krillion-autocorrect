@@ -4099,7 +4099,9 @@ vertical-align: -.125em;
   <li><a href="#github-typo-corpus" id="toc-github-typo-corpus" class="nav-link" data-scroll-target="#github-typo-corpus"><span class="header-section-number">7.4</span> 4. GitHub Typo Corpus</a></li>
   <li><a href="#multi-word-nlpaug-benchmark" id="toc-multi-word-nlpaug-benchmark" class="nav-link" data-scroll-target="#multi-word-nlpaug-benchmark"><span class="header-section-number">7.5</span> 5. Multi-Word <code>nlpaug</code> Benchmark</a></li>
   <li><a href="#combined-summary" id="toc-combined-summary" class="nav-link" data-scroll-target="#combined-summary"><span class="header-section-number">7.6</span> Combined Summary</a></li>
-  <li><a href="#ambiguity-margin-cross-validation-5-fold-prompt-disjoint" id="toc-ambiguity-margin-cross-validation-5-fold-prompt-disjoint" class="nav-link" data-scroll-target="#ambiguity-margin-cross-validation-5-fold-prompt-disjoint"><span class="header-section-number">7.7</span> Ambiguity Margin Cross-Validation (5-Fold Prompt-Disjoint)</a></li>
+  <li><a href="#ambiguity-margin-sensitivity-analysis-five-disjoint-prompt-groups" id="toc-ambiguity-margin-sensitivity-analysis-five-disjoint-prompt-groups" class="nav-link" data-scroll-target="#ambiguity-margin-sensitivity-analysis-five-disjoint-prompt-groups"><span class="header-section-number">7.7</span> Ambiguity Margin Sensitivity Analysis (Five Disjoint Prompt Groups)</a></li>
+  <li><a href="#naive-baseline-comparison-osa-1-and-osa-2" id="toc-naive-baseline-comparison-osa-1-and-osa-2" class="nav-link" data-scroll-target="#naive-baseline-comparison-osa-1-and-osa-2"><span class="header-section-number">7.8</span> Naive Baseline Comparison (<code>OSA &lt;= 1</code> and <code>OSA &lt;= 2</code>)</a></li>
+  <li><a href="#integration-runtime-notes" id="toc-integration-runtime-notes" class="nav-link" data-scroll-target="#integration-runtime-notes"><span class="header-section-number">7.9</span> Integration &amp; Runtime Notes</a></li>
   </ul></li>
   <li><a href="#limitations-and-next-test" id="toc-limitations-and-next-test" class="nav-link" data-scroll-target="#limitations-and-next-test"><span class="header-section-number">8</span> Limitations and Next Test</a></li>
   </ul>
@@ -4130,7 +4132,7 @@ vertical-align: -.125em;
 <section id="overview-problem-statement" class="level2" data-number="1">
 <h2 data-number="1" class="anchored" data-anchor-id="overview-problem-statement"><span class="header-section-number">1</span> Overview &amp; Problem Statement</h2>
 <p>Krillion can accept thousands of answers and aliases for a single prompt. The <a href="https://krillion.io/faq">Krillion FAQ</a> describes how a guess like <code>sea monkey</code> can match the nearby alias <code>sea donkey</code> and score as Threebanded Sheephead.</p>
-<p>This prototype sits in front of answer scoring and classifies every guess into one of five outcomes:</p>
+<p>This prototype sits in front of answer scoring and classifies every guess into one of five outcomes (or six in evaluation tables, where <code>exact</code> is split between hitting the labeled <code>target</code> vs. another valid answer for that prompt):</p>
 <ol type="1">
 <li><strong><code>exact</code></strong>: Matches a valid answer/alias for today’s prompt as-is.</li>
 <li><strong><code>reject (dif meaning)</code></strong>: Not valid today, but matches another known English word or archive answer. These responses are blocked so real words don’t silently snap onto the wrong answer.</li>
@@ -4138,7 +4140,7 @@ vertical-align: -.125em;
 <li><strong><code>rejected (ambiguous)</code></strong>: Two or more distinct valid answers pass the distance cutoff with nearly the same score (<code>margin &lt; 0.7</code>), so the matcher refuses to guess between them.</li>
 <li><strong><code>rejected</code></strong>: No valid answer is close enough.</li>
 </ol>
-<p>On the archived prompt “Name a rock or mineral,” the prototype corrects both <code>golf</code> and <code>good</code> to <code>gold</code> with the lexicon check disabled, and rejects both with it enabled. <code>golf</code> illustrates the kind of wrong guess the check prevents. <code>good</code> is a labeled typo for <code>gold</code> in the Microsoft Research corpus and illustrates the tradeoff (real-word typos are blocked). Keyboard scoring alone rejects the FAQ’s <code>sea monkey</code> example against <code>sea donkey</code> in a single-alias check (<code>kb_dist = 1.65</code> vs <code>1.55</code> full-phrase cutoff and <code>1.31</code> per-word cutoff on <code>monkey</code> → <code>donkey</code>).</p>
+<p>On the archived prompt “Name a rock or mineral,” the prototype corrects both <code>golf</code> and <code>good</code> to <code>gold</code> with the lexicon check disabled, and rejects both with it enabled. <code>golf</code> illustrates the kind of wrong guess the check prevents. <code>good</code> is a labeled typo for <code>gold</code> in the Microsoft Research corpus and illustrates the tradeoff (real-word typos are blocked). Keyboard scoring alone rejects the FAQ’s <code>sea monkey</code> example against <code>sea donkey</code> in a single-alias check (<code>kb_dist = 1.65</code> vs <code>1.55</code> full-phrase cutoff — a narrow <code>0.10</code> margin — and <code>1.31</code> per-word cutoff on <code>monkey</code> → <code>donkey</code>).</p>
 <hr>
 </section>
 <section id="setup-global-lexicon" class="level2" data-number="2">
@@ -4356,7 +4358,7 @@ vertical-align: -.125em;
 <li>Reject guesses found in the off-prompt lexicon. A rejection sets <code>vetoed_input</code> and leaves both match fields empty.</li>
 <li>Prune candidates by length, then use unweighted optimal string alignment (OSA) distance as a lower bound on weighted distance for the bundled QWERTY matrix. For pairs of length five or less, require at most one OSA edit. Score at most 100 candidates, ordered by OSA when the cap applies.</li>
 <li>Apply the weighted cutoff. For phrases with the same number of words, also check the edit budget of each aligned word.</li>
-<li>Rank eligible matches by weighted distance and keep the best alias for each canonical answer. Reject a match of any length if another eligible canonical answer is less than <code>0.7</code> cost units away (<code>ambiguity_margin = 0.7</code>, selected via 5-fold prompt-disjoint cross-validation). Use shortlist order for remaining ties. The benchmark starts with answers ordered by ascending points.</li>
+<li>Rank eligible matches by weighted distance and keep the best alias for each canonical answer. Reject a match of any length if another eligible canonical answer is less than <code>0.7</code> cost units away (<code>ambiguity_margin = 0.7</code>, examined in the five-group prompt-disjoint sensitivity analysis below). Use shortlist order for remaining ties. The benchmark starts with answers ordered by ascending points.</li>
 </ol>
 <p>Pass <code>answer_ids</code> as a named character vector keyed by normalized answer or alias, with one stable ID per scored answer. For example, both <code>sea donkey</code> and <code>threebanded sheephead</code> can map to the same ID. <code>matched_answer</code> records the accepted normalized string and <code>matched_answer_id</code> is the scoring key. The canonical-answer benchmark defaults to using the normalized answer itself as the ID because the archive export has no ID column.</p>
 <div class="cell">
@@ -4818,18 +4820,7 @@ vertical-align: -.125em;
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">pull</span>(answer) <span class="sc">|&gt;</span></span>
 <span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">normalize_str</span>() <span class="sc">|&gt;</span></span>
 <span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">unique</span>() <span class="sc">|&gt;</span></span>
-<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">discard</span>(<span class="sc">~</span> .x <span class="sc">==</span> <span class="st">&quot;&quot;</span>)</span>
-<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>make_hash_set <span class="ot">&lt;-</span> <span class="cf">function</span>(keys) {</span>
-<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>    keys <span class="ot">&lt;-</span> <span class="fu">unique</span>(keys[<span class="fu">nzchar</span>(keys)])</span>
-<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>    env <span class="ot">&lt;-</span> <span class="fu">new.env</span>(<span class="at">hash =</span> <span class="cn">TRUE</span>, <span class="at">parent =</span> <span class="fu">emptyenv</span>(), <span class="at">size =</span> <span class="fu">max</span>(<span class="dv">1</span>L, <span class="fu">length</span>(keys)))</span>
-<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(keys) <span class="sc">&gt;</span> <span class="dv">0</span>L) {</span>
-<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>        <span class="fu">list2env</span>(<span class="fu">setNames</span>(<span class="fu">rep</span>(<span class="fu">list</span>(<span class="cn">TRUE</span>), <span class="fu">length</span>(keys)), keys), <span class="at">envir =</span> env)</span>
-<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>    env</span>
-<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>all_clean_set <span class="ot">&lt;-</span> <span class="fu">make_hash_set</span>(all_clean_answers)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">discard</span>(<span class="sc">~</span> .x <span class="sc">==</span> <span class="st">&quot;&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <div class="cell">
@@ -5822,9 +5813,10 @@ vertical-align: -.125em;
 </div>
 </div>
 </section>
-<section id="ambiguity-margin-cross-validation-5-fold-prompt-disjoint" class="level3" data-number="7.7">
-<h3 data-number="7.7" class="anchored" data-anchor-id="ambiguity-margin-cross-validation-5-fold-prompt-disjoint"><span class="header-section-number">7.7</span> Ambiguity Margin Cross-Validation (5-Fold Prompt-Disjoint)</h3>
-<p>To select <code>ambiguity_margin = 0.7</code> without overfitting, we re-score the <code>rejected (ambiguous)</code> rows with <code>ambiguity_margin = 0</code> and evaluate candidate margins across five prompt-disjoint folds on deduplicated MSR triples and GitHub typo pairs.</p>
+<section id="ambiguity-margin-sensitivity-analysis-five-disjoint-prompt-groups" class="level3" data-number="7.7">
+<h3 data-number="7.7" class="anchored" data-anchor-id="ambiguity-margin-sensitivity-analysis-five-disjoint-prompt-groups"><span class="header-section-number">7.7</span> Ambiguity Margin Sensitivity Analysis (Five Disjoint Prompt Groups)</h3>
+<p>We re-score the <code>rejected (ambiguous)</code> rows with <code>ambiguity_margin = 0</code> and compare candidate margins within five disjoint groups of prompts on deduplicated MSR triples and GitHub typo pairs. The table averages each metric across the five groups. At margin <code>0.7</code>, mean correction precision is 97.24% for MSR and 98.89% for GitHub, with corresponding losses of 6.80% and 5.35% of correct recoveries relative to disabling the ambiguity guard.</p>
+<p>The same groups are used to compare all margins. An independent evaluation should select a margin on development prompts and measure it on held-out prompts. These results describe sensitivity to the margin and do not establish held-out performance for the selected setting.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -5905,11 +5897,11 @@ vertical-align: -.125em;
 <span id="cb29-75"><a href="#cb29-75" aria-hidden="true" tabindex="-1"></a>    <span class="fu">eval_cv</span>(msr_cv_data, <span class="st">&quot;MSR (deduplicated)&quot;</span>),</span>
 <span id="cb29-76"><a href="#cb29-76" aria-hidden="true" tabindex="-1"></a>    <span class="fu">eval_cv</span>(github_cv_data, <span class="st">&quot;GitHub Typo Corpus&quot;</span>)</span>
 <span id="cb29-77"><a href="#cb29-77" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
-<span id="cb29-78"><a href="#cb29-78" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="at">caption =</span> <span class="st">&quot;5-Fold Prompt-Disjoint Cross-Validation of Ambiguity Margin&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb29-78"><a href="#cb29-78" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="at">caption =</span> <span class="st">&quot;Ambiguity Margin Sensitivity Across Five Disjoint Prompt Groups&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
-<caption>5-Fold Prompt-Disjoint Cross-Validation of Ambiguity Margin</caption>
+<caption>Ambiguity Margin Sensitivity Across Five Disjoint Prompt Groups</caption>
 <colgroup>
 <col style="width: 25%">
 <col style="width: 9%">
@@ -6001,6 +5993,142 @@ vertical-align: -.125em;
 </table>
 </div>
 </div>
+</section>
+<section id="naive-baseline-comparison-osa-1-and-osa-2" class="level3" data-number="7.8">
+<h3 data-number="7.8" class="anchored" data-anchor-id="naive-baseline-comparison-osa-1-and-osa-2"><span class="header-section-number">7.8</span> Naive Baseline Comparison (<code>OSA &lt;= 1</code> and <code>OSA &lt;= 2</code>)</h3>
+<p>To quantify what keyboard weighting, the real-word veto, and the ambiguity guard add over plain edit distance, we compare two naive baselines (<code>stringdist::amatch</code> with unweighted <code>OSA &lt;= 1</code> and <code>OSA &lt;= 2</code>, no veto, no ambiguity guard) against the prototype across the 200-prompt Archive Collision set, deduplicated MSR, and GitHub.</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>eval_naive_osa <span class="ot">&lt;-</span> <span class="cf">function</span>(max_d) {</span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 1. Archive Collisions (200 prompts)</span></span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>    fp_acc <span class="ot">&lt;-</span> <span class="fu">map_dbl</span>(fp_test_set, \(prompt) {</span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a>        clean_test <span class="ot">&lt;-</span> <span class="fu">prep_prompt_answers</span>(prompt)</span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>        guesses <span class="ot">&lt;-</span> archive_guesses <span class="sc">|&gt;</span> <span class="fu">filter</span>(prompt_id <span class="sc">==</span> <span class="fu">first</span>(prompt<span class="sc">$</span>prompt_id)) <span class="sc">|&gt;</span> <span class="fu">pull</span>(term)</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> (<span class="fu">length</span>(guesses) <span class="sc">==</span> <span class="dv">0</span>) <span class="fu">return</span>(<span class="cn">NA_real_</span>)</span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>        m <span class="ot">&lt;-</span> <span class="fu">amatch</span>(guesses, clean_test, <span class="at">method =</span> <span class="st">&quot;osa&quot;</span>, <span class="at">maxDist =</span> max_d)</span>
+<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a>        <span class="fu">sum</span>(<span class="sc">!</span><span class="fu">is.na</span>(m))</span>
+<span id="cb30-9"><a href="#cb30-9" aria-hidden="true" tabindex="-1"></a>    })</span>
+<span id="cb30-10"><a href="#cb30-10" aria-hidden="true" tabindex="-1"></a>    fp_n <span class="ot">&lt;-</span> <span class="fu">nrow</span>(archive_guesses)</span>
+<span id="cb30-11"><a href="#cb30-11" aria-hidden="true" tabindex="-1"></a>    fp_rate <span class="ot">&lt;-</span> <span class="fu">sum</span>(fp_acc, <span class="at">na.rm =</span> <span class="cn">TRUE</span>) <span class="sc">/</span> fp_n</span>
+<span id="cb30-12"><a href="#cb30-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-13"><a href="#cb30-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 2. MSR (deduped) &amp; GitHub</span></span>
+<span id="cb30-14"><a href="#cb30-14" aria-hidden="true" tabindex="-1"></a>    run_typo_set <span class="ot">&lt;-</span> <span class="cf">function</span>(df, tcol) {</span>
+<span id="cb30-15"><a href="#cb30-15" aria-hidden="true" tabindex="-1"></a>        res <span class="ot">&lt;-</span> df <span class="sc">|&gt;</span></span>
+<span id="cb30-16"><a href="#cb30-16" aria-hidden="true" tabindex="-1"></a>            <span class="fu">group_by</span>(prompt_id) <span class="sc">|&gt;</span></span>
+<span id="cb30-17"><a href="#cb30-17" aria-hidden="true" tabindex="-1"></a>            <span class="fu">group_modify</span>(\(sub, key) {</span>
+<span id="cb30-18"><a href="#cb30-18" aria-hidden="true" tabindex="-1"></a>                clean_test <span class="ot">&lt;-</span> <span class="fu">prep_prompt_answers</span>(prompt_lookup_ans[[key<span class="sc">$</span>prompt_id]])</span>
+<span id="cb30-19"><a href="#cb30-19" aria-hidden="true" tabindex="-1"></a>                idx <span class="ot">&lt;-</span> <span class="fu">amatch</span>(sub<span class="sc">$</span>typo, clean_test, <span class="at">method =</span> <span class="st">&quot;osa&quot;</span>, <span class="at">maxDist =</span> max_d)</span>
+<span id="cb30-20"><a href="#cb30-20" aria-hidden="true" tabindex="-1"></a>                sub <span class="sc">|&gt;</span> <span class="fu">mutate</span>(<span class="at">naive_match =</span> clean_test[idx])</span>
+<span id="cb30-21"><a href="#cb30-21" aria-hidden="true" tabindex="-1"></a>            }) <span class="sc">|&gt;</span></span>
+<span id="cb30-22"><a href="#cb30-22" aria-hidden="true" tabindex="-1"></a>            <span class="fu">ungroup</span>()</span>
+<span id="cb30-23"><a href="#cb30-23" aria-hidden="true" tabindex="-1"></a>        non_exact <span class="ot">&lt;-</span> res <span class="sc">|&gt;</span> <span class="fu">filter</span>(<span class="sc">!</span>(typo <span class="sc">%in%</span> all_clean_answers))</span>
+<span id="cb30-24"><a href="#cb30-24" aria-hidden="true" tabindex="-1"></a>        right <span class="ot">&lt;-</span> <span class="fu">sum</span>(non_exact<span class="sc">$</span>naive_match <span class="sc">==</span> non_exact[[tcol]], <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb30-25"><a href="#cb30-25" aria-hidden="true" tabindex="-1"></a>        wrong <span class="ot">&lt;-</span> <span class="fu">sum</span>(<span class="sc">!</span><span class="fu">is.na</span>(non_exact<span class="sc">$</span>naive_match) <span class="sc">&amp;</span> non_exact<span class="sc">$</span>naive_match <span class="sc">!=</span> non_exact[[tcol]])</span>
+<span id="cb30-26"><a href="#cb30-26" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Include real-word typos falsely matched by naive matcher (no veto!)</span></span>
+<span id="cb30-27"><a href="#cb30-27" aria-hidden="true" tabindex="-1"></a>        rw <span class="ot">&lt;-</span> res <span class="sc">|&gt;</span> <span class="fu">filter</span>(typo <span class="sc">%in%</span> all_clean_answers, <span class="fu">is.na</span>(naive_match) <span class="sc">==</span> <span class="cn">FALSE</span>)</span>
+<span id="cb30-28"><a href="#cb30-28" aria-hidden="true" tabindex="-1"></a>        rw_wrong <span class="ot">&lt;-</span> <span class="fu">sum</span>(rw<span class="sc">$</span>naive_match <span class="sc">!=</span> rw[[tcol]])</span>
+<span id="cb30-29"><a href="#cb30-29" aria-hidden="true" tabindex="-1"></a>        total_wrong <span class="ot">&lt;-</span> wrong <span class="sc">+</span> rw_wrong</span>
+<span id="cb30-30"><a href="#cb30-30" aria-hidden="true" tabindex="-1"></a>        total_right <span class="ot">&lt;-</span> <span class="fu">sum</span>(res<span class="sc">$</span>naive_match <span class="sc">==</span> res[[tcol]], <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb30-31"><a href="#cb30-31" aria-hidden="true" tabindex="-1"></a>        <span class="fu">tibble</span>(</span>
+<span id="cb30-32"><a href="#cb30-32" aria-hidden="true" tabindex="-1"></a>            <span class="at">prec =</span> total_right <span class="sc">/</span> (total_right <span class="sc">+</span> total_wrong),</span>
+<span id="cb30-33"><a href="#cb30-33" aria-hidden="true" tabindex="-1"></a>            <span class="at">nw_recall =</span> right <span class="sc">/</span> <span class="fu">nrow</span>(non_exact)</span>
+<span id="cb30-34"><a href="#cb30-34" aria-hidden="true" tabindex="-1"></a>        )</span>
+<span id="cb30-35"><a href="#cb30-35" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb30-36"><a href="#cb30-36" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-37"><a href="#cb30-37" aria-hidden="true" tabindex="-1"></a>    msr_s <span class="ot">&lt;-</span> <span class="fu">run_typo_set</span>(msr_test <span class="sc">|&gt;</span> <span class="fu">distinct</span>(typo, fix, prompt_id, <span class="at">.keep_all =</span> <span class="cn">TRUE</span>), <span class="st">&quot;fix&quot;</span>)</span>
+<span id="cb30-38"><a href="#cb30-38" aria-hidden="true" tabindex="-1"></a>    gh_s  <span class="ot">&lt;-</span> <span class="fu">run_typo_set</span>(github_test, <span class="st">&quot;correction&quot;</span>)</span>
+<span id="cb30-39"><a href="#cb30-39" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tibble</span>(</span>
+<span id="cb30-40"><a href="#cb30-40" aria-hidden="true" tabindex="-1"></a>        <span class="at">matcher =</span> <span class="fu">paste0</span>(<span class="st">&quot;Naive OSA &lt;= &quot;</span>, max_d, <span class="st">&quot; (no veto / no margin)&quot;</span>),</span>
+<span id="cb30-41"><a href="#cb30-41" aria-hidden="true" tabindex="-1"></a>        <span class="at">archive_collision_accept =</span> scales<span class="sc">::</span><span class="fu">percent</span>(fp_rate, <span class="at">accuracy =</span> <span class="fl">0.1</span>),</span>
+<span id="cb30-42"><a href="#cb30-42" aria-hidden="true" tabindex="-1"></a>        <span class="at">msr_precision =</span> scales<span class="sc">::</span><span class="fu">percent</span>(msr_s<span class="sc">$</span>prec, <span class="at">accuracy =</span> <span class="fl">0.1</span>),</span>
+<span id="cb30-43"><a href="#cb30-43" aria-hidden="true" tabindex="-1"></a>        <span class="at">msr_nonword_recall =</span> scales<span class="sc">::</span><span class="fu">percent</span>(msr_s<span class="sc">$</span>nw_recall, <span class="at">accuracy =</span> <span class="fl">0.1</span>),</span>
+<span id="cb30-44"><a href="#cb30-44" aria-hidden="true" tabindex="-1"></a>        <span class="at">github_precision =</span> scales<span class="sc">::</span><span class="fu">percent</span>(gh_s<span class="sc">$</span>prec, <span class="at">accuracy =</span> <span class="fl">0.1</span>),</span>
+<span id="cb30-45"><a href="#cb30-45" aria-hidden="true" tabindex="-1"></a>        <span class="at">github_nonword_recall =</span> scales<span class="sc">::</span><span class="fu">percent</span>(gh_s<span class="sc">$</span>nw_recall, <span class="at">accuracy =</span> <span class="fl">0.1</span>)</span>
+<span id="cb30-46"><a href="#cb30-46" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb30-47"><a href="#cb30-47" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb30-48"><a href="#cb30-48" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-49"><a href="#cb30-49" aria-hidden="true" tabindex="-1"></a>proto_summary <span class="ot">&lt;-</span> <span class="cf">function</span>(df, tcol) {</span>
+<span id="cb30-50"><a href="#cb30-50" aria-hidden="true" tabindex="-1"></a>    nw <span class="ot">&lt;-</span> df <span class="sc">|&gt;</span> <span class="fu">filter</span>(<span class="sc">!</span>(typo <span class="sc">%in%</span> all_clean_answers), confidence <span class="sc">!=</span> <span class="st">&quot;exact&quot;</span>)</span>
+<span id="cb30-51"><a href="#cb30-51" aria-hidden="true" tabindex="-1"></a>    r <span class="ot">&lt;-</span> <span class="fu">sum</span>(nw<span class="sc">$</span>confidence <span class="sc">==</span> <span class="st">&quot;corrected&quot;</span> <span class="sc">&amp;</span> nw<span class="sc">$</span>matched_answer <span class="sc">==</span> nw[[tcol]], <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb30-52"><a href="#cb30-52" aria-hidden="true" tabindex="-1"></a>    w <span class="ot">&lt;-</span> <span class="fu">sum</span>(nw<span class="sc">$</span>confidence <span class="sc">==</span> <span class="st">&quot;corrected&quot;</span> <span class="sc">&amp;</span> nw<span class="sc">$</span>matched_answer <span class="sc">!=</span> nw[[tcol]], <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb30-53"><a href="#cb30-53" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tibble</span>(<span class="at">prec =</span> r <span class="sc">/</span> (r <span class="sc">+</span> w), <span class="at">nw_recall =</span> r <span class="sc">/</span> <span class="fu">nrow</span>(nw))</span>
+<span id="cb30-54"><a href="#cb30-54" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb30-55"><a href="#cb30-55" aria-hidden="true" tabindex="-1"></a>p_msr <span class="ot">&lt;-</span> <span class="fu">proto_summary</span>(msr_test <span class="sc">|&gt;</span> <span class="fu">distinct</span>(typo, fix, prompt_id, <span class="at">.keep_all =</span> <span class="cn">TRUE</span>), <span class="st">&quot;fix&quot;</span>)</span>
+<span id="cb30-56"><a href="#cb30-56" aria-hidden="true" tabindex="-1"></a>p_gh  <span class="ot">&lt;-</span> <span class="fu">proto_summary</span>(github_test, <span class="st">&quot;correction&quot;</span>)</span>
+<span id="cb30-57"><a href="#cb30-57" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-58"><a href="#cb30-58" aria-hidden="true" tabindex="-1"></a><span class="fu">bind_rows</span>(</span>
+<span id="cb30-59"><a href="#cb30-59" aria-hidden="true" tabindex="-1"></a>    <span class="fu">eval_naive_osa</span>(<span class="dv">1</span>),</span>
+<span id="cb30-60"><a href="#cb30-60" aria-hidden="true" tabindex="-1"></a>    <span class="fu">eval_naive_osa</span>(<span class="dv">2</span>),</span>
+<span id="cb30-61"><a href="#cb30-61" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tibble</span>(</span>
+<span id="cb30-62"><a href="#cb30-62" aria-hidden="true" tabindex="-1"></a>        <span class="at">matcher =</span> <span class="st">&quot;Prototype (kb_dist + veto + margin 0.7)&quot;</span>,</span>
+<span id="cb30-63"><a href="#cb30-63" aria-hidden="true" tabindex="-1"></a>        <span class="at">archive_collision_accept =</span> scales<span class="sc">::</span><span class="fu">percent</span>(<span class="fu">mean</span>(fp_results<span class="sc">$</span>with_veto <span class="sc">==</span> <span class="st">&quot;corrected&quot;</span>), <span class="at">accuracy =</span> <span class="fl">0.1</span>),</span>
+<span id="cb30-64"><a href="#cb30-64" aria-hidden="true" tabindex="-1"></a>        <span class="at">msr_precision =</span> scales<span class="sc">::</span><span class="fu">percent</span>(p_msr<span class="sc">$</span>prec, <span class="at">accuracy =</span> <span class="fl">0.1</span>),</span>
+<span id="cb30-65"><a href="#cb30-65" aria-hidden="true" tabindex="-1"></a>        <span class="at">msr_nonword_recall =</span> scales<span class="sc">::</span><span class="fu">percent</span>(p_msr<span class="sc">$</span>nw_recall, <span class="at">accuracy =</span> <span class="fl">0.1</span>),</span>
+<span id="cb30-66"><a href="#cb30-66" aria-hidden="true" tabindex="-1"></a>        <span class="at">github_precision =</span> scales<span class="sc">::</span><span class="fu">percent</span>(p_gh<span class="sc">$</span>prec, <span class="at">accuracy =</span> <span class="fl">0.1</span>),</span>
+<span id="cb30-67"><a href="#cb30-67" aria-hidden="true" tabindex="-1"></a>        <span class="at">github_nonword_recall =</span> scales<span class="sc">::</span><span class="fu">percent</span>(p_gh<span class="sc">$</span>nw_recall, <span class="at">accuracy =</span> <span class="fl">0.1</span>)</span>
+<span id="cb30-68"><a href="#cb30-68" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb30-69"><a href="#cb30-69" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb30-70"><a href="#cb30-70" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="at">caption =</span> <span class="st">&quot;Naive Unweighted OSA Baselines vs. Prototype&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Naive Unweighted OSA Baselines vs. Prototype</caption>
+<colgroup>
+<col style="width: 29%">
+<col style="width: 18%">
+<col style="width: 10%">
+<col style="width: 13%">
+<col style="width: 12%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">matcher</th>
+<th style="text-align: left;">archive_collision_accept</th>
+<th style="text-align: left;">msr_precision</th>
+<th style="text-align: left;">msr_nonword_recall</th>
+<th style="text-align: left;">github_precision</th>
+<th style="text-align: left;">github_nonword_recall</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Naive OSA &lt;= 1 (no veto / no margin)</td>
+<td style="text-align: left;">10.7%</td>
+<td style="text-align: left;">88.0%</td>
+<td style="text-align: left;">81.5%</td>
+<td style="text-align: left;">85.1%</td>
+<td style="text-align: left;">81.4%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Naive OSA &lt;= 2 (no veto / no margin)</td>
+<td style="text-align: left;">100.0%</td>
+<td style="text-align: left;">86.5%</td>
+<td style="text-align: left;">89.9%</td>
+<td style="text-align: left;">79.1%</td>
+<td style="text-align: left;">87.8%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Prototype (kb_dist + veto + margin 0.7)</td>
+<td style="text-align: left;">0.0%</td>
+<td style="text-align: left;">97.2%</td>
+<td style="text-align: left;">65.9%</td>
+<td style="text-align: left;">98.9%</td>
+<td style="text-align: left;">75.4%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="integration-runtime-notes" class="level3" data-number="7.9">
+<h3 data-number="7.9" class="anchored" data-anchor-id="integration-runtime-notes"><span class="header-section-number">7.9</span> Integration &amp; Runtime Notes</h3>
+<ul>
+<li><strong>Largest-prompt latency (<code>ai_snippet.py</code>):</strong> On the largest archived prompt (<code>2026-10-01 7</code>, <code>32,255</code> unique normalized answers), <code>ai_snippet.py</code> measured <strong><code>0.25 ms</code> median</strong> (<code>2.02 ms</code> p95, <code>3.84 ms</code> max) across 100 mixed guesses, with a <strong><code>~5.0 MB</code></strong> Python <code>set</code> footprint for <code>60,800</code> distractor terms.</li>
+<li><strong>Length edge behavior:</strong> Because <code>max_dist(L) = 0.957 + 0.059 * L</code> exceeds <code>sub_cap = 2.0</code> once <code>L &gt;= 18</code>, any single-character substitution on strings of 18+ characters passes the distance cutoff unless blocked by the real-word veto or <code>ambiguity_margin</code>.</li>
+<li><strong>Shortlist cap:</strong> When more than <code>100</code> candidates pass the coarse OSA filter, only the top <code>100</code> ordered by unweighted OSA are scored with keyboard distance.</li>
+</ul>
 <hr>
 </section>
 </section>

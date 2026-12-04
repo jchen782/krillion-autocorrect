@@ -70,7 +70,7 @@ fp_oov_analysis <- fp_oov_results |>
     mutate(
         prompt_label = if_else(
             !is.na(prompt_txt),
-            paste0(str_trunc(prompt_txt, 38), " (", prompt_id, ")"),
+            paste0(str_trunc(prompt_txt, 30), " (", prompt_id, ")"),
             prompt_id
         ),
         input_len = nchar(oov_input),
@@ -141,9 +141,13 @@ prompt_fp_summary |>
     slice_max(fp_rate, n = 20, with_ties = FALSE) |>
     ggplot(aes(x = reorder(prompt_label, fp_rate), y = fp_rate, size = n_fp)) +
     geom_point(color = "steelblue") +
-    geom_text(aes(label = paste0(n_fp, "/", n_total)), hjust = -0.2, size = 3, show.legend = FALSE) +
+    geom_text(aes(label = paste0(n_fp, "/", n_total)), hjust = -0.2, size = 2.8, show.legend = FALSE) +
     coord_flip() +
-    scale_y_continuous(labels = scales::percent, expand = expansion(mult = c(0.05, 0.18))) +
+    scale_y_continuous(
+        labels = scales::percent,
+        breaks = scales::pretty_breaks(n = 4),
+        expand = expansion(mult = c(0.05, 0.25))
+    ) +
     labs(
         title = "Top 20 Prompts by OOV Flagged Acceptance Rate (All)",
         subtitle = "Labels show flagged / tested counts",
@@ -158,9 +162,13 @@ prompt_fp_summary |>
     slice_max(fp_rate, n = 20, with_ties = FALSE) |>
     ggplot(aes(x = reorder(prompt_label, fp_rate), y = fp_rate, size = n_fp)) +
     geom_point(color = "steelblue") +
-    geom_text(aes(label = paste0(n_fp, "/", n_total)), hjust = -0.2, size = 3, show.legend = FALSE) +
+    geom_text(aes(label = paste0(n_fp, "/", n_total)), hjust = -0.2, size = 2.8, show.legend = FALSE) +
     coord_flip() +
-    scale_y_continuous(labels = scales::percent, expand = expansion(mult = c(0.05, 0.18))) +
+    scale_y_continuous(
+        labels = scales::percent,
+        breaks = scales::pretty_breaks(n = 4),
+        expand = expansion(mult = c(0.05, 0.25))
+    ) +
     labs(
         title = "Top 20 Prompts by OOV Flagged Acceptance Rate (n >= 20)",
         subtitle = "Excludes small-denominator prompts (< 20 OOV cases)",
@@ -201,11 +209,12 @@ fp_oov_analysis |>
     geom_text(
         data = len_totals,
         aes(x = input_len, y = total_rate, label = n_total, fill = NULL),
-        vjust = -0.35,
-        size = 2.6,
-        angle = 45
+        vjust = 0.5,
+        hjust = -0.15,
+        size = 2.2,
+        angle = 90
     ) +
-    scale_y_continuous(labels = scales::percent, expand = expansion(mult = c(0, 0.14))) +
+    scale_y_continuous(labels = scales::percent, expand = expansion(mult = c(0, 0.22))) +
     labs(
         title = "OOV Flagged Acceptance Rate by Input Length and Variant Type",
         subtitle = "Numbers above bars show total OOV near-misses tested at each length",
@@ -252,13 +261,15 @@ bind_rows(genuine_typo_dist, oov_dist) |>
     ggplot(aes(x = distance, fill = source)) +
     geom_histogram(aes(y = after_stat(density)), binwidth = 0.1, position = "identity", alpha = 0.45, color = "white") +
     facet_wrap(~ osa_group, scales = "free_y", labeller = label_both) +
+    scale_x_continuous(breaks = c(0.5, 1.0, 1.5, 2.0)) +
     labs(
         title = "Keyboard Distance: OOV Flagged Acceptances vs. Genuine Typos",
         x = "kb_dist",
         y = "Density",
         fill = "Source"
     ) +
-    theme_minimal()
+    theme_minimal() +
+    theme(panel.spacing = unit(1.2, "lines"))
 ```
 
 ## Sampled Long-Input Flagged Acceptances
@@ -278,6 +289,6 @@ fp_oov_analysis |>
 
 ## Key Takeaways
 
-1. **The `~6.0%` OOV rate is a stress-test ceiling, not a pure error rate:** Many flagged long-phrase matches are spacing or singular/plural variants that would resolve cleanly once official Krillion aliases are included.
+1. **The `~6.0%` OOV rate measures flagged acceptances on selected near-misses.** Some accepted matches are spacing or singular/plural variants. Their validity requires prompt-specific review with the official aliases. This benchmark does not establish an upper bound on the live-game error rate.
 2. **Distance thresholds are already near their limit:** Genuine typos and OOV 1–2 edit neighbors share the same `kb_dist` region, so tightening `max_dist` is not a free win.
 3. **Proper-noun prompts drive most distinct OOV collisions:** Categories like rappers, UK towns, and animals naturally have many 1-letter neighbors (`catterton`/`carterton`), which is best evaluated in shadow replay with official aliases and real player guess logs.

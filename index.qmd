@@ -24,7 +24,7 @@ project:
 
 Krillion can accept thousands of answers and aliases for a single prompt. The [Krillion FAQ](https://krillion.io/faq) describes how a guess like `sea monkey` can match the nearby alias `sea donkey` and score as Threebanded Sheephead.
 
-This prototype sits in front of answer scoring and classifies every guess into one of five outcomes:
+This prototype sits in front of answer scoring and classifies every guess into one of five outcomes (or six in evaluation tables, where `exact` is split between hitting the labeled `target` vs. another valid answer for that prompt):
 
 1. **`exact`**: Matches a valid answer/alias for today's prompt as-is.
 2. **`reject (dif meaning)`**: Not valid today, but matches another known English word or archive answer. These responses are blocked so real words don't silently snap onto the wrong answer.
@@ -32,7 +32,7 @@ This prototype sits in front of answer scoring and classifies every guess into o
 4. **`rejected (ambiguous)`**: Two or more distinct valid answers pass the distance cutoff with nearly the same score (`margin < 0.7`), so the matcher refuses to guess between them.
 5. **`rejected`**: No valid answer is close enough.
 
-On the archived prompt “Name a rock or mineral,” the prototype corrects both `golf` and `good` to `gold` with the lexicon check disabled, and rejects both with it enabled. `golf` illustrates the kind of wrong guess the check prevents. `good` is a labeled typo for `gold` in the Microsoft Research corpus and illustrates the tradeoff (real-word typos are blocked). Keyboard scoring alone rejects the FAQ's `sea monkey` example against `sea donkey` in a single-alias check (`kb_dist = 1.65` vs `1.55` full-phrase cutoff and `1.31` per-word cutoff on `monkey` → `donkey`).
+On the archived prompt “Name a rock or mineral,” the prototype corrects both `golf` and `good` to `gold` with the lexicon check disabled, and rejects both with it enabled. `golf` illustrates the kind of wrong guess the check prevents. `good` is a labeled typo for `gold` in the Microsoft Research corpus and illustrates the tradeoff (real-word typos are blocked). Keyboard scoring alone rejects the FAQ's `sea monkey` example against `sea donkey` in a single-alias check (`kb_dist = 1.65` vs `1.55` full-phrase cutoff — a narrow `0.10` margin — and `1.31` per-word cutoff on `monkey` → `donkey`).
 
 ---
 
@@ -255,7 +255,7 @@ The prototype uses `max_dist(L) = 0.957 + 0.059 * L`, with `L` equal to the shor
 2. Reject guesses found in the off-prompt lexicon. A rejection sets `vetoed_input` and leaves both match fields empty.
 3. Prune candidates by length, then use unweighted optimal string alignment (OSA) distance as a lower bound on weighted distance for the bundled QWERTY matrix. For pairs of length five or less, require at most one OSA edit. Score at most 100 candidates, ordered by OSA when the cap applies.
 4. Apply the weighted cutoff. For phrases with the same number of words, also check the edit budget of each aligned word.
-5. Rank eligible matches by weighted distance and keep the best alias for each canonical answer. Reject a match of any length if another eligible canonical answer is less than `0.7` cost units away (`ambiguity_margin = 0.7`, selected via 5-fold prompt-disjoint cross-validation). Use shortlist order for remaining ties. The benchmark starts with answers ordered by ascending points.
+5. Rank eligible matches by weighted distance and keep the best alias for each canonical answer. Reject a match of any length if another eligible canonical answer is less than `0.7` cost units away (`ambiguity_margin = 0.7`, examined in the five-group prompt-disjoint sensitivity analysis below). Use shortlist order for remaining ties. The benchmark starts with answers ordered by ascending points.
 
 Pass `answer_ids` as a named character vector keyed by normalized answer or alias, with one stable ID per scored answer. For example, both `sea donkey` and `threebanded sheephead` can map to the same ID. `matched_answer` records the accepted normalized string and `matched_answer_id` is the scoring key. The canonical-answer benchmark defaults to using the normalized answer itself as the ID because the archive export has no ID column.
 
@@ -525,17 +525,6 @@ oov_pool <- krillion_data |>
     normalize_str() |>
     unique() |>
     discard(~ .x == "")
-
-make_hash_set <- function(keys) {
-    keys <- unique(keys[nzchar(keys)])
-    env <- new.env(hash = TRUE, parent = emptyenv(), size = max(1L, length(keys)))
-    if (length(keys) > 0L) {
-        list2env(setNames(rep(list(TRUE), length(keys)), keys), envir = env)
-    }
-    env
-}
-
-all_clean_set <- make_hash_set(all_clean_answers)
 ```
 
 ```{python}
@@ -969,9 +958,11 @@ bind_rows(
     knitr::kable(caption = "Flagged Acceptances on Selected Near-Misses")
 ```
 
-### Ambiguity Margin Cross-Validation (5-Fold Prompt-Disjoint)
+### Ambiguity Margin Sensitivity Analysis (Five Disjoint Prompt Groups)
 
-To select `ambiguity_margin = 0.7` without overfitting, we re-score the `rejected (ambiguous)` rows with `ambiguity_margin = 0` and evaluate candidate margins across five prompt-disjoint folds on deduplicated MSR triples and GitHub typo pairs.
+We re-score the `rejected (ambiguous)` rows with `ambiguity_margin = 0` and compare candidate margins within five disjoint groups of prompts on deduplicated MSR triples and GitHub typo pairs. The table averages each metric across the five groups. At margin `0.7`, mean correction precision is 97.24% for MSR and 98.89% for GitHub, with corresponding losses of 6.80% and 5.35% of correct recoveries relative to disabling the ambiguity guard.
+
+The same groups are used to compare all margins. An independent evaluation should select a margin on development prompts and measure it on held-out prompts. These results describe sensitivity to the margin and do not establish held-out performance for the selected setting.
 
 ```{r}
 #| label: ambiguity-margin-cv
@@ -1055,8 +1046,95 @@ bind_rows(
     eval_cv(msr_cv_data, "MSR (deduplicated)"),
     eval_cv(github_cv_data, "GitHub Typo Corpus")
 ) |>
-    knitr::kable(caption = "5-Fold Prompt-Disjoint Cross-Validation of Ambiguity Margin")
+    knitr::kable(caption = "Ambiguity Margin Sensitivity Across Five Disjoint Prompt Groups")
 ```
+
+### Naive Baseline Comparison (`OSA <= 1` and `OSA <= 2`)
+
+To quantify what keyboard weighting, the real-word veto, and the ambiguity guard add over plain edit distance, we compare two naive baselines (`stringdist::amatch` with unweighted `OSA <= 1` and `OSA <= 2`, no veto, no ambiguity guard) against the prototype across the 200-prompt Archive Collision set, deduplicated MSR, and GitHub.
+
+```{r}
+#| label: naive-baseline
+#| cache: true
+#| dependson: [false-positive-benchmark, msr-benchmark, github-benchmark]
+
+eval_naive_osa <- function(max_d) {
+    # 1. Archive Collisions (200 prompts)
+    fp_acc <- map_dbl(fp_test_set, \(prompt) {
+        clean_test <- prep_prompt_answers(prompt)
+        guesses <- archive_guesses |> filter(prompt_id == first(prompt$prompt_id)) |> pull(term)
+        if (length(guesses) == 0) return(NA_real_)
+        m <- amatch(guesses, clean_test, method = "osa", maxDist = max_d)
+        sum(!is.na(m))
+    })
+    fp_n <- nrow(archive_guesses)
+    fp_rate <- sum(fp_acc, na.rm = TRUE) / fp_n
+
+    # 2. MSR (deduped) & GitHub
+    run_typo_set <- function(df, tcol) {
+        res <- df |>
+            group_by(prompt_id) |>
+            group_modify(\(sub, key) {
+                clean_test <- prep_prompt_answers(prompt_lookup_ans[[key$prompt_id]])
+                idx <- amatch(sub$typo, clean_test, method = "osa", maxDist = max_d)
+                sub |> mutate(naive_match = clean_test[idx])
+            }) |>
+            ungroup()
+        non_exact <- res |> filter(!(typo %in% all_clean_answers))
+        right <- sum(non_exact$naive_match == non_exact[[tcol]], na.rm = TRUE)
+        wrong <- sum(!is.na(non_exact$naive_match) & non_exact$naive_match != non_exact[[tcol]])
+        # Include real-word typos falsely matched by naive matcher (no veto!)
+        rw <- res |> filter(typo %in% all_clean_answers, is.na(naive_match) == FALSE)
+        rw_wrong <- sum(rw$naive_match != rw[[tcol]])
+        total_wrong <- wrong + rw_wrong
+        total_right <- sum(res$naive_match == res[[tcol]], na.rm = TRUE)
+        tibble(
+            prec = total_right / (total_right + total_wrong),
+            nw_recall = right / nrow(non_exact)
+        )
+    }
+
+    msr_s <- run_typo_set(msr_test |> distinct(typo, fix, prompt_id, .keep_all = TRUE), "fix")
+    gh_s  <- run_typo_set(github_test, "correction")
+    tibble(
+        matcher = paste0("Naive OSA <= ", max_d, " (no veto / no margin)"),
+        archive_collision_accept = scales::percent(fp_rate, accuracy = 0.1),
+        msr_precision = scales::percent(msr_s$prec, accuracy = 0.1),
+        msr_nonword_recall = scales::percent(msr_s$nw_recall, accuracy = 0.1),
+        github_precision = scales::percent(gh_s$prec, accuracy = 0.1),
+        github_nonword_recall = scales::percent(gh_s$nw_recall, accuracy = 0.1)
+    )
+}
+
+proto_summary <- function(df, tcol) {
+    nw <- df |> filter(!(typo %in% all_clean_answers), confidence != "exact")
+    r <- sum(nw$confidence == "corrected" & nw$matched_answer == nw[[tcol]], na.rm = TRUE)
+    w <- sum(nw$confidence == "corrected" & nw$matched_answer != nw[[tcol]], na.rm = TRUE)
+    tibble(prec = r / (r + w), nw_recall = r / nrow(nw))
+}
+p_msr <- proto_summary(msr_test |> distinct(typo, fix, prompt_id, .keep_all = TRUE), "fix")
+p_gh  <- proto_summary(github_test, "correction")
+
+bind_rows(
+    eval_naive_osa(1),
+    eval_naive_osa(2),
+    tibble(
+        matcher = "Prototype (kb_dist + veto + margin 0.7)",
+        archive_collision_accept = scales::percent(mean(fp_results$with_veto == "corrected"), accuracy = 0.1),
+        msr_precision = scales::percent(p_msr$prec, accuracy = 0.1),
+        msr_nonword_recall = scales::percent(p_msr$nw_recall, accuracy = 0.1),
+        github_precision = scales::percent(p_gh$prec, accuracy = 0.1),
+        github_nonword_recall = scales::percent(p_gh$nw_recall, accuracy = 0.1)
+    )
+) |>
+    knitr::kable(caption = "Naive Unweighted OSA Baselines vs. Prototype")
+```
+
+### Integration & Runtime Notes
+
+- **Largest-prompt latency (`ai_snippet.py`):** On the largest archived prompt (`2026-10-01 7`, `32,255` unique normalized answers), `ai_snippet.py` measured **`0.25 ms` median** (`2.02 ms` p95, `3.84 ms` max) across 100 mixed guesses, with a **`~5.0 MB`** Python `set` footprint for `60,800` distractor terms.
+- **Length edge behavior:** Because `max_dist(L) = 0.957 + 0.059 * L` exceeds `sub_cap = 2.0` once `L >= 18`, any single-character substitution on strings of 18+ characters passes the distance cutoff unless blocked by the real-word veto or `ambiguity_margin`.
+- **Shortlist cap:** When more than `100` candidates pass the coarse OSA filter, only the top `100` ordered by unweighted OSA are scored with keyboard distance.
 
 ---
 
