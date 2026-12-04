@@ -1130,6 +1130,10 @@ bind_rows(
     knitr::kable(caption = "Naive Unweighted OSA Baselines vs. Prototype")
 ```
 
+- **Real-word collisions (`10.7%` / `100.0%` → `0.0%`):** Even a strict `OSA <= 1` matcher without a real-word veto accepts `10.7%` of off-prompt near-misses (`100.0%` at `OSA <= 2` by construction), whereas the prototype blocks all archive-lexicon collisions (`0.0%`).
+- **Correction precision (`88.0%` / `85.1%` → `97.2%` / `98.9%`):** Without keyboard weighting, veto, and ambiguity rejection, roughly `12%–15%` of `OSA <= 1` corrections (`13.5%–20.9%` at `OSA <= 2`) land on the wrong word. Adding those safeguards cuts the wrong-correction error rate by **4×–18×**.
+- **Recall tradeoff (`81.5%` / `81.4%` → `65.9%` / `75.4%`):** Higher precision comes from conservatively rejecting ambiguous multi-candidate matches (`margin < 0.7`) and high-cost non-adjacent substitutions rather than guessing.
+
 ### Integration & Runtime Notes
 
 - **Largest-prompt latency (`ai_snippet.py`):** On the largest archived prompt (`2026-10-01 7`, `32,255` unique normalized answers), `ai_snippet.py` measured **`0.25 ms` median** (`2.02 ms` p95, `3.84 ms` max) across 100 mixed guesses, with a **`~5.0 MB`** Python `set` footprint for `60,800` distractor terms.
