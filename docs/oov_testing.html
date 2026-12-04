@@ -4075,8 +4075,20 @@ vertical-align: -.125em;
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="oov_testing.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></div>
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview"><span class="header-section-number">1</span> Overview</a></li>
+  <li><a href="#variant-breakdown" id="toc-variant-breakdown" class="nav-link" data-scroll-target="#variant-breakdown"><span class="header-section-number">2</span> Variant Breakdown</a></li>
+  <li><a href="#rate-by-prompt" id="toc-rate-by-prompt" class="nav-link" data-scroll-target="#rate-by-prompt"><span class="header-section-number">3</span> Rate by Prompt</a></li>
+  <li><a href="#rate-by-input-length" id="toc-rate-by-input-length" class="nav-link" data-scroll-target="#rate-by-input-length"><span class="header-section-number">4</span> Rate by Input Length</a></li>
+  <li><a href="#distance-overlap-oov-near-misses-vs.-genuine-typos" id="toc-distance-overlap-oov-near-misses-vs.-genuine-typos" class="nav-link" data-scroll-target="#distance-overlap-oov-near-misses-vs.-genuine-typos"><span class="header-section-number">5</span> Distance Overlap: OOV Near-Misses vs. Genuine Typos</a></li>
+  <li><a href="#sampled-long-input-flagged-acceptances" id="toc-sampled-long-input-flagged-acceptances" class="nav-link" data-scroll-target="#sampled-long-input-flagged-acceptances"><span class="header-section-number">6</span> Sampled Long-Input Flagged Acceptances</a></li>
+  <li><a href="#key-takeaways" id="toc-key-takeaways" class="nav-link" data-scroll-target="#key-takeaways"><span class="header-section-number">7</span> Key Takeaways</a></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="oov_testing.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -4099,7 +4111,10 @@ vertical-align: -.125em;
 </header>
 
 
-<p>This diagnostic report breaks down the <strong><code>~6.0%</code> flagged acceptance rate</strong> observed on out-of-vocabulary (OOV) near-misses (<code>&quot;deep cut&quot;</code> and <code>&quot;krillion&quot;</code> answers excluded from the global real-word veto lexicon). Because the public archive only lists canonical answers without official aliases, it separates benign formatting/plural variants (<code>space-only</code> and <code>terminal-s</code> differences) from distinct-word collisions, displays prompt denominators (<code>flagged / tested</code>), and compares <code>kb_dist</code> distributions against genuine typos.</p>
+<section id="overview" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="overview"><span class="header-section-number">1</span> Overview</h2>
+<p>This diagnostic report audits the <strong><code>~6.0%</code> flagged acceptance rate</strong> observed on out-of-vocabulary (OOV) near-misses across the 200-prompt sample in <a href="./index.html">index.qmd</a>.</p>
+<p>The OOV benchmark pulls <code>&quot;deep cut&quot;</code> and <code>&quot;krillion&quot;</code> archive answers within <code>OSA &lt;= 2</code> of each prompt’s valid answers, excluding anything already in the global real-word veto lexicon (<code>all_clean_answers</code>). Because the public archive export only contains canonical answers without Krillion’s official alias lists, not every flagged acceptance is a true error — some are valid spacing or plural variants (such as <code>heavy weight -&gt; heavyweight</code> or <code>wakesurfing -&gt; wake surfing</code>) that official aliases would accept directly.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -4124,6 +4139,15 @@ vertical-align: -.125em;
 <span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
+</section>
+<section id="variant-breakdown" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="variant-breakdown"><span class="header-section-number">2</span> Variant Breakdown</h2>
+<p>We first classify each flagged acceptance (<code>confidence == &quot;corrected&quot;</code>) into three buckets:</p>
+<ul>
+<li><strong><code>space-only</code></strong>: identical once spaces are removed (e.g., <code>wake surfing</code> vs. <code>wakesurfing</code>).</li>
+<li><strong><code>terminal-s</code></strong>: differs only by a trailing <code>s</code> (e.g., <code>pigeon peas</code> vs. <code>pigeon pea</code>).</li>
+<li><strong><code>distinct</code></strong>: genuinely different words or proper nouns (e.g., <code>catterton</code> vs. <code>carterton</code>, <code>maddington</code> vs. <code>haddington</code>).</li>
+</ul>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -4190,6 +4214,11 @@ vertical-align: -.125em;
 </table>
 </div>
 </div>
+</section>
+<section id="rate-by-prompt" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="rate-by-prompt"><span class="header-section-number">3</span> Rate by Prompt</h2>
+<p>Although 200 prompts were sampled, only prompts with at least one SymSpell OOV near-miss appear below (<code>199</code> prompts). Because prompt sizes vary widely, we report the <strong>pooled</strong> rate alongside the <strong>equal-prompt mean</strong> and <strong>median</strong>, and show <code>flagged / tested</code> counts on the top-20 rankings so small-denominator outliers (<code>1/1</code>, <code>2/3</code>, <code>2/4</code>) are easy to spot.</p>
+<p>In the <code>n &gt;= 20</code> view, the highest-volume prompts (~8%–13%) are proper-noun categories — rappers, musical instruments, animals, states/provinces, and UK cities — where many real names differ by a single character and were intentionally excluded from the veto lexicon because of their rarity tier.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -4320,6 +4349,15 @@ vertical-align: -.125em;
 </div>
 </div>
 </div>
+</section>
+<section id="rate-by-input-length" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="rate-by-input-length"><span class="header-section-number">4</span> Rate by Input Length</h2>
+<p>At first glance, the flagged acceptance rate climbs sharply with string length (from <code>~5%</code> at lengths <code>3–5</code> up to <code>70%+</code> at lengths <code>20–25</code>). Splitting by variant type and printing sample counts (<code>n_total</code>) above each bar shows why:</p>
+<ol type="1">
+<li><strong>Tiny denominators on long strings:</strong> Lengths <code>3–5</code> account for hundreds of thousands of test cases (<code>249k–457k</code>), whereas lengths <code>20–25</code> have only <code>25–61</code> cases.</li>
+<li><strong>Formatting &amp; plural dominance:</strong> Beyond ~15 characters, roughly half to two-thirds of flagged acceptances are <code>space-only</code> or <code>terminal-s</code> variants rather than distinct-word collisions.</li>
+<li><strong>Benchmark construction:</strong> SymSpell restricts candidates to <code>OSA &lt;= 2</code>, which is a much looser relative edit ratio on a 22-character phrase than on a 5-character word.</li>
+</ol>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -4364,6 +4402,11 @@ vertical-align: -.125em;
 </div>
 </div>
 </div>
+</section>
+<section id="distance-overlap-oov-near-misses-vs.-genuine-typos" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="distance-overlap-oov-near-misses-vs.-genuine-typos"><span class="header-section-number">5</span> Distance Overlap: OOV Near-Misses vs. Genuine Typos</h2>
+<p>To check whether tightening <code>max_dist</code> could filter out OOV near-misses without hurting typo recall, we overlay the <code>kb_dist</code> density of genuine right corrections (from <code>MSR</code> and <code>GitHub</code>) against OOV flagged acceptances, faceted by unweighted <code>OSA</code> distance (<code>1</code>, <code>2</code>, <code>3+</code>).</p>
+<p>Both distributions occupy the exact same <code>kb_dist</code> range (<code>0.4–1.0</code> for <code>OSA = 1</code>, <code>0.8–1.5</code> for <code>OSA = 2</code>), confirming that a tighter distance cutoff would trade off real typo recovery rather than cleanly separating OOV collisions.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -4410,6 +4453,10 @@ vertical-align: -.125em;
 </div>
 </div>
 </div>
+</section>
+<section id="sampled-long-input-flagged-acceptances" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="sampled-long-input-flagged-acceptances"><span class="header-section-number">6</span> Sampled Long-Input Flagged Acceptances</h2>
+<p>A random sample of 30 flagged acceptances with <code>input_len &gt;= 9</code> illustrates the two dominant patterns in practice: benign spacing/plural variants (<code>red spotted cat shark</code>, <code>wake surfing</code>, <code>occipital veins</code>) and rare proper-noun neighbors (<code>catterton -&gt; carterton</code>, <code>maddington -&gt; haddington</code>).</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -4653,8 +4700,17 @@ vertical-align: -.125em;
 </table>
 </div>
 </div>
+</section>
+<section id="key-takeaways" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="key-takeaways"><span class="header-section-number">7</span> Key Takeaways</h2>
+<ol type="1">
+<li><strong>The <code>~6.0%</code> OOV rate is a stress-test ceiling, not a pure error rate:</strong> Many flagged long-phrase matches are spacing or singular/plural variants that would resolve cleanly once official Krillion aliases are included.</li>
+<li><strong>Distance thresholds are already near their limit:</strong> Genuine typos and OOV 1–2 edit neighbors share the same <code>kb_dist</code> region, so tightening <code>max_dist</code> is not a free win.</li>
+<li><strong>Proper-noun prompts drive most distinct OOV collisions:</strong> Categories like rappers, UK towns, and animals naturally have many 1-letter neighbors (<code>catterton</code>/<code>carterton</code>), which is best evaluated in shadow replay with official aliases and real player guess logs.</li>
+</ol>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

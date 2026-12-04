@@ -4133,7 +4133,7 @@ vertical-align: -.125em;
 <p>This prototype sits in front of answer scoring and classifies every guess into one of five outcomes:</p>
 <ol type="1">
 <li><strong><code>exact</code></strong>: Matches a valid answer/alias for today’s prompt as-is.</li>
-<li><strong><code>reject (dif meaning)</code></strong>: Not valid today, but matches another known English word or archive answer — blocked so real words don’t silently snap onto the wrong answer.</li>
+<li><strong><code>reject (dif meaning)</code></strong>: Not valid today, but matches another known English word or archive answer. These responses are blocked so real words don’t silently snap onto the wrong answer.</li>
 <li><strong><code>corrected</code></strong>: Passes the distance and ambiguity checks and maps to a single scored answer.</li>
 <li><strong><code>rejected (ambiguous)</code></strong>: Two or more distinct valid answers pass the distance cutoff with nearly the same score (<code>margin &lt; 0.7</code>), so the matcher refuses to guess between them.</li>
 <li><strong><code>rejected</code></strong>: No valid answer is close enough.</li>
@@ -4165,7 +4165,7 @@ vertical-align: -.125em;
 </details>
 </div>
 <p>We normalize strings by transliterating accents to ASCII, lowercasing, stripping apostrophes cleanly (<code>&quot;it&#39;s&quot;</code> → <code>&quot;its&quot;</code>), replacing remaining punctuation with spaces, and squishing whitespace.</p>
-<p>For the global distractor lexicon (<code>all_clean_answers</code>), we combine the top 20,000 common English words from <code>wordfreq</code> with Krillion archive answers <strong>excluding</strong> the <code>&quot;deep cut&quot;</code> and <code>&quot;krillion&quot;</code> rarity tiers. Excluding obscure tiers prevents rare trivia names from accidentally vetoing normal typos, and leaves those excluded terms available as an out-of-vocabulary (OOV) stress test below. Keep in mind that lexicon hits are purely dictionary lookups — a blocked guess could be either an intentional wrong guess (<code>golf</code>) or a real-word typo (<code>good</code>).</p>
+<p>For the global distractor lexicon (<code>all_clean_answers</code>), we combine the top 20,000 common English words from <code>wordfreq</code> with Krillion archive answers <strong>excluding</strong> the <code>&quot;deep cut&quot;</code> and <code>&quot;krillion&quot;</code> rarity tiers. Excluding obscure tiers prevents rare trivia names from accidentally vetoing normal typos, and leaves those excluded terms available as an out-of-vocabulary (OOV) stress test below. Keep in mind that lexicon hits are purely dictionary lookups, as a blocked guess could be either an intentional wrong guess (<code>golf</code>) or a real-word typo (<code>good</code>).</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -6010,7 +6010,7 @@ vertical-align: -.125em;
 <li><strong>Aliases and scoring.</strong> The archive benchmark uses canonical answers. A replay with the game’s aliases enabled needs the alias-to-answer mapping and should measure whether each guess resolves to the intended scored answer.</li>
 <li><strong>Comparison with the game.</strong> Run the current matcher and the prototype with the lexicon check both off and on against the same labeled guesses. Report false acceptances and recovered typos separately, using one guess per prompt for the near-miss sets.</li>
 <li><strong>Evaluation scope.</strong> These are selected near-misses and external or synthetic typo examples. They do not estimate the rate of wrong corrections during live play. A chronological replay should build each prompt’s lexicon from earlier entries.</li>
-<li><strong>Keyboard layout.</strong> The current weights model QWERTY slips. Mobile input, other layouts, and pronunciation-based misspellings may need different scoring.</li>
+<li><strong>Keyboard layout.</strong> The current weights can only model QWERTY and Dvorak slips. Mobile input, other layouts, and pronunciation-based misspellings may need different scoring.</li>
 </ul>
 
 

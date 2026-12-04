@@ -20,14 +20,22 @@ project:
     type: website
 ---
 
-This diagnostic report breaks down the **`~6.0%` flagged acceptance rate** observed on out-of-vocabulary (OOV) near-misses (`"deep cut"` and `"krillion"` answers excluded from the global real-word veto lexicon). Because the public archive only lists canonical answers without official aliases, it separates benign formatting/plural variants (`space-only` and `terminal-s` differences) from distinct-word collisions, displays prompt denominators (`flagged / tested`), and compares `kb_dist` distributions against genuine typos.
+## Overview
+
+This diagnostic report audits the **`~6.0%` flagged acceptance rate** observed on out-of-vocabulary (OOV) near-misses across the 200-prompt sample in [index.qmd](index.qmd).
+
+The OOV benchmark pulls `"deep cut"` and `"krillion"` archive answers within `OSA <= 2` of each prompt's valid answers, excluding anything already in the global real-word veto lexicon (`all_clean_answers`). Because the public archive export only contains canonical answers without Krillion's official alias lists, not every flagged acceptance is a true error — some are valid spacing or plural variants (such as `heavy weight -> heavyweight` or `wakesurfing -> wake surfing`) that official aliases would accept directly.
 
 ```{r}
+#| label: setup
+
 library(tidyverse)
 library(stringdist)
 ```
 
 ```{r}
+#| label: load-data
+
 fp_oov_results <- read_csv("saved/fp_out_autocorrect_200.csv")
 msr_results <- read_csv("saved/msr_autocorrect_all.csv")
 github_results <- read_csv("saved/github_autocorrect_all.csv")
@@ -42,7 +50,17 @@ prompt_lookup <- if (file.exists(archive_path)) {
 }
 ```
 
+## Variant Breakdown
+
+We first classify each flagged acceptance (`confidence == "corrected"`) into three buckets:
+
+- **`space-only`**: identical once spaces are removed (e.g., `wake surfing` vs. `wakesurfing`).
+- **`terminal-s`**: differs only by a trailing `s` (e.g., `pigeon peas` vs. `pigeon pea`).
+- **`distinct`**: genuinely different words or proper nouns (e.g., `catterton` vs. `carterton`, `maddington` vs. `haddington`).
+
 ```{r}
+#| label: variant-breakdown
+
 is_terminal_s <- function(a, b) {
     (paste0(a, "s") == b) | (paste0(b, "s") == a)
 }
@@ -77,7 +95,15 @@ fp_oov_analysis |>
     knitr::kable(caption = "Flagged OOV Acceptances by Variant Type")
 ```
 
+## Rate by Prompt
+
+Although 200 prompts were sampled, only prompts with at least one SymSpell OOV near-miss appear below (`199` prompts). Because prompt sizes vary widely, we report the **pooled** rate alongside the **equal-prompt mean** and **median**, and show `flagged / tested` counts on the top-20 rankings so small-denominator outliers (`1/1`, `2/3`, `2/4`) are easy to spot.
+
+In the `n >= 20` view, the highest-volume prompts (~8%–13%) are proper-noun categories — rappers, musical instruments, animals, states/provinces, and UK cities — where many real names differ by a single character and were intentionally excluded from the veto lexicon because of their rarity tier.
+
 ```{r}
+#| label: prompt-summary
+
 prompt_fp_summary <- fp_oov_analysis |>
     group_by(prompt_id, prompt_label) |>
     summarize(
@@ -145,7 +171,17 @@ prompt_fp_summary |>
     theme_minimal()
 ```
 
+## Rate by Input Length
+
+At first glance, the flagged acceptance rate climbs sharply with string length (from `~5%` at lengths `3–5` up to `70%+` at lengths `20–25`). Splitting by variant type and printing sample counts (`n_total`) above each bar shows why:
+
+1. **Tiny denominators on long strings:** Lengths `3–5` account for hundreds of thousands of test cases (`249k–457k`), whereas lengths `20–25` have only `25–61` cases.
+2. **Formatting & plural dominance:** Beyond ~15 characters, roughly half to two-thirds of flagged acceptances are `space-only` or `terminal-s` variants rather than distinct-word collisions.
+3. **Benchmark construction:** SymSpell restricts candidates to `OSA <= 2`, which is a much looser relative edit ratio on a 22-character phrase than on a 5-character word.
+
 ```{r}
+#| label: length-breakdown
+
 len_totals <- fp_oov_analysis |>
     filter(input_len <= 25) |>
     group_by(input_len) |>
@@ -180,7 +216,15 @@ fp_oov_analysis |>
     theme_minimal()
 ```
 
+## Distance Overlap: OOV Near-Misses vs. Genuine Typos
+
+To check whether tightening `max_dist` could filter out OOV near-misses without hurting typo recall, we overlay the `kb_dist` density of genuine right corrections (from `MSR` and `GitHub`) against OOV flagged acceptances, faceted by unweighted `OSA` distance (`1`, `2`, `3+`).
+
+Both distributions occupy the exact same `kb_dist` range (`0.4–1.0` for `OSA = 1`, `0.8–1.5` for `OSA = 2`), confirming that a tighter distance cutoff would trade off real typo recovery rather than cleanly separating OOV collisions.
+
 ```{r}
+#| label: distance-comparison
+
 genuine_typo_dist <- bind_rows(
     msr_results |>
         filter(confidence == "corrected", matched_answer == fix) |>
@@ -217,7 +261,13 @@ bind_rows(genuine_typo_dist, oov_dist) |>
     theme_minimal()
 ```
 
+## Sampled Long-Input Flagged Acceptances
+
+A random sample of 30 flagged acceptances with `input_len >= 9` illustrates the two dominant patterns in practice: benign spacing/plural variants (`red spotted cat shark`, `wake surfing`, `occipital veins`) and rare proper-noun neighbors (`catterton -> carterton`, `maddington -> haddington`).
+
 ```{r}
+#| label: long-input-sample
+
 set.seed(42)
 fp_oov_analysis |>
     filter(confidence == "corrected", input_len >= 9) |>
@@ -225,3 +275,9 @@ fp_oov_analysis |>
     select(prompt_id, oov_input, matched_answer, osa_dist, distance) |>
     knitr::kable()
 ```
+
+## Key Takeaways
+
+1. **The `~6.0%` OOV rate is a stress-test ceiling, not a pure error rate:** Many flagged long-phrase matches are spacing or singular/plural variants that would resolve cleanly once official Krillion aliases are included.
+2. **Distance thresholds are already near their limit:** Genuine typos and OOV 1–2 edit neighbors share the same `kb_dist` region, so tightening `max_dist` is not a free win.
+3. **Proper-noun prompts drive most distinct OOV collisions:** Categories like rappers, UK towns, and animals naturally have many 1-letter neighbors (`catterton`/`carterton`), which is best evaluated in shadow replay with official aliases and real player guess logs.
