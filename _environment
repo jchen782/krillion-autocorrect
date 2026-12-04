@@ -1,2 +1,0 @@
-KRILLION_MSR=data/en_keystroke_pairs.sorted.txt
-KRILLION_GITHUB_TYPOS=data/github-typo-corpus.v1.0.0.jsonl
