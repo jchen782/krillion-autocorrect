@@ -1,5 +1,5 @@
 ---
-title: "Custom Autocorrect for Krillion.io"
+title: "OOV Near-Miss Audit (200-Prompt Sample)"
 last-modified: "2026-12-03"
 format:
     html:
@@ -27,25 +27,58 @@ library(stringdist)
 ```
 
 ```{r}
-fp_oov_results <- read_csv(file = "saved/fp_out_autocorrect_200.csv")
+fp_oov_results <- read_csv("saved/fp_out_autocorrect_200.csv")
+msr_results <- read_csv("saved/msr_autocorrect_all.csv")
+github_results <- read_csv("saved/github_autocorrect_all.csv")
+
+archive_path <- Sys.getenv("KRILLION_ARCHIVE", "data/krillion_responses.csv")
+prompt_lookup <- if (file.exists(archive_path)) {
+    read_csv(archive_path, show_col_types = FALSE) |>
+        mutate(prompt_id = paste(date, prompt_num)) |>
+        distinct(prompt_id, prompt_txt)
+} else {
+    tibble(prompt_id = character(), prompt_txt = character())
+}
 ```
 
 ```{r}
+is_terminal_s <- function(a, b) {
+    (paste0(a, "s") == b) | (paste0(b, "s") == a)
+}
+
 fp_oov_analysis <- fp_oov_results |>
+    left_join(prompt_lookup, by = "prompt_id") |>
     mutate(
+        prompt_label = if_else(
+            !is.na(prompt_txt),
+            paste0(str_trunc(prompt_txt, 38), " (", prompt_id, ")"),
+            prompt_id
+        ),
         input_len = nchar(oov_input),
         match_len = nchar(matched_answer),
         osa_dist  = if_else(
             confidence == "corrected",
             stringdist(oov_input, matched_answer, method = "osa"),
             NA_real_
+        ),
+        variant_type = case_when(
+            confidence != "corrected" ~ NA_character_,
+            str_replace_all(oov_input, " ", "") == str_replace_all(matched_answer, " ", "") ~ "space-only",
+            is_terminal_s(oov_input, matched_answer) ~ "terminal-s",
+            TRUE ~ "distinct"
         )
     )
+
+fp_oov_analysis |>
+    filter(confidence == "corrected") |>
+    count(variant_type, sort = TRUE) |>
+    mutate(pct = scales::percent(n / sum(n), accuracy = 0.1)) |>
+    knitr::kable(caption = "Flagged OOV Acceptances by Variant Type")
 ```
 
 ```{r}
 prompt_fp_summary <- fp_oov_analysis |>
-    group_by(prompt_id) |>
+    group_by(prompt_id, prompt_label) |>
     summarize(
         n_total = n(),
         n_fp = sum(confidence == "corrected"),
@@ -53,56 +86,133 @@ prompt_fp_summary <- fp_oov_analysis |>
         .groups = "drop"
     )
 
+tibble(
+    prompts_with_oov = nrow(prompt_fp_summary),
+    total_guesses = nrow(fp_oov_analysis),
+    flagged_acceptances = sum(fp_oov_analysis$confidence == "corrected"),
+    pooled_rate = scales::percent(mean(fp_oov_analysis$confidence == "corrected"), accuracy = 0.01),
+    equal_prompt_mean = scales::percent(mean(prompt_fp_summary$fp_rate), accuracy = 0.01),
+    equal_prompt_median = scales::percent(median(prompt_fp_summary$fp_rate), accuracy = 0.01)
+) |>
+    knitr::kable(caption = "OOV Flagged Acceptance Summary (Prompts with >= 1 OOV Near-Miss)")
+
 prompt_fp_summary |>
     ggplot(aes(x = fp_rate)) +
     geom_histogram(binwidth = 0.025, fill = "steelblue", color = "white") +
+    geom_vline(xintercept = mean(prompt_fp_summary$fp_rate), linetype = "dashed", color = "firebrick") +
+    geom_vline(xintercept = median(prompt_fp_summary$fp_rate), linetype = "dotted", color = "navy") +
     scale_x_continuous(labels = scales::percent) +
     labs(
-        title = "Distribution of OOV False-Positive Rate Across Prompts",
-        x = "FP Rate",
+        title = "Distribution of OOV Flagged Acceptance Rate Across Prompts",
+        subtitle = "Dashed red = equal-prompt mean; dotted navy = equal-prompt median",
+        x = "Flagged Acceptance Rate",
         y = "Number of Prompts"
     ) +
     theme_minimal()
 
 prompt_fp_summary |>
     slice_max(fp_rate, n = 20, with_ties = FALSE) |>
-    ggplot(aes(x = reorder(prompt_id, fp_rate), y = fp_rate, size = n_fp)) +
+    ggplot(aes(x = reorder(prompt_label, fp_rate), y = fp_rate, size = n_fp)) +
     geom_point(color = "steelblue") +
+    geom_text(aes(label = paste0(n_fp, "/", n_total)), hjust = -0.2, size = 3, show.legend = FALSE) +
     coord_flip() +
-    scale_y_continuous(labels = scales::percent) +
+    scale_y_continuous(labels = scales::percent, expand = expansion(mult = c(0.05, 0.18))) +
     labs(
-        title = "Top 20 Prompts by OOV False-Positive Rate",
+        title = "Top 20 Prompts by OOV Flagged Acceptance Rate (All)",
+        subtitle = "Labels show flagged / tested counts",
         x = NULL,
-        y = "FP Rate",
-        size = "FP Count"
+        y = "Flagged Acceptance Rate",
+        size = "Flagged Count"
+    ) +
+    theme_minimal()
+
+prompt_fp_summary |>
+    filter(n_total >= 20) |>
+    slice_max(fp_rate, n = 20, with_ties = FALSE) |>
+    ggplot(aes(x = reorder(prompt_label, fp_rate), y = fp_rate, size = n_fp)) +
+    geom_point(color = "steelblue") +
+    geom_text(aes(label = paste0(n_fp, "/", n_total)), hjust = -0.2, size = 3, show.legend = FALSE) +
+    coord_flip() +
+    scale_y_continuous(labels = scales::percent, expand = expansion(mult = c(0.05, 0.18))) +
+    labs(
+        title = "Top 20 Prompts by OOV Flagged Acceptance Rate (n >= 20)",
+        subtitle = "Excludes small-denominator prompts (< 20 OOV cases)",
+        x = NULL,
+        y = "Flagged Acceptance Rate",
+        size = "Flagged Count"
     ) +
     theme_minimal()
 ```
 
 ```{r}
-fp_oov_analysis |>
+len_totals <- fp_oov_analysis |>
     filter(input_len <= 25) |>
     group_by(input_len) |>
     summarize(
         n_total = n(),
-        fp_rate = mean(confidence == "corrected"),
+        total_rate = mean(confidence == "corrected"),
         .groups = "drop"
-    ) |>
-    ggplot(aes(x = input_len, y = fp_rate)) +
-    geom_col(fill = "coral") +
-    scale_y_continuous(labels = scales::percent) +
-    labs(title = "OOV False-Positive Rate by Input Length", x = "Input Length (chars)", y = "FP Rate") +
+    )
+
+fp_oov_analysis |>
+    filter(input_len <= 25, confidence == "corrected") |>
+    count(input_len, variant_type) |>
+    left_join(len_totals, by = "input_len") |>
+    mutate(rate = n / n_total) |>
+    ggplot(aes(x = input_len, y = rate, fill = variant_type)) +
+    geom_col() +
+    geom_text(
+        data = len_totals,
+        aes(x = input_len, y = total_rate, label = n_total, fill = NULL),
+        vjust = -0.35,
+        size = 2.6,
+        angle = 45
+    ) +
+    scale_y_continuous(labels = scales::percent, expand = expansion(mult = c(0, 0.14))) +
+    labs(
+        title = "OOV Flagged Acceptance Rate by Input Length and Variant Type",
+        subtitle = "Numbers above bars show total OOV near-misses tested at each length",
+        x = "Input Length (chars)",
+        y = "Flagged Acceptance Rate",
+        fill = "Variant Type"
+    ) +
     theme_minimal()
 ```
 
 ```{r}
-fp_oov_analysis |>
+genuine_typo_dist <- bind_rows(
+    msr_results |>
+        filter(confidence == "corrected", matched_answer == fix) |>
+        transmute(
+            source = "Genuine Typo (MSR + GitHub)",
+            distance,
+            osa_dist = stringdist(typo, matched_answer, method = "osa")
+        ),
+    github_results |>
+        filter(confidence == "corrected", matched_answer == correction) |>
+        transmute(
+            source = "Genuine Typo (MSR + GitHub)",
+            distance,
+            osa_dist = stringdist(typo, matched_answer, method = "osa")
+        )
+)
+
+oov_dist <- fp_oov_analysis |>
     filter(confidence == "corrected", !is.na(osa_dist)) |>
+    transmute(source = "OOV Near-Miss", distance, osa_dist)
+
+bind_rows(genuine_typo_dist, oov_dist) |>
+    filter(!is.na(osa_dist), osa_dist >= 1) |>
     mutate(osa_group = if_else(osa_dist >= 3, "3+", as.character(osa_dist))) |>
-    ggplot(aes(x = distance)) +
-    geom_histogram(binwidth = 0.1, fill = "midnightblue", color = "white") +
+    ggplot(aes(x = distance, fill = source)) +
+    geom_histogram(aes(y = after_stat(density)), binwidth = 0.1, position = "identity", alpha = 0.45, color = "white") +
     facet_wrap(~ osa_group, scales = "free_y", labeller = label_both) +
-    labs(title = "Keyboard Distance of OOV False Positives by OSA Edit Distance", x = "kb_dist", y = "Count") +
+    labs(
+        title = "Keyboard Distance: OOV Flagged Acceptances vs. Genuine Typos",
+        x = "kb_dist",
+        y = "Density",
+        fill = "Source"
+    ) +
     theme_minimal()
 ```
 

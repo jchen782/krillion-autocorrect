@@ -686,9 +686,9 @@ fp_results |>
     knitr::kable()
 ```
 
-### 2. Out-of-Vocabulary (OOV) Near-Miss False Positives
+### 2. Out-of-Vocabulary (OOV) Near-Miss Flagged Acceptances
 
-Here we run `oov_near` (`deep cut` / `krillion` terms within `OSA <= 2` of a prompt that are in neither `clean_test` nor `clean_other`) across the 200-prompt sample. This deliberately difficult set measures false corrections among selected near-misses. Both ordinary and ambiguous rejections count as rejected guesses. Note that this 200-prompt rate is evaluated under the current pipeline (`sub_cap = 2.0`, point-ordered ties, and any-length ambiguity rule) and is not directly comparable to earlier 20-prompt runs.
+Here we run `oov_near` (`deep cut` / `krillion` terms within `OSA <= 2` of a prompt that are in neither `clean_test` nor `clean_other`) across the 200-prompt sample. This deliberately difficult set measures the flagged acceptance rate among selected near-misses; without aliases enabled, accepted rows include both true collisions and valid spelling or spacing variants (such as `heavy weight -> heavyweight`). Both ordinary and ambiguous rejections count as rejected guesses. Note that this 200-prompt rate is evaluated under the current pipeline (`sub_cap = 2.0`, point-ordered ties, and any-length ambiguity rule) and is not directly comparable to earlier 20-prompt runs.
 
 ```{r}
 #| label: fp-oov-benchmark
@@ -932,7 +932,7 @@ typo_combined |>
     ) |>
     knitr::kable(caption = "Macro-Averaged Results Across Prompts")
 
-# False corrections among selected off-prompt guesses.
+# Flagged acceptances among selected off-prompt guesses.
 bind_rows(
     fp_results     |> transmute(benchmark = "Archive collisions (veto off)", confidence = without_veto),
     fp_oov_results |> transmute(benchmark = "Out-of-lexicon near-misses", confidence)
@@ -940,13 +940,102 @@ bind_rows(
     group_by(benchmark) |>
     summarize(
         guesses = n(),
-        falsely_corrected = sum(confidence == "corrected"),
+        flagged_acceptances = sum(confidence == "corrected"),
         rejected = sum(confidence != "corrected"),
-        false_correction_rate = scales::percent(falsely_corrected / guesses, accuracy = 0.1),
+        flagged_acceptance_rate = scales::percent(flagged_acceptances / guesses, accuracy = 0.1),
         rejection_rate = scales::percent(rejected / guesses, accuracy = 0.1),
         .groups = "drop"
     ) |>
-    knitr::kable(caption = "False Corrections on Selected Near-Misses")
+    knitr::kable(caption = "Flagged Acceptances on Selected Near-Misses")
+```
+
+### Ambiguity Margin Cross-Validation (5-Fold Prompt-Disjoint)
+
+To select `ambiguity_margin = 0.7` without overfitting, we re-score the `rejected (ambiguous)` rows with `ambiguity_margin = 0` and evaluate candidate margins across five prompt-disjoint folds on deduplicated MSR triples and GitHub typo pairs.
+
+```{r}
+#| label: ambiguity-margin-cv
+#| cache: true
+#| dependson: [msr-benchmark, github-benchmark]
+
+prompt_lookup_ans <- set_names(test_set, map_chr(test_set, \(x) first(x$prompt_id)))
+
+unblock_ambiguous <- function(df, input_col, target_col) {
+    amb <- df |> filter(confidence == "rejected (ambiguous)")
+    if (nrow(amb) > 0) {
+        amb_fixed <- amb |>
+            group_by(prompt_id) |>
+            group_modify(\(sub, key) {
+                clean_test <- prep_prompt_answers(prompt_lookup_ans[[key$prompt_id]])
+                aset <- make_hash_set(clean_test)
+                alens <- nchar(clean_test)
+                res <- map(sub[[input_col]], \(g) {
+                    autocorrect_optimized(
+                        g, clean_test, dist_matrix,
+                        ambiguity_margin = 0,
+                        answer_set = aset, other_set = all_clean_set, answer_lens = alens
+                    )
+                })
+                sub |> mutate(
+                    matched_answer = map_chr(res, \(r) r$matched_answer %||% NA_character_),
+                    confidence = map_chr(res, "confidence")
+                )
+            }) |>
+            ungroup()
+        df <- bind_rows(df |> filter(confidence != "rejected (ambiguous)"), amb_fixed)
+    }
+    df |>
+        filter(confidence == "corrected") |>
+        transmute(
+            prompt_id,
+            is_right = matched_answer == .data[[target_col]],
+            margin = coalesce(second_best_distance - distance, Inf),
+            num_valid
+        )
+}
+
+msr_cv_data <- msr_test |>
+    distinct(typo, fix, prompt_id, .keep_all = TRUE) |>
+    unblock_ambiguous("typo", "fix")
+
+github_cv_data <- github_test |>
+    unblock_ambiguous("typo", "correction")
+
+all_cv_pids <- sort(unique(c(msr_cv_data$prompt_id, github_cv_data$prompt_id)))
+set.seed(42)
+fold_id <- set_names(rep(1:5, length.out = length(all_cv_pids))[sample(length(all_cv_pids))], all_cv_pids)
+
+eval_cv <- function(cv_df, dataset_name, margins = c(0.2, 0.4, 0.5, 0.7, 0.8)) {
+    cv_df <- cv_df |> mutate(fold = fold_id[prompt_id])
+    map_dfr(margins, \(m) {
+        fold_res <- map_dfr(1:5, \(f) {
+            sub <- cv_df |> filter(fold == f)
+            reject <- sub$num_valid >= 2 & sub$margin < m
+            kept_r <- sum(!reject & sub$is_right)
+            kept_w <- sum(!reject & !sub$is_right)
+            lost_r <- sum(reject & sub$is_right)
+            rem_w  <- sum(reject & !sub$is_right)
+            tibble(
+                prec = kept_r / (kept_r + kept_w),
+                lost_r_pct = lost_r / (kept_r + lost_r),
+                rem_w_pct  = rem_w / (kept_w + rem_w)
+            )
+        })
+        tibble(
+            dataset = dataset_name,
+            margin = m,
+            mean_precision = scales::percent(mean(fold_res$prec), accuracy = 0.01),
+            mean_right_lost = scales::percent(mean(fold_res$lost_r_pct), accuracy = 0.01),
+            mean_wrong_removed = scales::percent(mean(fold_res$rem_w_pct), accuracy = 0.01)
+        )
+    })
+}
+
+bind_rows(
+    eval_cv(msr_cv_data, "MSR (deduplicated)"),
+    eval_cv(github_cv_data, "GitHub Typo Corpus")
+) |>
+    knitr::kable(caption = "5-Fold Prompt-Disjoint Cross-Validation of Ambiguity Margin")
 ```
 
 ---
